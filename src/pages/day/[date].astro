@@ -9,4 +9,4 @@ export function getStaticPaths() {
 const { drop } = Astro.props as { drop: Drop };
 ---
 
-<Layout title={longDate(drop.date)} description={drop.intro}><DayView drop={drop} /></Layout>
+<Layout title={longDate(drop.date)}><DayView drop={drop} /></Layout>

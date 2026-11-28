@@ -13,7 +13,7 @@ The goated bot writes `data/YYYY-MM-DD.json` (and updates `data/featured.json`) 
 
 ## Day file format
 
-`date` must match the filename. Picks are shown in `rank` order (ties keep file order, missing ranks go last) and numbered 1 to n, with number one set large at the top. A pick without a `title` is skipped.
+`date` must match the filename. `title` and `intro` are kept in the data but not shown: the site is one running collection, not numbered issues. Picks are shown in `rank` order (ties keep file order, missing ranks go last) and numbered 1 to n, with number one set large at the top. A pick without a `title` is skipped.
 
     {
       "date": "2026-11-28", "title": "...", "intro": "...",
@@ -36,4 +36,6 @@ Never invent numbers, links or prompts. Only include them if the post or its thr
 
 ## Stack
 
-Astro (static output), plain CSS, Bricolage Grotesque. No client-side JavaScript.
+Astro (static output), plain CSS, Archivo. No client-side JavaScript.
+
+Each pick is shown as a card. Its frame colour (rarity) comes from the post's views on X: Legendary 1M+, Epic 100K+, Rare 10K+, Common below that. Number one is the large foil card at the top.
