@@ -3,8 +3,8 @@ import Card from './Card.astro';
 import { getNeighbours, longDate, type Drop } from '../lib/drops';
 import { RARITIES } from '../lib/rarity';
 
-interface Props { drop: Drop }
-const { drop } = Astro.props;
+interface Props { drop: Drop; today?: boolean }
+const { drop, today = false } = Astro.props;
 const [first, ...rest] = drop.picks;
 const { prev, next } = getNeighbours(drop.date);
 const base = import.meta.env.BASE_URL;
@@ -13,9 +13,9 @@ const dayUrl = (d: string) => `${base}day/${d}/`;
 
 <div class="wrap">
   <header class="pack">
-    <p class="date"><time datetime={drop.date}>{longDate(drop.date)}</time>, {drop.picks.length} {drop.picks.length === 1 ? 'card' : 'cards'}</p>
-    <h1 class="wide">{drop.title || longDate(drop.date)}</h1>
-    {drop.intro && <p class="intro">{drop.intro}</p>}
+    <p class="date">{today && <><time datetime={drop.date}>{longDate(drop.date)}</time>, </>}{drop.picks.length} {drop.picks.length === 1 ? 'card' : 'cards'}</p>
+    <h1 class="wide">{today ? "Today's pack" : longDate(drop.date)}</h1>
+    <p class="intro">The best things people built with Claude, pulled from X. New cards land every day, and every earlier pack stays in <a href={`${base}archive/`}>the binder</a>.</p>
     <ul class="legend" aria-label="Card rarity, by views on X">
       {RARITIES.map((r) => <li><span class:list={['swatch', r.id]} aria-hidden="true" />{r.label}<span class="rule">{r.rule}</span></li>)}
     </ul>
@@ -40,6 +40,7 @@ const dayUrl = (d: string) => `${base}day/${d}/`;
   .pack { padding-block: 2rem 2.5rem; max-width: 52rem; }
   .date { margin: 0; color: var(--on-table-muted); font-size: 0.9375rem; font-weight: 600; }
   h1 { margin: 0.5rem 0 0; font-size: clamp(2.25rem, 7vw, 4.5rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.03em; text-wrap: balance; }
+  .intro a { color: var(--on-table); }
   .intro { margin: 1rem 0 0; max-width: 60ch; color: var(--on-table-muted); font-size: 1.0625rem; }
   .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 1.5rem 0 0; padding: 0; list-style: none; font-size: 0.8125rem; font-weight: 700; }
   .legend li { display: flex; align-items: center; gap: 0.375rem; }

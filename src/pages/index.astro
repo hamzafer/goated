@@ -5,4 +5,4 @@ import { getLatest } from '../lib/drops';
 const drop = getLatest();
 ---
 
-<Layout description={drop.intro}><DayView drop={drop} /></Layout>
+<Layout><DayView drop={drop} today /></Layout>
