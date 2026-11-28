@@ -12,7 +12,7 @@ const dayUrl = (d: string) => `${base}day/${d}/`;
 <article class="wrap">
   <header class="day">
     <p class="date muted"><time datetime={drop.date}>{longDate(drop.date)}</time>, {drop.picks.length} {drop.picks.length === 1 ? 'build' : 'builds'}</p>
-    <h1>{drop.title ?? longDate(drop.date)}</h1>
+    <h1>{drop.title || longDate(drop.date)}</h1>
     {drop.intro && <p class="intro muted">{drop.intro}</p>}
   </header>
   {drop.picks.length ? (

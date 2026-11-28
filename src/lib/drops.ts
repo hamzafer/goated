@@ -38,6 +38,7 @@ function load(file: string): Drop {
   } catch (e) {
     throw new Error(`${file}: ${(e as Error).message}`);
   }
+  if (!drop || typeof drop !== 'object') throw new Error(`${file}: must be a JSON object`);
   if (drop.date !== file.replace('.json', '')) {
     throw new Error(`${file}: "date" must match the filename`);
   }
@@ -48,10 +49,12 @@ function load(file: string): Drop {
   drop.picks = drop.picks
     .map((p, i) => ({ p, i }))
     .filter(({ p }) => p && typeof p.title === 'string' && p.title.trim())
-    .sort((a, b) => (a.p.rank ?? Infinity) - (b.p.rank ?? Infinity) || a.i - b.i)
+    .sort((a, b) => rankOf(a.p) - rankOf(b.p) || a.i - b.i)
     .map(({ p }, i) => ({ ...p, rank: i + 1 }));
   return drop;
 }
+
+const rankOf = (p: Pick) => (Number.isFinite(p.rank) ? p.rank : Infinity);
 
 let cache: Drop[] | undefined;
 
