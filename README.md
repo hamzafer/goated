@@ -1,25 +1,20 @@
 # goated
 
-The sickest things people built with Claude, found on X. Daily drops, plain static HTML and CSS, no build step on GitHub.
+The best things people built with Claude, picked from X every day. Live at [hamzafer.github.io/goated](https://hamzafer.github.io/goated/).
 
-Live: https://hamzafer.github.io/goated/
+## How a day gets published
 
-## Layout
-- `index.html` the latest day
-- `day/YYYY-MM-DD/` one page per day
-- `archive/` index of every day
-- `data/YYYY-MM-DD.json` the data for each day (source of truth)
-- `data/featured.json` post id -> day it was featured, so later days skip repeats
+The goated bot writes `data/YYYY-MM-DD.json` (and updates `data/featured.json`) and pushes to `main`. The push runs `.github/workflows/deploy-pages.yml`, which builds the site with Astro and publishes it to GitHub Pages. The bot only ever touches `data/`; every page is built from those files.
 
-## Add a day
-Write a day JSON (see format below), then run:
+## Run locally
 
-    export GOATED_GITHUB_TOKEN=...   # fine-grained token for this repo
-    python3 /home/box/goated-publish/publish.py YYYY-MM-DD day.json
+    npm ci
+    npm run dev
 
-The script validates the file (no em dashes allowed), skips posts already in `featured.json`, writes `data/DATE.json`, regenerates all pages, commits and pushes. It also pushes any unpushed local commits on each run. `--rebuild` regenerates pages from `data/` only, `--push-only` just pushes.
+## Day file format
 
-## Day JSON format
+`date` must match the filename. Picks are shown in `rank` order, and rank 1 is set large at the top.
+
     {
       "date": "2026-11-28", "title": "...", "intro": "...",
       "picks": [{
@@ -35,4 +30,10 @@ The script validates the file (no em dashes allowed), skips posts already in `fe
       }]
     }
 
-Never invent numbers, links or prompts. Only include them if the post or its thread shows them.
+Never invent numbers, links or prompts. Only include them if the post or its thread shows them. Links that are not `http(s)` are dropped from the page.
+
+`data/featured.json` maps post id to the day it was featured, so later days skip repeats. The site ignores it.
+
+## Stack
+
+Astro (static output), plain CSS, Bricolage Grotesque. No client-side JavaScript.

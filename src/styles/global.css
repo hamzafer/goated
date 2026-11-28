@@ -1,0 +1,40 @@
+/* Trophy night: deep plum, soft lilac ink, brass only for ranks and Hamza's picks. */
+:root {
+  --bg: #15112b;
+  --ink: #f1ecff;
+  --muted: #a69dc8;
+  --rule: #2f2852;
+  --brass: #e9b44c;
+  --focus: #9fc1ff;
+  --measure: 44rem;
+  color-scheme: dark;
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  font-optical-sizing: auto;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--ink); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+
+.wrap { width: min(100% - 2.5rem, var(--measure)); margin-inline: auto; }
+.muted { color: var(--muted); }
+.num { font-variant-numeric: tabular-nums; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--ink); color: var(--bg); padding: 0.5rem 1rem; z-index: 10; }
+
+/* The one moment of motion: today's number one settles in. */
+@keyframes settle { from { opacity: 0; transform: translateY(0.15em); } }
+.rank-lead { animation: settle 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) { .rank-lead { animation: none; } }

@@ -1,0 +1,45 @@
+---
+import '../styles/global.css';
+
+interface Props { title?: string; description?: string }
+const tagline = 'The best things people built with Claude, picked from X every day';
+const { title, description = tagline } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#15112b" />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet" />
+    <title>{title ? `${title} | goated` : `goated: ${tagline}`}</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="brand" href={base}>goated</a>
+      <nav><a href={base}>Today</a><a href={`${base}archive/`}>Every day</a></nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="wrap foot muted">
+      <p>Picked by a bot from public posts on X. Numbers are what X reported when the day was made. Click through to see each build in its creator's own words.</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .top { display: flex; align-items: baseline; justify-content: space-between; padding-block: 1.5rem; }
+  .brand { font-size: 1.5rem; font-weight: 800; font-stretch: 75%; letter-spacing: -0.01em; text-decoration: none; }
+  .brand::after { content: ''; display: inline-block; width: 0.32em; height: 0.32em; margin-left: 0.08em; border-radius: 50%; background: var(--brass); }
+  nav { display: flex; gap: 1.25rem; font-size: 0.9375rem; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--ink); }
+  .foot { border-top: 1px solid var(--rule); margin-top: 4rem; padding-block: 2rem 3rem; font-size: 0.875rem; }
+  .foot p { max-width: 60ch; margin: 0; }
+</style>

@@ -1,0 +1,8 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DayView from '../components/DayView.astro';
+import { getLatest } from '../lib/drops';
+const drop = getLatest();
+---
+
+<Layout description={drop.intro}><DayView drop={drop} /></Layout>
