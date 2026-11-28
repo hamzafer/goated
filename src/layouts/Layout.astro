@@ -20,7 +20,7 @@ const { lastUpdated, items } = getCollection();
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#0a0a0c" />
+    <meta name="theme-color" content="#070709" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -66,9 +66,9 @@ const { lastUpdated, items } = getCollection();
     position: sticky;
     top: 0;
     z-index: 30;
-    background: rgba(10, 10, 12, 0.84);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    background: rgba(7, 7, 9, 0.82);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--border);
   }
   .top {
@@ -91,19 +91,23 @@ const { lastUpdated, items } = getCollection();
     text-decoration: none;
     color: var(--fg);
   }
+  .brand:hover {
+    color: var(--neon);
+  }
   .sync-status {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.45rem;
     font-size: 0.78rem;
-    color: var(--fg-subtle);
+    color: var(--fg-muted);
     white-space: nowrap;
   }
   .sync-dot {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: var(--live);
+    background: var(--neon);
+    animation: pulseDot 2.8s ease-in-out infinite;
   }
   nav {
     display: flex;
@@ -120,23 +124,22 @@ const { lastUpdated, items } = getCollection();
     font-weight: 500;
     text-decoration: none;
     color: var(--fg-muted);
-    transition: background 0.15s, color 0.15s;
+    border: 1px solid transparent;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
   }
   nav a:hover {
     color: var(--fg);
     background: rgba(255, 255, 255, 0.05);
   }
   nav a[aria-current='page'] {
-    color: var(--fg);
-    background: rgba(255, 255, 255, 0.09);
+    color: var(--neon);
+    background: var(--neon-surface);
+    border-color: var(--neon-border);
     font-weight: 600;
   }
   .nav-count {
     font-size: 0.72rem;
-    color: var(--fg-subtle);
-  }
-  nav a[aria-current='page'] .nav-count {
-    color: var(--fg-muted);
+    opacity: 0.75;
   }
   .foot {
     margin-top: 4rem;

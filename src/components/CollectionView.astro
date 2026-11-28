@@ -93,7 +93,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
         data-date={item.postDate}
         data-search={`${item.title} ${item.handle} ${item.creatorName ?? ''} ${item.model} ${item.category} ${item.why}`.toLowerCase()}
       >
-        <article class="card">
+        <article class:list={['card', { 'is-trending': item.trending }]}>
           <button type="button" class="card-trigger" data-open={item.id}>
             <span class="thumb-stage">
               {item.image ? (
@@ -519,6 +519,17 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     const targetId = location.hash.slice('#build-'.length);
     if (byId.has(targetId)) openDetail(targetId, false);
   }
+
+  // Subtle cursor-tracking studio sheen on hovered cards
+  if (grid && window.matchMedia('(pointer: fine)').matches) {
+    grid.addEventListener('pointermove', (e) => {
+      const card = e.target instanceof Element ? e.target.closest('.card') : null;
+      if (!card) return;
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+    });
+  }
 </script>
 
 <style>
@@ -661,8 +672,8 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .sort-btn.active {
-    background: rgba(255, 255, 255, 0.11);
-    color: var(--fg);
+    background: var(--neon-surface);
+    color: var(--neon);
     font-weight: 600;
   }
 
@@ -695,9 +706,9 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .cat-chip.active {
-    background: var(--fg);
-    color: #0a0a0c;
-    font-weight: 600;
+    background: var(--neon);
+    color: var(--neon-ink);
+    font-weight: 700;
   }
 
   .chip-count {
@@ -743,8 +754,8 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .col-btn.active {
-    background: rgba(255, 255, 255, 0.13);
-    color: var(--fg);
+    background: var(--neon-surface);
+    color: var(--neon);
   }
 
   /* ==================== GRID ==================== */
@@ -768,17 +779,43 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .card {
+    position: relative;
     height: 100%;
     border-radius: var(--radius);
     background: var(--surface);
     border: 1px solid var(--border);
     overflow: hidden;
-    transition: border-color 0.16s ease, background 0.16s ease;
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(
+      240px circle at var(--mx, 50%) var(--my, 0%),
+      rgba(200, 255, 46, 0.12),
+      rgba(56, 242, 255, 0.04) 45%,
+      transparent 70%
+    );
+    transition: opacity 0.2s ease;
   }
 
   .card:hover {
+    transform: translateY(-2px);
     background: var(--surface-hover);
-    border-color: var(--border-strong);
+    border-color: var(--neon-border);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(200, 255, 46, 0.08);
+  }
+
+  .card:hover::after {
+    opacity: 1;
+  }
+
+  .card.is-trending {
+    border-top-color: rgba(200, 255, 46, 0.34);
   }
 
   .card-trigger {
@@ -801,7 +838,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     display: block;
     width: 100%;
     aspect-ratio: 16 / 10;
-    background: #0d0d11;
+    background: #0a0a0e;
     overflow: hidden;
     border-bottom: 1px solid var(--border);
   }
@@ -813,11 +850,12 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.28s ease;
+    transition: transform 0.3s ease, filter 0.3s ease;
   }
 
   .card:hover .thumb-stage img {
     transform: scale(1.03);
+    filter: contrast(1.04);
   }
 
   .thumb-fallback {
@@ -829,16 +867,18 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     padding: 1.25rem;
     text-align: center;
     background:
-      radial-gradient(circle at 22% 18%, rgba(232, 184, 75, 0.16), transparent 58%),
-      linear-gradient(150deg, #17171f 0%, #0c0c10 100%);
+      radial-gradient(circle at 22% 18%, rgba(200, 255, 46, 0.18), transparent 55%),
+      radial-gradient(circle at 82% 85%, rgba(56, 242, 255, 0.12), transparent 52%),
+      linear-gradient(150deg, #13131b 0%, #09090d 100%);
   }
 
   .fallback-title {
-    font-size: 1.15rem;
+    font-size: 1.18rem;
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.18;
-    color: var(--accent);
+    color: var(--neon);
+    text-shadow: 0 0 28px rgba(200, 255, 46, 0.25);
   }
 
   .collection[data-cols='5'] .fallback-title {
@@ -853,10 +893,10 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     padding: 0.18rem 0.5rem;
     border-radius: 6px;
     font-size: 0.68rem;
-    font-weight: 600;
-    background: rgba(10, 10, 12, 0.82);
-    color: var(--accent);
-    border: 1px solid var(--accent-border);
+    font-weight: 700;
+    background: rgba(7, 7, 9, 0.84);
+    color: var(--neon);
+    border: 1px solid var(--neon-border);
     backdrop-filter: blur(8px);
   }
 
@@ -869,9 +909,9 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     border-radius: 6px;
     font-size: 0.66rem;
     font-weight: 600;
-    background: rgba(10, 10, 12, 0.82);
-    color: var(--fg);
-    border: 1px solid var(--border-strong);
+    background: rgba(7, 7, 9, 0.84);
+    color: var(--cyan);
+    border: 1px solid var(--cyan-border);
     backdrop-filter: blur(8px);
   }
 
@@ -1024,8 +1064,9 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     padding: 2rem;
     text-align: center;
     background:
-      radial-gradient(circle at 22% 18%, rgba(232, 184, 75, 0.18), transparent 58%),
-      linear-gradient(150deg, #17171f 0%, #0c0c10 100%);
+      radial-gradient(circle at 22% 18%, rgba(200, 255, 46, 0.2), transparent 56%),
+      radial-gradient(circle at 82% 85%, rgba(56, 242, 255, 0.12), transparent 52%),
+      linear-gradient(150deg, #13131b 0%, #09090d 100%);
   }
 
   .modal-media :global(.fallback-title) {
@@ -1033,7 +1074,8 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.15;
-    color: var(--accent);
+    color: var(--neon);
+    text-shadow: 0 0 30px rgba(200, 255, 46, 0.25);
   }
 
   .modal-content {
@@ -1060,14 +1102,15 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .modal-tags :global(.tag-trending) {
-    background: var(--accent-surface);
-    color: var(--accent);
-    border-color: var(--accent-border);
+    background: var(--neon-surface);
+    color: var(--neon);
+    border-color: var(--neon-border);
   }
 
   .modal-tags :global(.tag-picked) {
-    background: rgba(255, 255, 255, 0.12);
-    color: var(--fg);
+    background: var(--cyan-surface);
+    color: var(--cyan);
+    border-color: var(--cyan-border);
   }
 
   .modal-title {
@@ -1118,12 +1161,12 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .modal-stats :global(.stat-delta) {
-    background: var(--live-surface);
-    border-color: rgba(52, 211, 153, 0.25);
+    background: var(--cyan-surface);
+    border-color: var(--cyan-border);
   }
 
   .modal-stats :global(.stat-delta .stat-value) {
-    color: var(--live);
+    color: var(--cyan);
   }
 
   .modal-why {
@@ -1212,17 +1255,17 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   .modal-actions :global(.action-primary) {
     display: inline-flex;
     align-items: center;
-    padding: 0.52rem 1rem;
+    padding: 0.52rem 1.05rem;
     border-radius: 999px;
-    background: var(--fg);
-    color: #0a0a0c;
+    background: var(--neon);
+    color: var(--neon-ink);
     font-size: 0.85rem;
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
   }
 
   .modal-actions :global(.action-primary:hover) {
-    background: #ffffff;
+    filter: brightness(1.08);
   }
 
   .modal-actions :global(.action-secondary) {

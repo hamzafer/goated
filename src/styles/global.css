@@ -1,18 +1,21 @@
-/* goated artifacts: obsidian studio archive, full-bleed artifact frames, restrained warm gold accent. */
+/* goated artifacts: obsidian studio gallery with electric volt-lime & cyan accents. */
 :root {
-  --bg: #0a0a0c;
-  --surface: #121216;
-  --surface-hover: #18181e;
+  --bg: #070709;
+  --surface: #101014;
+  --surface-hover: #15151c;
   --border: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.17);
-  --fg: #f5f5f7;
-  --fg-muted: #9393a0;
-  --fg-subtle: #646472;
-  --accent: #e8b84b;
-  --accent-surface: rgba(232, 184, 75, 0.13);
-  --accent-border: rgba(232, 184, 75, 0.34);
-  --live: #34d399;
-  --live-surface: rgba(52, 211, 153, 0.12);
+  --fg: #f4f4f8;
+  --fg-muted: #9494a6;
+  --fg-subtle: #606072;
+  --neon: #c8ff2e;
+  --neon-ink: #070709;
+  --neon-surface: rgba(200, 255, 46, 0.11);
+  --neon-border: rgba(200, 255, 46, 0.36);
+  --neon-glow: rgba(200, 255, 46, 0.18);
+  --cyan: #38f2ff;
+  --cyan-surface: rgba(56, 242, 255, 0.1);
+  --cyan-border: rgba(56, 242, 255, 0.3);
   --radius-sm: 7px;
   --radius: 12px;
   --radius-lg: 16px;
@@ -30,7 +33,12 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(52rem 22rem at 50% -10rem, rgba(200, 255, 46, 0.075), transparent 70%),
+    radial-gradient(36rem 18rem at 85% -6rem, rgba(56, 242, 255, 0.05), transparent 72%),
+    radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
   color: var(--fg);
   font-size: 0.9375rem;
   line-height: 1.5;
@@ -45,7 +53,7 @@ h1, h2, h3, .display {
 a { color: inherit; }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--neon);
   outline-offset: 2px;
   border-radius: 5px;
 }
@@ -81,12 +89,17 @@ a { color: inherit; }
 .skip:focus {
   left: 1rem;
   top: 1rem;
-  background: var(--accent);
-  color: #0a0a0c;
+  background: var(--neon);
+  color: var(--neon-ink);
   padding: 0.5rem 0.875rem;
-  font-weight: 600;
+  font-weight: 700;
   border-radius: var(--radius-sm);
   z-index: 100;
+}
+
+@keyframes pulseDot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(200, 255, 46, 0.55); }
+  50% { box-shadow: 0 0 0 5px rgba(200, 255, 46, 0); }
 }
 
 @media (max-width: 38rem) {
