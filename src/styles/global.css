@@ -11,7 +11,7 @@
   --epic: #b45cff;
   --rare: #3c9bff;
   --common: #9a9fbd;
-  --stamp: #e8432f;
+  --stamp: #c22a19;
   --focus: #ffe36b;
   color-scheme: dark;
   font-family: 'Archivo', system-ui, sans-serif;
@@ -33,6 +33,8 @@ body {
 
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+/* On card stock the yellow ring disappears; use ink there. */
+.on-stock :focus-visible { outline-color: var(--ink); }
 
 .wrap { width: min(100% - 2rem, 76rem); margin-inline: auto; }
 .wide { font-stretch: 125%; }
