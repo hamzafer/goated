@@ -19,7 +19,7 @@ const fromHamza = pick.from_hamza === 'liked' ? 'Hamza liked this' : pick.from_h
 ---
 
 <li class:list={['pick', { lead }]}>
-  <span class:list={['rank', 'num', { 'rank-lead': lead }]} aria-label={`Number ${pick.rank}`}>{pick.rank}</span>
+  <span class:list={['rank', 'num', { 'rank-lead': lead }]}><span class="sr-only">Number </span>{pick.rank}</span>
   <div class="body">
     {image && (
       <a class="shot" href={post} tabindex="-1" aria-hidden="true">
@@ -27,12 +27,14 @@ const fromHamza = pick.from_hamza === 'liked' ? 'Hamza liked this' : pick.from_h
       </a>
     )}
     <h2 class="title">{pick.title}</h2>
-    <p class="by muted">
-      by <a href={`https://x.com/${encodeURIComponent(pick.creator.handle)}`}>@{pick.creator.handle}</a>
-      {pick.model && <span>, made with {pick.model}</span>}
-    </p>
+    {(pick.creator?.handle || pick.model) && (
+      <p class="by muted">
+        {pick.creator?.handle && <>by <a href={`https://x.com/${encodeURIComponent(pick.creator.handle)}`}>@{pick.creator.handle}</a></>}
+        {pick.model && <span>{pick.creator?.handle ? ', made' : 'Made'} with {pick.model}</span>}
+      </p>
+    )}
     {fromHamza && <p class="hz">{fromHamza}</p>}
-    <p class="why">{pick.why}</p>
+    {pick.why && <p class="why">{pick.why}</p>}
     {stats.length > 0 && (
       <p class="stats num muted">{stats.map(([v, l]) => <span><b>{v}</b> {l}</span>)}</p>
     )}
@@ -52,6 +54,7 @@ const fromHamza = pick.from_hamza === 'liked' ? 'Hamza liked this' : pick.from_h
 
 <style>
   .pick { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0 1.25rem; padding-block: 2rem; border-top: 1px solid var(--rule); }
+  .body { min-width: 0; overflow-wrap: anywhere; }
   .rank { font-size: 4.5rem; font-weight: 800; font-stretch: 75%; line-height: 0.8; color: var(--brass); text-align: right; letter-spacing: -0.04em; }
   .lead { grid-template-columns: 1fr; border-top: 0; padding-top: 0; }
   .lead .rank { font-size: clamp(9rem, 34vw, 17rem); text-align: left; margin-bottom: 0.1em; }

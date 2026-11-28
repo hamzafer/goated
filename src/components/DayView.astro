@@ -11,12 +11,12 @@ const dayUrl = (d: string) => `${base}day/${d}/`;
 
 <article class="wrap">
   <header class="day">
-    <p class="date muted"><time datetime={drop.date}>{longDate(drop.date)}</time>, {drop.picks.length} builds</p>
-    {drop.title && <h1>{drop.title}</h1>}
+    <p class="date muted"><time datetime={drop.date}>{longDate(drop.date)}</time>, {drop.picks.length} {drop.picks.length === 1 ? 'build' : 'builds'}</p>
+    <h1>{drop.title ?? longDate(drop.date)}</h1>
     {drop.intro && <p class="intro muted">{drop.intro}</p>}
   </header>
   {drop.picks.length ? (
-    <ol class="chart">{drop.picks.map((p, i) => <PickRow pick={p} lead={i === 0} />)}</ol>
+    <ol class="chart" role="list">{drop.picks.map((p, i) => <PickRow pick={p} lead={i === 0} />)}</ol>
   ) : (
     <p class="muted">No builds made the cut today. Check yesterday below.</p>
   )}

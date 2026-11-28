@@ -32,12 +32,24 @@ const DATA_DIR = join(process.cwd(), 'data');
 const DAY_FILE = /^\d{4}-\d{2}-\d{2}\.json$/;
 
 function load(file: string): Drop {
-  const drop = JSON.parse(readFileSync(join(DATA_DIR, file), 'utf-8')) as Drop;
+  let drop: Drop;
+  try {
+    drop = JSON.parse(readFileSync(join(DATA_DIR, file), 'utf-8')) as Drop;
+  } catch (e) {
+    throw new Error(`${file}: ${(e as Error).message}`);
+  }
   if (drop.date !== file.replace('.json', '')) {
     throw new Error(`${file}: "date" must match the filename`);
   }
   if (!Array.isArray(drop.picks)) throw new Error(`${file}: "picks" must be a list`);
-  drop.picks = [...drop.picks].sort((a, b) => a.rank - b.rank);
+  // A pick without a title cannot be shown; skip it instead of failing the whole site.
+  // Order by rank (missing ranks last, ties keep file order), then number them 1..n
+  // so the chart always reads as a clean countdown.
+  drop.picks = drop.picks
+    .map((p, i) => ({ p, i }))
+    .filter(({ p }) => p && typeof p.title === 'string' && p.title.trim())
+    .sort((a, b) => (a.p.rank ?? Infinity) - (b.p.rank ?? Infinity) || a.i - b.i)
+    .map(({ p }, i) => ({ ...p, rank: i + 1 }));
   return drop;
 }
 

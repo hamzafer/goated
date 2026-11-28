@@ -31,6 +31,8 @@ a:hover { text-decoration-color: var(--ink); }
 .muted { color: var(--muted); }
 .num { font-variant-numeric: tabular-nums; }
 
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; background: var(--ink); color: var(--bg); padding: 0.5rem 1rem; z-index: 10; }
 

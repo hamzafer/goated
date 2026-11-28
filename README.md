@@ -13,7 +13,7 @@ The goated bot writes `data/YYYY-MM-DD.json` (and updates `data/featured.json`) 
 
 ## Day file format
 
-`date` must match the filename. Picks are shown in `rank` order, and rank 1 is set large at the top.
+`date` must match the filename. Picks are shown in `rank` order (ties keep file order, missing ranks go last) and numbered 1 to n, with number one set large at the top. A pick without a `title` is skipped.
 
     {
       "date": "2026-11-28", "title": "...", "intro": "...",
