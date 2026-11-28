@@ -1,5 +1,5 @@
 ---
-import { compact, shortDate, type CollectionItem } from '../lib/drops';
+import { compact, type CollectionItem } from '../lib/drops';
 
 interface Props {
   items: CollectionItem[];
@@ -13,8 +13,8 @@ interface Props {
 const {
   items,
   categories,
-  heading = 'Claude builds',
-  subhead = 'The best things people built with Claude, pulled from X daily and sorted by momentum.',
+  heading = 'goated artifacts',
+  subhead = 'The best Claude builds on X, synced daily and sorted by momentum.',
   backHref,
   backLabel,
 } = Astro.props;
@@ -22,15 +22,15 @@ const {
 const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
 ---
 
-<section class="wrap collection" data-collection>
+<section class="wrap collection" id="collection-root" data-cols="3">
   <header class="intro">
     {backHref && (
       <p class="back-row">
-        <a class="back-link" href={backHref}>&larr; {backLabel ?? 'Back to collection'}</a>
+        <a class="back-link" href={backHref}>&larr; {backLabel ?? 'Back to artifacts'}</a>
       </p>
     )}
     <div class="intro-row">
-      <div>
+      <div class="intro-copy">
         <h1>{heading}</h1>
         <p class="lede">{subhead}</p>
       </div>
@@ -43,31 +43,40 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
           type="search"
           id="collection-search"
           class="search-input"
-          placeholder="Search builds, @creators, models..."
+          placeholder="Search artifacts, @creators, models..."
           autocomplete="off"
-          aria-label="Search builds"
+          aria-label="Search artifacts"
         />
         <kbd class="kbd" aria-hidden="true">/</kbd>
       </div>
     </div>
 
     <div class="toolbar">
-      <div class="sort-group" role="group" aria-label="Sort builds">
-        <button type="button" class="sort-btn active" data-sort="hot" aria-pressed="true">Hot</button>
-        <button type="button" class="sort-btn" data-sort="views" aria-pressed="false">Top views</button>
-        <button type="button" class="sort-btn" data-sort="likes" aria-pressed="false">Most liked</button>
-        <button type="button" class="sort-btn" data-sort="newest" aria-pressed="false">Newest</button>
+      <div class="toolbar-left">
+        <div class="sort-group" role="group" aria-label="Sort artifacts">
+          <button type="button" class="sort-btn active" data-sort="hot" aria-pressed="true">Hot</button>
+          <button type="button" class="sort-btn" data-sort="views" aria-pressed="false">Top views</button>
+          <button type="button" class="sort-btn" data-sort="likes" aria-pressed="false">Most liked</button>
+          <button type="button" class="sort-btn" data-sort="newest" aria-pressed="false">Newest</button>
+        </div>
+
+        <div class="cat-group" role="group" aria-label="Filter by category">
+          <button type="button" class="cat-chip active" data-cat="All" aria-pressed="true">
+            All <span class="chip-count num">{items.length}</span>
+          </button>
+          {categories.map((c) => (
+            <button type="button" class="cat-chip" data-cat={c.name} aria-pressed="false">
+              {c.name} <span class="chip-count num">{c.count}</span>
+            </button>
+          ))}
+        </div>
       </div>
 
-      <div class="cat-group" role="group" aria-label="Filter by category">
-        <button type="button" class="cat-chip active" data-cat="All" aria-pressed="true">
-          All <span class="chip-count num">{items.length}</span>
-        </button>
-        {categories.map((c) => (
-          <button type="button" class="cat-chip" data-cat={c.name} aria-pressed="false">
-            {c.name} <span class="chip-count num">{c.count}</span>
-          </button>
-        ))}
+      <div class="density-group" role="group" aria-label="Columns per row">
+        <span class="density-label">Tiles</span>
+        <button type="button" class="col-btn active" data-col="3" aria-pressed="true">3</button>
+        <button type="button" class="col-btn" data-col="4" aria-pressed="false">4</button>
+        <button type="button" class="col-btn" data-col="5" aria-pressed="false">5</button>
       </div>
     </div>
   </header>
@@ -83,27 +92,23 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
         data-likes={item.likes}
         data-date={item.postDate}
         data-search={`${item.title} ${item.handle} ${item.creatorName ?? ''} ${item.model} ${item.category} ${item.why}`.toLowerCase()}
-        style={`--i:${Math.min(idx, 12)}`}
       >
         <article class="card">
           <button type="button" class="card-trigger" data-open={item.id}>
             <span class="thumb-stage">
-              <span class="thumb-frame">
-                {item.image ? (
-                  <img
-                    src={item.image}
-                    alt=""
-                    loading={idx < 6 ? 'eager' : 'lazy'}
-                    decoding="async"
-                    referrerpolicy="no-referrer"
-                  />
-                ) : (
-                  <span class="thumb-fallback" aria-hidden="true">
-                    <span class="fallback-cat">{item.category}</span>
-                    <span class="fallback-title">{item.title}</span>
-                  </span>
-                )}
-              </span>
+              {item.image ? (
+                <img
+                  src={item.image}
+                  alt=""
+                  loading={idx < 8 ? 'eager' : 'lazy'}
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                />
+              ) : (
+                <span class="thumb-fallback" aria-hidden="true">
+                  <span class="fallback-title display">{item.title}</span>
+                </span>
+              )}
               {item.trending && <span class="badge-trending">Trending</span>}
               {item.fromHamza && (
                 <span class="badge-picked" title={`Hamza ${item.fromHamza}`}>
@@ -115,11 +120,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
             <span class="card-meta">
               <span class="card-title">{item.title}</span>
               <span class="card-sub">
-                <span class="card-creator">
-                  <span>{item.handle}</span>
-                  <span class="sep" aria-hidden="true">·</span>
-                  <span class="card-cat">{item.category}</span>
-                </span>
+                <span class="card-creator">{item.handle}</span>
                 <span class="card-views num">{compact(item.views)} views</span>
               </span>
             </span>
@@ -130,7 +131,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   </ul>
 
   <div class="empty-state" id="empty-state" hidden>
-    <p>No builds match that filter.</p>
+    <p>No artifacts match that filter.</p>
     <button type="button" class="reset-btn" id="reset-filters">Reset filters</button>
   </div>
 </section>
@@ -159,7 +160,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
           <span>Prompt</span>
           <div class="prompt-actions">
             <a id="modal-prompt-source" class="prompt-link" target="_blank" rel="noopener noreferrer" hidden>
-              Source post ↗
+              Source post
             </a>
             <button type="button" id="copy-prompt" class="copy-btn">Copy</button>
           </div>
@@ -181,12 +182,14 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   const items = dataEl ? JSON.parse(dataEl.textContent || '[]') : [];
   const byId = new Map(items.map((it) => [String(it.id), it]));
 
+  const root = document.getElementById('collection-root');
   const grid = document.getElementById('collection-grid');
   const emptyState = document.getElementById('empty-state');
   const resetBtn = document.getElementById('reset-filters');
   const searchInput = document.getElementById('collection-search');
   const sortBtns = Array.from(document.querySelectorAll('.sort-btn'));
   const catBtns = Array.from(document.querySelectorAll('.cat-chip'));
+  const colBtns = Array.from(document.querySelectorAll('.col-btn'));
 
   const dialog = document.getElementById('detail-dialog');
   const closeBtn = document.getElementById('modal-close');
@@ -222,6 +225,29 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     const [, m, d] = clean.split('-').map(Number);
     return m && d ? `${MONTHS[m - 1]} ${d}` : clean;
   };
+
+  function setCols(cols, persist = true) {
+    const valid = ['3', '4', '5'].includes(String(cols)) ? String(cols) : '3';
+    if (root) root.dataset.cols = valid;
+    document.documentElement.style.setProperty('--wrap-max', valid === '5' ? '96rem' : valid === '4' ? '90rem' : '84rem');
+    colBtns.forEach((b) => {
+      const active = b.dataset.col === valid;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    if (persist) {
+      try { localStorage.setItem('goated:cols', valid); } catch {}
+    }
+  }
+
+  try {
+    const savedCols = localStorage.getItem('goated:cols');
+    if (savedCols) setCols(savedCols, false);
+  } catch {}
+
+  colBtns.forEach((btn) => {
+    btn.addEventListener('click', () => setCols(btn.dataset.col || '3', true));
+  });
 
   function applyState() {
     if (!grid) return;
@@ -314,7 +340,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
       a.className = 'note-link';
-      a.textContent = rawUrl.includes('x.com/') ? 'follow-up post on X ↗' : rawUrl.replace(/^https?:\/\//, '');
+      a.textContent = rawUrl.includes('x.com/') ? 'follow-up post on X' : rawUrl.replace(/^https?:\/\//, '');
       container.appendChild(a);
       if (trailing) container.appendChild(document.createTextNode(trailing));
       lastIndex = match.index + match[0].length;
@@ -328,7 +354,6 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     const item = byId.get(String(id));
     if (!item || !dialog) return;
 
-    // Media
     modalMedia.textContent = '';
     if (item.image) {
       const img = document.createElement('img');
@@ -339,17 +364,13 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     } else {
       const fb = document.createElement('div');
       fb.className = 'modal-fallback';
-      const c = document.createElement('span');
-      c.className = 'fallback-cat';
-      c.textContent = item.category;
       const t = document.createElement('span');
-      t.className = 'fallback-title';
+      t.className = 'fallback-title display';
       t.textContent = item.title;
-      fb.append(c, t);
+      fb.append(t);
       modalMedia.appendChild(fb);
     }
 
-    // Tags
     modalTags.textContent = '';
     const addTag = (label, cls) => {
       const span = document.createElement('span');
@@ -362,7 +383,6 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     addTag(item.model, 'tag-model');
     if (item.fromHamza) addTag(`Hamza ${item.fromHamza}`, 'tag-picked');
 
-    // Title & byline
     modalTitle.textContent = item.title;
     modalByline.textContent = '';
     modalByline.appendChild(document.createTextNode('by '));
@@ -373,10 +393,9 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     creatorLink.textContent = item.handle;
     modalByline.appendChild(creatorLink);
     if (item.postDate) {
-      modalByline.appendChild(document.createTextNode(` · ${shortDate(item.postDate)}`));
+      modalByline.appendChild(document.createTextNode(` on ${shortDate(item.postDate)}`));
     }
 
-    // Stats
     modalStats.textContent = '';
     const addStat = (label, value, highlight) => {
       const box = document.createElement('div');
@@ -397,10 +416,8 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
       addStat('24h delta', `+${compact(item.viewsDelta)}`, true);
     }
 
-    // Description
     modalWhy.textContent = item.why;
 
-    // Prompt
     if (item.prompt) {
       activePromptText = item.prompt;
       modalPrompt.textContent = item.prompt;
@@ -417,7 +434,6 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
       modalPromptWrap.hidden = true;
     }
 
-    // Note
     if (item.note) {
       renderNoteWithLinks(modalNote, item.note);
       modalNote.hidden = false;
@@ -425,7 +441,6 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
       modalNote.hidden = true;
     }
 
-    // Actions
     modalActions.textContent = '';
     const makeBtn = (href, label, primary) => {
       const a = document.createElement('a');
@@ -433,7 +448,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
       a.className = primary ? 'action-primary' : 'action-secondary';
-      a.textContent = `${label} ↗`;
+      a.textContent = label;
       return a;
     };
     if (item.artifactUrl) {
@@ -500,7 +515,6 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     }
   });
 
-  // Support direct links to a build via #build-<id>
   if (location.hash.startsWith('#build-')) {
     const targetId = location.hash.slice('#build-'.length);
     if (byId.has(targetId)) openDetail(targetId, false);
@@ -532,17 +546,20 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     gap: 1.25rem;
   }
 
+  .intro-copy {
+    min-width: 0;
+  }
+
   h1 {
     margin: 0;
-    font-size: clamp(1.75rem, 3.6vw, 2.35rem);
-    font-weight: 800;
-    letter-spacing: -0.035em;
-    line-height: 1.1;
+    font-size: clamp(1.85rem, 3.6vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
   }
 
   .lede {
     margin: 0.45rem 0 0;
-    max-width: 54ch;
     color: var(--fg-muted);
     font-size: 0.9375rem;
   }
@@ -565,8 +582,8 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
 
   .search-input {
     width: 100%;
-    padding: 0.55rem 2.2rem 0.55rem 2.25rem;
-    border-radius: 10px;
+    padding: 0.52rem 2.2rem 0.52rem 2.2rem;
+    border-radius: 9px;
     border: 1px solid var(--border);
     background: var(--surface);
     color: var(--fg);
@@ -587,11 +604,10 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
 
   .kbd {
     position: absolute;
-    right: 0.65rem;
-    padding: 0.05rem 0.4rem;
-    border-radius: 5px;
+    right: 0.6rem;
+    padding: 0.04rem 0.38rem;
+    border-radius: 4px;
     border: 1px solid var(--border);
-    background: rgba(255, 255, 255, 0.04);
     color: var(--fg-subtle);
     font-size: 0.7rem;
     font-family: 'JetBrains Mono', monospace;
@@ -604,17 +620,24 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     align-items: center;
     justify-content: space-between;
     gap: 0.85rem;
-    margin: 1.5rem 0 1.5rem;
-    padding-bottom: 1.15rem;
+    margin: 1.45rem 0 1.5rem;
+    padding-bottom: 1rem;
     border-bottom: 1px solid var(--border);
+  }
+
+  .toolbar-left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem;
   }
 
   .sort-group {
     display: inline-flex;
     flex-wrap: wrap;
-    gap: 0.25rem;
+    gap: 0.2rem;
     padding: 0.2rem;
-    border-radius: 10px;
+    border-radius: 9px;
     background: var(--surface);
     border: 1px solid var(--border);
   }
@@ -624,8 +647,8 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     border: 0;
     background: transparent;
     color: var(--fg-muted);
-    padding: 0.4rem 0.75rem;
-    border-radius: 7px;
+    padding: 0.36rem 0.7rem;
+    border-radius: 6px;
     font: inherit;
     font-size: 0.8125rem;
     font-weight: 500;
@@ -646,35 +669,34 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   .cat-group {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
+    gap: 0.35rem;
   }
 
   .cat-chip {
     appearance: none;
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
-    padding: 0.38rem 0.75rem;
+    gap: 0.3rem;
+    padding: 0.34rem 0.7rem;
     border-radius: 999px;
-    border: 1px solid var(--border);
-    background: transparent;
+    border: 1px solid transparent;
+    background: rgba(255, 255, 255, 0.04);
     color: var(--fg-muted);
     font: inherit;
     font-size: 0.8rem;
     font-weight: 500;
     cursor: pointer;
-    transition: background 0.15s, color 0.15s, border-color 0.15s;
+    transition: background 0.15s, color 0.15s;
   }
 
   .cat-chip:hover {
     color: var(--fg);
-    border-color: var(--border-strong);
+    background: rgba(255, 255, 255, 0.08);
   }
 
   .cat-chip.active {
     background: var(--fg);
-    color: #111113;
-    border-color: var(--fg);
+    color: #0a0a0c;
     font-weight: 600;
   }
 
@@ -683,18 +705,66 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     opacity: 0.65;
   }
 
+  .density-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    padding: 0.2rem 0.2rem 0.2rem 0.6rem;
+    border-radius: 9px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+
+  .density-label {
+    font-size: 0.75rem;
+    color: var(--fg-subtle);
+    margin-right: 0.25rem;
+  }
+
+  .col-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--fg-muted);
+    min-width: 1.75rem;
+    height: 1.75rem;
+    padding: 0 0.4rem;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  .col-btn:hover {
+    color: var(--fg);
+  }
+
+  .col-btn.active {
+    background: rgba(255, 255, 255, 0.13);
+    color: var(--fg);
+  }
+
+  /* ==================== GRID ==================== */
   .grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.25rem;
+    gap: 1.15rem;
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  .card-item {
-    animation: fadeUp 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-    animation-delay: calc(var(--i, 0) * 30ms);
+  .collection[data-cols='4'] .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .collection[data-cols='5'] .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.85rem;
   }
 
   .card {
@@ -703,14 +773,12 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     background: var(--surface);
     border: 1px solid var(--border);
     overflow: hidden;
-    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+    transition: border-color 0.16s ease, background 0.16s ease;
   }
 
   .card:hover {
-    transform: translateY(-2px);
     background: var(--surface-hover);
     border-color: var(--border-strong);
-    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
   }
 
   .card-trigger {
@@ -733,30 +801,22 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     display: block;
     width: 100%;
     aspect-ratio: 16 / 10;
-    background: var(--stage);
+    background: #0d0d11;
     overflow: hidden;
+    border-bottom: 1px solid var(--border);
   }
 
-  .thumb-frame {
-    position: absolute;
-    inset: 12px;
-    border-radius: 9px;
-    overflow: hidden;
-    background: #0b0b0e;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
-  }
-
-  .thumb-frame img {
+  .thumb-stage img {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.3s ease;
+    transition: transform 0.28s ease;
   }
 
-  .card:hover .thumb-frame img {
+  .card:hover .thumb-stage img {
     transform: scale(1.03);
   }
 
@@ -764,44 +824,37 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     position: absolute;
     inset: 0;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.45rem;
     padding: 1.25rem;
     text-align: center;
     background:
-      radial-gradient(circle at 25% 20%, rgba(245, 185, 66, 0.14), transparent 55%),
-      linear-gradient(145deg, #1a1a22 0%, #0e0e12 100%);
-  }
-
-  .fallback-cat {
-    font-size: 0.65rem;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--fg-muted);
+      radial-gradient(circle at 22% 18%, rgba(232, 184, 75, 0.16), transparent 58%),
+      linear-gradient(150deg, #17171f 0%, #0c0c10 100%);
   }
 
   .fallback-title {
     font-size: 1.15rem;
-    font-weight: 800;
-    letter-spacing: -0.025em;
+    font-weight: 700;
+    letter-spacing: -0.03em;
     line-height: 1.18;
     color: var(--accent);
   }
 
+  .collection[data-cols='5'] .fallback-title {
+    font-size: 0.95rem;
+  }
+
   .badge-trending {
     position: absolute;
-    top: 20px;
-    right: 20px;
+    top: 10px;
+    right: 10px;
     z-index: 2;
-    padding: 0.2rem 0.55rem;
-    border-radius: 999px;
+    padding: 0.18rem 0.5rem;
+    border-radius: 6px;
     font-size: 0.68rem;
     font-weight: 600;
-    letter-spacing: 0.01em;
-    background: rgba(13, 13, 16, 0.82);
+    background: rgba(10, 10, 12, 0.82);
     color: var(--accent);
     border: 1px solid var(--accent-border);
     backdrop-filter: blur(8px);
@@ -809,14 +862,14 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
 
   .badge-picked {
     position: absolute;
-    bottom: 20px;
-    right: 20px;
+    bottom: 10px;
+    right: 10px;
     z-index: 2;
-    padding: 0.18rem 0.5rem;
-    border-radius: 999px;
+    padding: 0.16rem 0.45rem;
+    border-radius: 6px;
     font-size: 0.66rem;
     font-weight: 600;
-    background: rgba(13, 13, 16, 0.82);
+    background: rgba(10, 10, 12, 0.82);
     color: var(--fg);
     border: 1px solid var(--border-strong);
     backdrop-filter: blur(8px);
@@ -825,12 +878,17 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   .card-meta {
     display: flex;
     flex-direction: column;
-    gap: 0.35rem;
-    padding: 0.9rem 1rem 1rem;
+    gap: 0.3rem;
+    padding: 0.85rem 0.95rem 0.95rem;
+  }
+
+  .collection[data-cols='5'] .card-meta {
+    padding: 0.65rem 0.75rem 0.75rem;
+    gap: 0.22rem;
   }
 
   .card-title {
-    font-size: 0.95rem;
+    font-size: 0.92rem;
     font-weight: 600;
     letter-spacing: -0.015em;
     line-height: 1.3;
@@ -841,31 +899,28 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     overflow: hidden;
   }
 
+  .collection[data-cols='5'] .card-title {
+    font-size: 0.84rem;
+  }
+
   .card-sub {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     color: var(--fg-muted);
   }
 
+  .collection[data-cols='5'] .card-sub {
+    font-size: 0.73rem;
+  }
+
   .card-creator {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
     min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-  }
-
-  .sep {
-    opacity: 0.45;
-  }
-
-  .card-cat {
-    color: var(--fg-subtle);
   }
 
   .card-views {
@@ -882,7 +937,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
 
   .reset-btn {
     margin-top: 0.75rem;
-    padding: 0.5rem 1rem;
+    padding: 0.45rem 1rem;
     border-radius: 999px;
     border: 1px solid var(--border-strong);
     background: var(--surface);
@@ -900,14 +955,14 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     padding: 0;
     border: 1px solid var(--border-strong);
     border-radius: var(--radius-lg);
-    background: #141418;
+    background: #121216;
     color: var(--fg);
-    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72);
     overflow: auto;
   }
 
   .detail-dialog::backdrop {
-    background: rgba(5, 5, 8, 0.76);
+    background: rgba(5, 5, 8, 0.78);
     backdrop-filter: blur(6px);
   }
 
@@ -927,7 +982,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     padding: 0;
     border-radius: 999px;
     border: 1px solid rgba(255, 255, 255, 0.16);
-    background: rgba(13, 13, 16, 0.78);
+    background: rgba(10, 10, 12, 0.78);
     color: var(--fg);
     backdrop-filter: blur(8px);
     cursor: pointer;
@@ -946,7 +1001,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     position: relative;
     width: 100%;
     aspect-ratio: 16 / 9;
-    background: #0c0c10;
+    background: #0b0b0f;
     overflow: hidden;
     border-bottom: 1px solid var(--border);
   }
@@ -964,30 +1019,20 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     position: absolute;
     inset: 0;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.5rem;
     padding: 2rem;
     text-align: center;
     background:
-      radial-gradient(circle at 25% 20%, rgba(245, 185, 66, 0.16), transparent 55%),
-      linear-gradient(145deg, #1a1a22 0%, #0e0e12 100%);
-  }
-
-  .modal-media :global(.fallback-cat) {
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--fg-muted);
+      radial-gradient(circle at 22% 18%, rgba(232, 184, 75, 0.18), transparent 58%),
+      linear-gradient(150deg, #17171f 0%, #0c0c10 100%);
   }
 
   .modal-media :global(.fallback-title) {
-    font-size: 1.5rem;
-    font-weight: 800;
-    letter-spacing: -0.025em;
-    line-height: 1.18;
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
     color: var(--accent);
   }
 
@@ -1006,7 +1051,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
 
   .modal-tags :global(.tag) {
     padding: 0.18rem 0.55rem;
-    border-radius: 999px;
+    border-radius: 6px;
     font-size: 0.72rem;
     font-weight: 600;
     background: rgba(255, 255, 255, 0.06);
@@ -1029,7 +1074,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     margin: 0;
     font-size: 1.35rem;
     font-weight: 700;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.03em;
     line-height: 1.2;
   }
 
@@ -1053,7 +1098,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
 
   .modal-stats :global(.stat-cell) {
     padding: 0.6rem 0.75rem;
-    border-radius: 10px;
+    border-radius: 9px;
     background: rgba(255, 255, 255, 0.035);
     border: 1px solid var(--border);
     display: flex;
@@ -1062,7 +1107,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .modal-stats :global(.stat-label) {
-    font-size: 0.7rem;
+    font-size: 0.72rem;
     color: var(--fg-subtle);
   }
 
@@ -1089,7 +1134,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   }
 
   .modal-prompt-wrap {
-    border-radius: 10px;
+    border-radius: 9px;
     border: 1px solid var(--border);
     background: rgba(255, 255, 255, 0.03);
     overflow: hidden;
@@ -1167,10 +1212,10 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   .modal-actions :global(.action-primary) {
     display: inline-flex;
     align-items: center;
-    padding: 0.55rem 1.05rem;
+    padding: 0.52rem 1rem;
     border-radius: 999px;
     background: var(--fg);
-    color: #111113;
+    color: #0a0a0c;
     font-size: 0.85rem;
     font-weight: 600;
     text-decoration: none;
@@ -1183,7 +1228,7 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
   .modal-actions :global(.action-secondary) {
     display: inline-flex;
     align-items: center;
-    padding: 0.55rem 1rem;
+    padding: 0.52rem 0.95rem;
     border-radius: 999px;
     border: 1px solid var(--border-strong);
     color: var(--fg);
@@ -1196,9 +1241,20 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     background: rgba(255, 255, 255, 0.06);
   }
 
-  @media (max-width: 62rem) {
-    .grid {
+  @media (max-width: 72rem) {
+    .collection[data-cols='5'] .grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 58rem) {
+    .grid,
+    .collection[data-cols='4'] .grid,
+    .collection[data-cols='5'] .grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .density-group {
+      display: none;
     }
   }
 
@@ -1206,7 +1262,9 @@ const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
     .collection {
       padding-top: 1.35rem;
     }
-    .grid {
+    .grid,
+    .collection[data-cols='4'] .grid,
+    .collection[data-cols='5'] .grid {
       grid-template-columns: 1fr;
     }
     .search-wrap {
