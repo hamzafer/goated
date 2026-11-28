@@ -1,0 +1,1222 @@
+---
+import { compact, shortDate, type CollectionItem } from '../lib/drops';
+
+interface Props {
+  items: CollectionItem[];
+  categories: { name: string; count: number }[];
+  heading?: string;
+  subhead?: string;
+  backHref?: string;
+  backLabel?: string;
+}
+
+const {
+  items,
+  categories,
+  heading = 'Claude builds',
+  subhead = 'The best things people built with Claude, pulled from X daily and sorted by momentum.',
+  backHref,
+  backLabel,
+} = Astro.props;
+
+const serialized = JSON.stringify(items).replace(/</g, '\\u003c');
+---
+
+<section class="wrap collection" data-collection>
+  <header class="intro">
+    {backHref && (
+      <p class="back-row">
+        <a class="back-link" href={backHref}>&larr; {backLabel ?? 'Back to collection'}</a>
+      </p>
+    )}
+    <div class="intro-row">
+      <div>
+        <h1>{heading}</h1>
+        <p class="lede">{subhead}</p>
+      </div>
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6" />
+          <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <input
+          type="search"
+          id="collection-search"
+          class="search-input"
+          placeholder="Search builds, @creators, models..."
+          autocomplete="off"
+          aria-label="Search builds"
+        />
+        <kbd class="kbd" aria-hidden="true">/</kbd>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="sort-group" role="group" aria-label="Sort builds">
+        <button type="button" class="sort-btn active" data-sort="hot" aria-pressed="true">Hot</button>
+        <button type="button" class="sort-btn" data-sort="views" aria-pressed="false">Top views</button>
+        <button type="button" class="sort-btn" data-sort="likes" aria-pressed="false">Most liked</button>
+        <button type="button" class="sort-btn" data-sort="newest" aria-pressed="false">Newest</button>
+      </div>
+
+      <div class="cat-group" role="group" aria-label="Filter by category">
+        <button type="button" class="cat-chip active" data-cat="All" aria-pressed="true">
+          All <span class="chip-count num">{items.length}</span>
+        </button>
+        {categories.map((c) => (
+          <button type="button" class="cat-chip" data-cat={c.name} aria-pressed="false">
+            {c.name} <span class="chip-count num">{c.count}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+  </header>
+
+  <ul class="grid" id="collection-grid" role="list">
+    {items.map((item, idx) => (
+      <li
+        class="card-item"
+        data-id={item.id}
+        data-category={item.category}
+        data-hot={item.hotScore}
+        data-views={item.views}
+        data-likes={item.likes}
+        data-date={item.postDate}
+        data-search={`${item.title} ${item.handle} ${item.creatorName ?? ''} ${item.model} ${item.category} ${item.why}`.toLowerCase()}
+        style={`--i:${Math.min(idx, 12)}`}
+      >
+        <article class="card">
+          <button type="button" class="card-trigger" data-open={item.id}>
+            <span class="thumb-stage">
+              <span class="thumb-frame">
+                {item.image ? (
+                  <img
+                    src={item.image}
+                    alt=""
+                    loading={idx < 6 ? 'eager' : 'lazy'}
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                  />
+                ) : (
+                  <span class="thumb-fallback" aria-hidden="true">
+                    <span class="fallback-cat">{item.category}</span>
+                    <span class="fallback-title">{item.title}</span>
+                  </span>
+                )}
+              </span>
+              {item.trending && <span class="badge-trending">Trending</span>}
+              {item.fromHamza && (
+                <span class="badge-picked" title={`Hamza ${item.fromHamza}`}>
+                  {item.fromHamza === 'bookmarked' ? 'Saved' : 'Liked'}
+                </span>
+              )}
+            </span>
+
+            <span class="card-meta">
+              <span class="card-title">{item.title}</span>
+              <span class="card-sub">
+                <span class="card-creator">
+                  <span>{item.handle}</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span class="card-cat">{item.category}</span>
+                </span>
+                <span class="card-views num">{compact(item.views)} views</span>
+              </span>
+            </span>
+          </button>
+        </article>
+      </li>
+    ))}
+  </ul>
+
+  <div class="empty-state" id="empty-state" hidden>
+    <p>No builds match that filter.</p>
+    <button type="button" class="reset-btn" id="reset-filters">Reset filters</button>
+  </div>
+</section>
+
+<dialog class="detail-dialog" id="detail-dialog" aria-labelledby="modal-title">
+  <div class="modal-shell">
+    <button type="button" class="modal-close" id="modal-close" aria-label="Close details">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+      </svg>
+    </button>
+
+    <div class="modal-media" id="modal-media"></div>
+
+    <div class="modal-content">
+      <div class="modal-tags" id="modal-tags"></div>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p class="modal-byline" id="modal-byline"></p>
+
+      <div class="modal-stats num" id="modal-stats"></div>
+
+      <p class="modal-why" id="modal-why"></p>
+
+      <div class="modal-prompt-wrap" id="modal-prompt-wrap" hidden>
+        <div class="prompt-header">
+          <span>Prompt</span>
+          <div class="prompt-actions">
+            <a id="modal-prompt-source" class="prompt-link" target="_blank" rel="noopener noreferrer" hidden>
+              Source post ↗
+            </a>
+            <button type="button" id="copy-prompt" class="copy-btn">Copy</button>
+          </div>
+        </div>
+        <blockquote id="modal-prompt" class="mono"></blockquote>
+      </div>
+
+      <p class="modal-note" id="modal-note" hidden></p>
+
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+</dialog>
+
+<script type="application/json" id="collection-data" set:html={serialized} />
+
+<script>
+  const dataEl = document.getElementById('collection-data');
+  const items = dataEl ? JSON.parse(dataEl.textContent || '[]') : [];
+  const byId = new Map(items.map((it) => [String(it.id), it]));
+
+  const grid = document.getElementById('collection-grid');
+  const emptyState = document.getElementById('empty-state');
+  const resetBtn = document.getElementById('reset-filters');
+  const searchInput = document.getElementById('collection-search');
+  const sortBtns = Array.from(document.querySelectorAll('.sort-btn'));
+  const catBtns = Array.from(document.querySelectorAll('.cat-chip'));
+
+  const dialog = document.getElementById('detail-dialog');
+  const closeBtn = document.getElementById('modal-close');
+  const modalMedia = document.getElementById('modal-media');
+  const modalTags = document.getElementById('modal-tags');
+  const modalTitle = document.getElementById('modal-title');
+  const modalByline = document.getElementById('modal-byline');
+  const modalStats = document.getElementById('modal-stats');
+  const modalWhy = document.getElementById('modal-why');
+  const modalPromptWrap = document.getElementById('modal-prompt-wrap');
+  const modalPrompt = document.getElementById('modal-prompt');
+  const modalPromptSource = document.getElementById('modal-prompt-source');
+  const copyPromptBtn = document.getElementById('copy-prompt');
+  const modalNote = document.getElementById('modal-note');
+  const modalActions = document.getElementById('modal-actions');
+
+  let currentSort = 'hot';
+  let currentCat = 'All';
+  let currentQuery = '';
+  let activePromptText = '';
+
+  const compact = (n) => {
+    if (n == null || !Number.isFinite(n)) return '0';
+    if (n >= 1e6) return `${(n / 1e6).toFixed(n >= 1e8 ? 0 : 1).replace(/\.0$/, '')}M`;
+    if (n >= 1e4) return `${Math.round(n / 1e3)}K`;
+    if (n >= 1e3) return `${(n / 1e3).toFixed(1).replace(/\.0$/, '')}K`;
+    return String(n);
+  };
+
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const shortDate = (iso) => {
+    const clean = String(iso || '').slice(0, 10);
+    const [, m, d] = clean.split('-').map(Number);
+    return m && d ? `${MONTHS[m - 1]} ${d}` : clean;
+  };
+
+  function applyState() {
+    if (!grid) return;
+    const cards = Array.from(grid.children);
+
+    cards.sort((a, b) => {
+      if (currentSort === 'views') return Number(b.dataset.views) - Number(a.dataset.views);
+      if (currentSort === 'likes') return Number(b.dataset.likes) - Number(a.dataset.likes);
+      if (currentSort === 'newest') return String(b.dataset.date).localeCompare(String(a.dataset.date));
+      return Number(b.dataset.hot) - Number(a.dataset.hot) || Number(b.dataset.views) - Number(a.dataset.views);
+    });
+
+    const q = currentQuery.trim().toLowerCase();
+    let visibleCount = 0;
+
+    for (const card of cards) {
+      const matchesCat = currentCat === 'All' || card.dataset.category === currentCat;
+      const matchesQ = !q || (card.dataset.search || '').includes(q);
+      const show = matchesCat && matchesQ;
+      card.hidden = !show;
+      if (show) visibleCount++;
+      grid.appendChild(card);
+    }
+
+    if (emptyState) emptyState.hidden = visibleCount > 0;
+  }
+
+  sortBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentSort = btn.dataset.sort || 'hot';
+      sortBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      applyState();
+    });
+  });
+
+  catBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentCat = btn.dataset.cat || 'All';
+      catBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      applyState();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      currentQuery = searchInput.value;
+      applyState();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      currentCat = 'All';
+      currentQuery = '';
+      if (searchInput) searchInput.value = '';
+      catBtns.forEach((b) => {
+        const active = b.dataset.cat === 'All';
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      applyState();
+    });
+  }
+
+  function renderNoteWithLinks(container, text) {
+    container.textContent = '';
+    const urlRegex = /(https?:\/\/[^\s)]+)/g;
+    let lastIndex = 0;
+    let match;
+    while ((match = urlRegex.exec(text)) !== null) {
+      if (match.index > lastIndex) {
+        container.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+      }
+      let rawUrl = match[0];
+      let trailing = '';
+      while (/[.,;:!?]$/.test(rawUrl)) {
+        trailing = rawUrl.slice(-1) + trailing;
+        rawUrl = rawUrl.slice(0, -1);
+      }
+      const a = document.createElement('a');
+      a.href = rawUrl;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.className = 'note-link';
+      a.textContent = rawUrl.includes('x.com/') ? 'follow-up post on X ↗' : rawUrl.replace(/^https?:\/\//, '');
+      container.appendChild(a);
+      if (trailing) container.appendChild(document.createTextNode(trailing));
+      lastIndex = match.index + match[0].length;
+    }
+    if (lastIndex < text.length) {
+      container.appendChild(document.createTextNode(text.slice(lastIndex)));
+    }
+  }
+
+  function openDetail(id, updateHash = true) {
+    const item = byId.get(String(id));
+    if (!item || !dialog) return;
+
+    // Media
+    modalMedia.textContent = '';
+    if (item.image) {
+      const img = document.createElement('img');
+      img.src = item.image;
+      img.alt = '';
+      img.referrerPolicy = 'no-referrer';
+      modalMedia.appendChild(img);
+    } else {
+      const fb = document.createElement('div');
+      fb.className = 'modal-fallback';
+      const c = document.createElement('span');
+      c.className = 'fallback-cat';
+      c.textContent = item.category;
+      const t = document.createElement('span');
+      t.className = 'fallback-title';
+      t.textContent = item.title;
+      fb.append(c, t);
+      modalMedia.appendChild(fb);
+    }
+
+    // Tags
+    modalTags.textContent = '';
+    const addTag = (label, cls) => {
+      const span = document.createElement('span');
+      span.className = `tag ${cls || ''}`.trim();
+      span.textContent = label;
+      modalTags.appendChild(span);
+    };
+    if (item.trending) addTag('Trending', 'tag-trending');
+    addTag(item.category, 'tag-cat');
+    addTag(item.model, 'tag-model');
+    if (item.fromHamza) addTag(`Hamza ${item.fromHamza}`, 'tag-picked');
+
+    // Title & byline
+    modalTitle.textContent = item.title;
+    modalByline.textContent = '';
+    modalByline.appendChild(document.createTextNode('by '));
+    const creatorLink = document.createElement('a');
+    creatorLink.href = `https://x.com/${item.handle.replace(/^@/, '')}`;
+    creatorLink.target = '_blank';
+    creatorLink.rel = 'noopener noreferrer';
+    creatorLink.textContent = item.handle;
+    modalByline.appendChild(creatorLink);
+    if (item.postDate) {
+      modalByline.appendChild(document.createTextNode(` · ${shortDate(item.postDate)}`));
+    }
+
+    // Stats
+    modalStats.textContent = '';
+    const addStat = (label, value, highlight) => {
+      const box = document.createElement('div');
+      box.className = `stat-cell ${highlight ? 'stat-delta' : ''}`.trim();
+      const k = document.createElement('span');
+      k.className = 'stat-label';
+      k.textContent = label;
+      const v = document.createElement('strong');
+      v.className = 'stat-value';
+      v.textContent = value;
+      box.append(k, v);
+      modalStats.appendChild(box);
+    };
+    addStat('Views', compact(item.views));
+    addStat('Likes', compact(item.likes));
+    addStat('Reposts', compact(item.reposts));
+    if (item.viewsDelta && item.viewsDelta > 0) {
+      addStat('24h delta', `+${compact(item.viewsDelta)}`, true);
+    }
+
+    // Description
+    modalWhy.textContent = item.why;
+
+    // Prompt
+    if (item.prompt) {
+      activePromptText = item.prompt;
+      modalPrompt.textContent = item.prompt;
+      modalPromptWrap.hidden = false;
+      if (item.promptUrl) {
+        modalPromptSource.href = item.promptUrl;
+        modalPromptSource.hidden = false;
+      } else {
+        modalPromptSource.hidden = true;
+      }
+      copyPromptBtn.textContent = 'Copy';
+    } else {
+      activePromptText = '';
+      modalPromptWrap.hidden = true;
+    }
+
+    // Note
+    if (item.note) {
+      renderNoteWithLinks(modalNote, item.note);
+      modalNote.hidden = false;
+    } else {
+      modalNote.hidden = true;
+    }
+
+    // Actions
+    modalActions.textContent = '';
+    const makeBtn = (href, label, primary) => {
+      const a = document.createElement('a');
+      a.href = href;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.className = primary ? 'action-primary' : 'action-secondary';
+      a.textContent = `${label} ↗`;
+      return a;
+    };
+    if (item.artifactUrl) {
+      modalActions.appendChild(makeBtn(item.artifactUrl, item.artifactLabel || 'Open live', true));
+    }
+    if (item.repoUrl) {
+      modalActions.appendChild(makeBtn(item.repoUrl, 'Source code', !item.artifactUrl));
+    }
+    modalActions.appendChild(makeBtn(item.postUrl, 'Post on X', !item.artifactUrl && !item.repoUrl));
+
+    if (updateHash) {
+      history.replaceState(null, '', `#build-${item.id}`);
+    }
+    if (!dialog.open) dialog.showModal();
+  }
+
+  function closeDetail() {
+    if (dialog && dialog.open) dialog.close();
+    if (location.hash.startsWith('#build-')) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const trigger = e.target instanceof Element ? e.target.closest('[data-open]') : null;
+    if (trigger) {
+      openDetail(trigger.getAttribute('data-open'));
+    }
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', closeDetail);
+
+  if (dialog) {
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) closeDetail();
+    });
+    dialog.addEventListener('close', () => {
+      if (location.hash.startsWith('#build-')) {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+    });
+  }
+
+  if (copyPromptBtn) {
+    copyPromptBtn.addEventListener('click', async () => {
+      if (!activePromptText) return;
+      try {
+        await navigator.clipboard.writeText(activePromptText);
+        copyPromptBtn.textContent = 'Copied';
+        setTimeout(() => { copyPromptBtn.textContent = 'Copy'; }, 1600);
+      } catch {
+        copyPromptBtn.textContent = 'Failed';
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && document.activeElement !== searchInput && !dialog?.open) {
+      const tag = document.activeElement?.tagName;
+      if (tag !== 'INPUT' && tag !== 'TEXTAREA') {
+        e.preventDefault();
+        searchInput?.focus();
+      }
+    }
+  });
+
+  // Support direct links to a build via #build-<id>
+  if (location.hash.startsWith('#build-')) {
+    const targetId = location.hash.slice('#build-'.length);
+    if (byId.has(targetId)) openDetail(targetId, false);
+  }
+</script>
+
+<style>
+  .collection {
+    padding-top: 2rem;
+  }
+
+  .back-row {
+    margin: 0 0 0.75rem;
+  }
+  .back-link {
+    font-size: 0.8125rem;
+    color: var(--fg-muted);
+    text-decoration: none;
+  }
+  .back-link:hover {
+    color: var(--fg);
+  }
+
+  .intro-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(1.75rem, 3.6vw, 2.35rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.1;
+  }
+
+  .lede {
+    margin: 0.45rem 0 0;
+    max-width: 54ch;
+    color: var(--fg-muted);
+    font-size: 0.9375rem;
+  }
+
+  .search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: min(100%, 19rem);
+  }
+
+  .search-icon {
+    position: absolute;
+    left: 0.75rem;
+    width: 1rem;
+    height: 1rem;
+    color: var(--fg-subtle);
+    pointer-events: none;
+  }
+
+  .search-input {
+    width: 100%;
+    padding: 0.55rem 2.2rem 0.55rem 2.25rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.85rem;
+    transition: border-color 0.15s, background 0.15s;
+  }
+
+  .search-input::placeholder {
+    color: var(--fg-subtle);
+  }
+
+  .search-input:focus {
+    outline: none;
+    border-color: var(--border-strong);
+    background: var(--surface-hover);
+  }
+
+  .kbd {
+    position: absolute;
+    right: 0.65rem;
+    padding: 0.05rem 0.4rem;
+    border-radius: 5px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--fg-subtle);
+    font-size: 0.7rem;
+    font-family: 'JetBrains Mono', monospace;
+    pointer-events: none;
+  }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin: 1.5rem 0 1.5rem;
+    padding-bottom: 1.15rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sort-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    padding: 0.2rem;
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+
+  .sort-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--fg-muted);
+    padding: 0.4rem 0.75rem;
+    border-radius: 7px;
+    font: inherit;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  .sort-btn:hover {
+    color: var(--fg);
+  }
+
+  .sort-btn.active {
+    background: rgba(255, 255, 255, 0.11);
+    color: var(--fg);
+    font-weight: 600;
+  }
+
+  .cat-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .cat-chip {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.38rem 0.75rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--fg-muted);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+
+  .cat-chip:hover {
+    color: var(--fg);
+    border-color: var(--border-strong);
+  }
+
+  .cat-chip.active {
+    background: var(--fg);
+    color: #111113;
+    border-color: var(--fg);
+    font-weight: 600;
+  }
+
+  .chip-count {
+    font-size: 0.7rem;
+    opacity: 0.65;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .card-item {
+    animation: fadeUp 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 30ms);
+  }
+
+  .card {
+    height: 100%;
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+    background: var(--surface-hover);
+    border-color: var(--border-strong);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+  }
+
+  .card-trigger {
+    appearance: none;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .thumb-stage {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background: var(--stage);
+    overflow: hidden;
+  }
+
+  .thumb-frame {
+    position: absolute;
+    inset: 12px;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #0b0b0e;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+  }
+
+  .thumb-frame img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+
+  .card:hover .thumb-frame img {
+    transform: scale(1.03);
+  }
+
+  .thumb-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 1.25rem;
+    text-align: center;
+    background:
+      radial-gradient(circle at 25% 20%, rgba(245, 185, 66, 0.14), transparent 55%),
+      linear-gradient(145deg, #1a1a22 0%, #0e0e12 100%);
+  }
+
+  .fallback-cat {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+  }
+
+  .fallback-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.18;
+    color: var(--accent);
+  }
+
+  .badge-trending {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 2;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    background: rgba(13, 13, 16, 0.82);
+    color: var(--accent);
+    border: 1px solid var(--accent-border);
+    backdrop-filter: blur(8px);
+  }
+
+  .badge-picked {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    z-index: 2;
+    padding: 0.18rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.66rem;
+    font-weight: 600;
+    background: rgba(13, 13, 16, 0.82);
+    color: var(--fg);
+    border: 1px solid var(--border-strong);
+    backdrop-filter: blur(8px);
+  }
+
+  .card-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.9rem 1rem 1rem;
+  }
+
+  .card-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+    color: var(--fg);
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .card-sub {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--fg-muted);
+  }
+
+  .card-creator {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .sep {
+    opacity: 0.45;
+  }
+
+  .card-cat {
+    color: var(--fg-subtle);
+  }
+
+  .card-views {
+    color: #d4d4dc;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .empty-state {
+    margin: 3.5rem 0;
+    text-align: center;
+    color: var(--fg-muted);
+  }
+
+  .reset-btn {
+    margin-top: 0.75rem;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* ==================== DETAIL MODAL ==================== */
+  .detail-dialog {
+    width: min(calc(100% - 2rem), 40rem);
+    max-height: calc(100dvh - 2.5rem);
+    padding: 0;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-lg);
+    background: #141418;
+    color: var(--fg);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7);
+    overflow: auto;
+  }
+
+  .detail-dialog::backdrop {
+    background: rgba(5, 5, 8, 0.76);
+    backdrop-filter: blur(6px);
+  }
+
+  .modal-shell {
+    position: relative;
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 0.85rem;
+    right: 0.85rem;
+    z-index: 5;
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(13, 13, 16, 0.78);
+    color: var(--fg);
+    backdrop-filter: blur(8px);
+    cursor: pointer;
+  }
+
+  .modal-close:hover {
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .modal-close svg {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .modal-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #0c0c10;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .modal-media :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .modal-media :global(.modal-fallback) {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 2rem;
+    text-align: center;
+    background:
+      radial-gradient(circle at 25% 20%, rgba(245, 185, 66, 0.16), transparent 55%),
+      linear-gradient(145deg, #1a1a22 0%, #0e0e12 100%);
+  }
+
+  .modal-media :global(.fallback-cat) {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+  }
+
+  .modal-media :global(.fallback-title) {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.18;
+    color: var(--accent);
+  }
+
+  .modal-content {
+    padding: 1.35rem 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .modal-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .modal-tags :global(.tag) {
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--fg-muted);
+    border: 1px solid var(--border);
+  }
+
+  .modal-tags :global(.tag-trending) {
+    background: var(--accent-surface);
+    color: var(--accent);
+    border-color: var(--accent-border);
+  }
+
+  .modal-tags :global(.tag-picked) {
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--fg);
+  }
+
+  .modal-title {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+  }
+
+  .modal-byline {
+    margin: -0.35rem 0 0;
+    font-size: 0.85rem;
+    color: var(--fg-muted);
+  }
+
+  .modal-byline :global(a) {
+    color: var(--fg);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .modal-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+    gap: 0.5rem;
+  }
+
+  .modal-stats :global(.stat-cell) {
+    padding: 0.6rem 0.75rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .modal-stats :global(.stat-label) {
+    font-size: 0.7rem;
+    color: var(--fg-subtle);
+  }
+
+  .modal-stats :global(.stat-value) {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .modal-stats :global(.stat-delta) {
+    background: var(--live-surface);
+    border-color: rgba(52, 211, 153, 0.25);
+  }
+
+  .modal-stats :global(.stat-delta .stat-value) {
+    color: var(--live);
+  }
+
+  .modal-why {
+    margin: 0;
+    color: #d7d7e0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  .modal-prompt-wrap {
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.03);
+    overflow: hidden;
+  }
+
+  .prompt-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--fg-muted);
+  }
+
+  .prompt-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .prompt-link {
+    font-weight: 500;
+    color: var(--fg-muted);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .copy-btn {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--fg);
+    padding: 0.18rem 0.55rem;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 0.72rem;
+    cursor: pointer;
+  }
+
+  .copy-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .modal-prompt-wrap blockquote {
+    margin: 0;
+    padding: 0.75rem;
+    font-size: 0.78rem;
+    line-height: 1.55;
+    color: #c8c8d4;
+    white-space: pre-wrap;
+  }
+
+  .modal-note {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--fg-subtle);
+    font-style: italic;
+  }
+
+  .modal-note :global(.note-link) {
+    color: var(--fg-muted);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .modal-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding-top: 0.35rem;
+  }
+
+  .modal-actions :global(.action-primary) {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 1.05rem;
+    border-radius: 999px;
+    background: var(--fg);
+    color: #111113;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .modal-actions :global(.action-primary:hover) {
+    background: #ffffff;
+  }
+
+  .modal-actions :global(.action-secondary) {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    color: var(--fg);
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .modal-actions :global(.action-secondary:hover) {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  @media (max-width: 62rem) {
+    .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 38rem) {
+    .collection {
+      padding-top: 1.35rem;
+    }
+    .grid {
+      grid-template-columns: 1fr;
+    }
+    .search-wrap {
+      width: 100%;
+    }
+    .kbd {
+      display: none;
+    }
+    .modal-content {
+      padding: 1.15rem;
+    }
+  }
+</style>

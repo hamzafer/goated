@@ -1,8 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import DayView from '../components/DayView.astro';
-import { getLatest } from '../lib/drops';
-const drop = getLatest();
+import CollectionView from '../components/CollectionView.astro';
+import { getCollection } from '../lib/drops';
+
+const { items, categories } = getCollection();
 ---
 
-<Layout><DayView drop={drop} today /></Layout>
+<Layout activeNav="collection">
+  <CollectionView items={items} categories={categories} />
+</Layout>

@@ -1,12 +1,24 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import DayView from '../../components/DayView.astro';
-import { getDrops, longDate, type Drop } from '../../lib/drops';
+import CollectionView from '../../components/CollectionView.astro';
+import { buildCollectionFromDrops, getDrops, longDate, type Drop } from '../../lib/drops';
 
 export function getStaticPaths() {
   return getDrops().map((drop) => ({ params: { date: drop.date }, props: { drop } }));
 }
+
 const { drop } = Astro.props as { drop: Drop };
+const { items, categories } = buildCollectionFromDrops([drop]);
+const base = import.meta.env.BASE_URL;
 ---
 
-<Layout title={longDate(drop.date)}><DayView drop={drop} /></Layout>
+<Layout title={longDate(drop.date)} activeNav="archive">
+  <CollectionView
+    items={items}
+    categories={categories}
+    heading={longDate(drop.date)}
+    subhead={drop.intro ?? `${items.length} builds synced from X on ${longDate(drop.date)}.`}
+    backHref={`${base}archive/`}
+    backLabel="All daily snapshots"
+  />
+</Layout>
