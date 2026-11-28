@@ -1,36 +1,59 @@
 ---
-import PickRow from './PickRow.astro';
+import Card from './Card.astro';
 import { getNeighbours, longDate, type Drop } from '../lib/drops';
+import { RARITIES } from '../lib/rarity';
 
 interface Props { drop: Drop }
 const { drop } = Astro.props;
+const [first, ...rest] = drop.picks;
 const { prev, next } = getNeighbours(drop.date);
 const base = import.meta.env.BASE_URL;
 const dayUrl = (d: string) => `${base}day/${d}/`;
 ---
 
-<article class="wrap">
-  <header class="day">
-    <p class="date muted"><time datetime={drop.date}>{longDate(drop.date)}</time>, {drop.picks.length} {drop.picks.length === 1 ? 'build' : 'builds'}</p>
-    <h1>{drop.title || longDate(drop.date)}</h1>
-    {drop.intro && <p class="intro muted">{drop.intro}</p>}
+<div class="wrap">
+  <header class="pack">
+    <p class="date"><time datetime={drop.date}>{longDate(drop.date)}</time>, {drop.picks.length} {drop.picks.length === 1 ? 'card' : 'cards'}</p>
+    <h1 class="wide">{drop.title || longDate(drop.date)}</h1>
+    {drop.intro && <p class="intro">{drop.intro}</p>}
+    <ul class="legend" aria-label="Card rarity, by views on X">
+      {RARITIES.map((r) => <li><span class:list={['swatch', r.id]} aria-hidden="true" />{r.label}<span class="rule">{r.rule}</span></li>)}
+    </ul>
   </header>
-  {drop.picks.length ? (
-    <ol class="chart" role="list">{drop.picks.map((p, i) => <PickRow pick={p} lead={i === 0} />)}</ol>
+
+  {first ? (
+    <>
+      <ol class="hero-slot" role="list"><Card pick={first} index={0} hero /></ol>
+      {rest.length > 0 && <ol class="grid" role="list">{rest.map((p, i) => <Card pick={p} index={i + 1} />)}</ol>}
+    </>
   ) : (
-    <p class="muted">No builds made the cut today. Check yesterday below.</p>
+    <p class="empty">No cards in this pack. Open the binder to see earlier days.</p>
   )}
+
   <nav class="days" aria-label="Other days">
-    {prev ? <a href={dayUrl(prev)}>Previous day, {longDate(prev)}</a> : <span />}
-    {next && <a href={dayUrl(next)}>Next day, {longDate(next)}</a>}
+    {prev ? <a href={dayUrl(prev)}>Previous pack<span>{longDate(prev)}</span></a> : <span />}
+    {next && <a class="next" href={dayUrl(next)}>Next pack<span>{longDate(next)}</span></a>}
   </nav>
-</article>
+</div>
 
 <style>
-  .day { padding-block: 2.5rem 1rem; }
-  .date { margin: 0; font-size: 0.9375rem; }
-  h1 { margin: 0.5rem 0 0; font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; text-wrap: balance; }
-  .intro { margin: 0.75rem 0 0; max-width: 60ch; }
-  .chart { list-style: none; margin: 0; padding: 0; }
-  .days { display: flex; justify-content: space-between; gap: 1rem; border-top: 3px solid var(--ink); padding-top: 1.25rem; margin-top: 1rem; font-size: 0.9375rem; font-weight: 600; }
+  .pack { padding-block: 2rem 2.5rem; max-width: 52rem; }
+  .date { margin: 0; color: var(--on-table-muted); font-size: 0.9375rem; font-weight: 600; }
+  h1 { margin: 0.5rem 0 0; font-size: clamp(2.25rem, 7vw, 4.5rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.03em; text-wrap: balance; }
+  .intro { margin: 1rem 0 0; max-width: 60ch; color: var(--on-table-muted); font-size: 1.0625rem; }
+  .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 1.5rem 0 0; padding: 0; list-style: none; font-size: 0.8125rem; font-weight: 700; }
+  .legend li { display: flex; align-items: center; gap: 0.375rem; }
+  .rule { color: var(--on-table-muted); font-weight: 500; }
+  .swatch { width: 0.875rem; height: 0.875rem; border-radius: 4px; background: var(--common); }
+  .swatch.legendary { background: var(--legendary); }
+  .swatch.epic { background: var(--epic); }
+  .swatch.rare { background: var(--rare); }
+  .hero-slot, .grid { margin: 0; padding: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 2rem 1.75rem; margin-top: 3rem; }
+  .empty { padding: 3rem 0; color: var(--on-table-muted); }
+  .days { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3.5rem; }
+  .days a { display: grid; padding: 0.75rem 1.125rem; border: 2px solid var(--table-2); border-radius: 12px; text-decoration: none; font-weight: 800; }
+  .days a:hover { border-color: var(--on-table-muted); }
+  .days a span { color: var(--on-table-muted); font-size: 0.8125rem; font-weight: 500; }
+  .days .next { text-align: right; }
 </style>

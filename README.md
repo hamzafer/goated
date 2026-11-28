@@ -36,4 +36,6 @@ Never invent numbers, links or prompts. Only include them if the post or its thr
 
 ## Stack
 
-Astro (static output), plain CSS, Bricolage Grotesque. No client-side JavaScript.
+Astro (static output), plain CSS, Archivo. No client-side JavaScript.
+
+Each pick is shown as a card. Its frame colour (rarity) comes from the post's views on X: Legendary 1M+, Epic 100K+, Rare 10K+, Common below that. Number one is the large foil card at the top.
