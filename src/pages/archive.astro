@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getDrops, longDate } from '../lib/drops';
+const days = [...getDrops()].reverse();
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Every day">
+  <div class="wrap">
+    <h1>Every day</h1>
+    <ol class="list">
+      {days.map((d) => (
+        <li>
+          <a href={`${base}day/${d.date}/`}>{longDate(d.date)}</a>
+          <span class="muted">{d.picks[0] ? `Number one: ${d.picks[0].title}` : 'No builds'}</span>
+        </li>
+      ))}
+    </ol>
+  </div>
+</Layout>
+
+<style>
+  h1 { margin: 2.5rem 0 1.5rem; font-size: 2.25rem; font-weight: 800; font-stretch: 85%; }
+  .list { list-style: none; margin: 0; padding: 0; border-top: 3px solid var(--ink); }
+  li { display: grid; gap: 0.125rem; padding-block: 1rem; border-bottom: 1px solid var(--rule); }
+  li a { font-weight: 700; }
+</style>

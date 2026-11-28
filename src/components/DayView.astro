@@ -1,0 +1,36 @@
+---
+import PickRow from './PickRow.astro';
+import { getNeighbours, longDate, type Drop } from '../lib/drops';
+
+interface Props { drop: Drop }
+const { drop } = Astro.props;
+const { prev, next } = getNeighbours(drop.date);
+const base = import.meta.env.BASE_URL;
+const dayUrl = (d: string) => `${base}day/${d}/`;
+---
+
+<article class="wrap">
+  <header class="day">
+    <p class="date muted"><time datetime={drop.date}>{longDate(drop.date)}</time>, {drop.picks.length} {drop.picks.length === 1 ? 'build' : 'builds'}</p>
+    <h1>{drop.title || longDate(drop.date)}</h1>
+    {drop.intro && <p class="intro muted">{drop.intro}</p>}
+  </header>
+  {drop.picks.length ? (
+    <ol class="chart" role="list">{drop.picks.map((p, i) => <PickRow pick={p} lead={i === 0} />)}</ol>
+  ) : (
+    <p class="muted">No builds made the cut today. Check yesterday below.</p>
+  )}
+  <nav class="days" aria-label="Other days">
+    {prev ? <a href={dayUrl(prev)}>Previous day, {longDate(prev)}</a> : <span />}
+    {next && <a href={dayUrl(next)}>Next day, {longDate(next)}</a>}
+  </nav>
+</article>
+
+<style>
+  .day { padding-block: 2.5rem 1rem; }
+  .date { margin: 0; font-size: 0.9375rem; }
+  h1 { margin: 0.5rem 0 0; font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; text-wrap: balance; }
+  .intro { margin: 0.75rem 0 0; max-width: 60ch; }
+  .chart { list-style: none; margin: 0; padding: 0; }
+  .days { display: flex; justify-content: space-between; gap: 1rem; border-top: 3px solid var(--ink); padding-top: 1.25rem; margin-top: 1rem; font-size: 0.9375rem; font-weight: 600; }
+</style>

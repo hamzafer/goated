@@ -1,0 +1,12 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import DayView from '../../components/DayView.astro';
+import { getDrops, longDate, type Drop } from '../../lib/drops';
+
+export function getStaticPaths() {
+  return getDrops().map((drop) => ({ params: { date: drop.date }, props: { drop } }));
+}
+const { drop } = Astro.props as { drop: Drop };
+---
+
+<Layout title={longDate(drop.date)} description={drop.intro}><DayView drop={drop} /></Layout>
