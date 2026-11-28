@@ -16,7 +16,7 @@
         "views": 12504227,
         "reposts": 3162
       },
-      "image": null,
+      "image": "https://pbs.twimg.com/news_img/2125622238787596288/nLasmZpS?format=png&name=orig",
       "title": "The Last Boring Slide",
       "model": "Claude Opus 5.6 (artifact)",
       "why": "One prompt, zero creative direction, and Claude spat out a full cinematic slideshow about the intelligence explosion that edits itself on screen. The creator says the tilted ending is a callback to an arrow that was one degree off earlier, which is a wild amount of taste for a one-shot.",
@@ -24,9 +24,11 @@
       "artifact_label": "Open the Claude artifact",
       "prompt": "make a presentation on the future of AI and basically the intelligence explosion. You can go full no anchor bias, like things are going to get crazy because they are. I want this presentation to be the most elaborately, insanely amazing presentation you've ever seen, with all sorts of graphics, transitions, whatever you want. I believe you can make it amazing because you have taste and you have the ability. Good luck, Claude.",
       "prompt_url": "https://x.com/fluxxrider/status/2125701190872915996",
-      "note": "Prompt is from the creator's own follow-up post. Posted Nov 25, a bit outside the 48h window, included because of the huge reach.",
+      "note": "The prompt is in the creator's follow-up post. This went up Nov 25 and is in the collection because of its reach.",
       "from_hamza": "liked",
-      "rank": 1
+      "rank": 1,
+      "category": "Slides",
+      "has_media": true
     },
     {
       "post_id": "2125779541952246039",
@@ -47,8 +49,10 @@
       "why": "Karpathy asked Claude to turn 31 real public datasets into a Civ-style game map, and about 7 hours and 45K lines of code later it works. Gold is GDP, San Jose gets a Campus, Detroit is Motor City, and you can explore 3,100+ counties on a hex grid.",
       "artifact_url": "https://karpathy.ai/usaciv/",
       "artifact_label": "Play it live",
-      "note": "Posted Nov 26. It also spawned remixes like America Inc. and Pakistan on the list below.",
-      "rank": 2
+      "note": "Posted Nov 26. It also spawned remixes like America Inc. and the Pakistan map in this collection.",
+      "rank": 2,
+      "category": "Maps",
+      "has_media": true
     },
     {
       "post_id": "2126166494736429420",
@@ -68,7 +72,9 @@
       "model": "Claude Sonnet",
       "why": "A one-shot animation made entirely with code plus an upcoming skill, no image or video model involved. Sonnet has a surprisingly cool art style.",
       "note": "Another creator in the replies pushed back on the 'one shot' framing. Judge for yourself.",
-      "rank": 3
+      "rank": 3,
+      "category": "Motion",
+      "has_media": true
     },
     {
       "post_id": "2125976371600257533",
@@ -87,7 +93,9 @@
       "title": "A living spine you can watch work",
       "model": "Claude Opus 5.5 (with Blender)",
       "why": "Cerebrospinal fluid pulses with every heartbeat while blood drains from the bone and nutrients drift into the disc. Built with Claude Opus 5.5 and shown as real physics and anatomy.",
-      "rank": 4
+      "rank": 4,
+      "category": "3D",
+      "has_media": true
     },
     {
       "post_id": "2126412893369610724",
@@ -106,7 +114,9 @@
       "title": "Pakistan as a strategy game",
       "model": "Claude Code",
       "why": "Inspired by Karpathy's USA map, this turns real Pakistan data into a hex-map strategy game: 10,191 hexes, 29 lenses, 135 districts, 193 city views and 40 landmarks. Every number names its source and Claude even made the trailer.",
-      "rank": 5
+      "rank": 5,
+      "category": "Maps",
+      "has_media": true
     },
     {
       "post_id": "2125976724554789049",
@@ -125,7 +135,9 @@
       "title": "A Hollywood-style animated ad for $8.02",
       "model": "Claude Fable 5.2",
       "why": "A full animated video, script, storyboard, voiceover and visuals, one-shotted by Claude for $8.02 according to the creator. That is cheaper than a coffee.",
-      "rank": 6
+      "rank": 6,
+      "category": "Motion",
+      "has_media": true
     },
     {
       "post_id": "2125993387660890480",
@@ -144,7 +156,9 @@
       "title": "The Thanksgiving pelican on a bicycle",
       "model": "Claude Sonnet 5.6 (next)",
       "why": "The classic pelican riding a bicycle test, one-shotted by a new Sonnet that the creator says he might love more than Opus 5.5. It is just a joyful little animation.",
-      "rank": 7
+      "rank": 7,
+      "category": "Motion",
+      "has_media": true
     },
     {
       "post_id": "2126091529097826683",
@@ -163,8 +177,10 @@
       "title": "America Inc., a 3D empire sim of the real US economy",
       "model": "Claude Fable 5.2 (Claude app)",
       "why": "Start with $100M and one plot of land, then watch real 2026 headlines move a mock stock market while rivals fight you for territory. Built on top of the same datasets as Karpathy's map.",
-      "note": "The play link is behind a t.co link in the post. Open the post to reach it.",
-      "rank": 8
+      "note": "The playable link is in the post on X.",
+      "rank": 8,
+      "category": "Games",
+      "has_media": true
     },
     {
       "post_id": "2126026435316109777",
@@ -185,8 +201,10 @@
       "why": "Lead a sprite-stacked pixel-art marching band through NYC for a Thanksgiving parade. The creator says he built the whole thing in a couple of hours with Claude, mostly by playing it and talking fixes into his phone.",
       "artifact_url": "https://nilessankey.com/parade",
       "artifact_label": "Play the game",
-      "note": "The Claude claim comes from his follow-up post: https://x.com/NilesSankey/status/2126336946649838034. Stats above are for the original post.",
-      "rank": 9
+      "note": "He says he built it with Claude in a follow-up post: https://x.com/NilesSankey/status/2126336946649838034.",
+      "rank": 9,
+      "category": "Games",
+      "has_media": true
     },
     {
       "post_id": "2126017168613466409",
@@ -207,7 +225,9 @@
       "why": "Fed up on day 72 of building his own MMO, the creator let Fable one-shot a brand new one in about 18 hours with 70 subagents. It is playable in the browser.",
       "artifact_url": "https://raynos.github.io/showcase-zone-clean-room/",
       "artifact_label": "Play it",
-      "rank": 10
+      "rank": 10,
+      "category": "Games",
+      "has_media": true
     }
   ],
   "stats_note": "Stats as returned by the X API on 2026-11-28"
