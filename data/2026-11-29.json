@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-29",
+  "title": "Day 2: Blender season",
+  "intro": "Claude plus Blender took over the last 24 hours: rigged heroes, flying car games and an Eiffel Tower showdown. Plus two big ones from the first drop with fresh stats. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "title": "A dark fantasy hero, rigged and animated by Claude Code in Blender",
+      "creator": {
+        "handle": "Marlenuii",
+        "name": "Marlen"
+      },
+      "why": "Glowing armor, a torn cloak, sword and shield, animated straight from a character reference with Claude Code driving the rigging and animation in Blender. One person, basically a game animation studio.",
+      "stats": {
+        "likes": 180,
+        "views": 12357,
+        "reposts": 10
+      },
+      "post_id": "2126651191383716092",
+      "post_date": "2026-11-28T12:15:29.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126651155816005632/img/8ifEjE581pDX52cz.jpg",
+      "category": "3D",
+      "model": "Claude Code with Blender",
+      "note": "The post walks through the workflow: front and back references, model, then Claude Code automating rigging and animation.",
+      "rank": 1,
+      "post_url": "https://x.com/Marlenuii/status/2126651191383716092",
+      "has_media": true
+    },
+    {
+      "title": "A 2040 flying car game rendered in Blender by the new Sonnet",
+      "creator": {
+        "handle": "SPAC89",
+        "name": "Iam_"
+      },
+      "why": "The creator says Sonnet 5.6 (Next) has been building an actual game set in 2040 with flying cars, aiming for 4K 60 FPS, for over 12 hours and it is about 70% done. The preview already looks unreal.",
+      "stats": {
+        "likes": 173,
+        "views": 7653,
+        "reposts": 7
+      },
+      "post_id": "2126806227694817738",
+      "post_date": "2026-11-28T22:31:33.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126805553301143552/img/oZ1r510XfmAoLE0R.jpg",
+      "category": "Games",
+      "model": "Claude Sonnet 5.6 (Next)",
+      "note": "Work in progress. The creator says a playable link is coming soon.",
+      "rank": 2,
+      "post_url": "https://x.com/SPAC89/status/2126806227694817738",
+      "has_media": true
+    },
+    {
+      "title": "Opus 5.5 vs 5.6 build the Eiffel Tower in Blender",
+      "creator": {
+        "handle": "AIMind_Ai",
+        "name": "AiMind"
+      },
+      "why": "Same Eiffel Tower prompt, same $3 budget, max effort in Blender. Opus 5.5 made 429 parts, Opus 5.6 made 1,287. Wild jump if it holds up.",
+      "stats": {
+        "likes": 88,
+        "views": 11834,
+        "reposts": 1
+      },
+      "post_id": "2126718485614964866",
+      "post_date": "2026-11-28T16:42:54.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126718098426171392/img/2i8R8NAlzAzXcRct.jpg",
+      "category": "3D",
+      "model": "Claude Opus 5.5 and 5.6",
+      "rank": 3,
+      "post_url": "https://x.com/AIMind_Ai/status/2126718485614964866",
+      "has_media": true
+    },
+    {
+      "title": "A GTA style zombie street in the browser",
+      "creator": {
+        "handle": "jeantimex",
+        "name": "jeantimex"
+      },
+      "why": "Procedural buildings, wrecked cars, loose papers and rubble, with tiles streaming in as you explore and procedural rain and snow piling up on the curbs. Built with Three.js, WebGPU and Fable 5.2.",
+      "stats": {
+        "likes": 61,
+        "views": 2477,
+        "reposts": 3
+      },
+      "post_id": "2126580193552953574",
+      "post_date": "2026-11-28T07:33:22.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126576056945844224/img/k9sfl2QzJliVa-Gm.jpg",
+      "category": "3D",
+      "model": "Claude Fable 5.2",
+      "rank": 4,
+      "post_url": "https://x.com/jeantimex/status/2126580193552953574",
+      "has_media": true
+    },
+    {
+      "title": "The Blade Runner spinner lifting off, modeled by Fable",
+      "creator": {
+        "handle": "apekshik",
+        "name": "apek"
+      },
+      "why": "A solo VFX artist had Fable 5.2 model the whole police car from scratch in Blender, then added Houdini smoke sims. About 8 hours and $100 instead of 2 to 3 weeks.",
+      "stats": {
+        "likes": 39,
+        "views": 3264,
+        "reposts": 6
+      },
+      "post_id": "2126816239079366739",
+      "post_date": "2026-11-28T23:11:20.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126810664996122624/img/J7nNWEDiYu6ygMpn.jpg",
+      "category": "Motion",
+      "model": "Claude Fable 5.2 with Blender",
+      "note": "Not a one shot. The creator says it took a lot of iteration and art direction, plus Houdini for the smoke and real sound recordings.",
+      "rank": 5,
+      "post_url": "https://x.com/apekshik/status/2126816239079366739",
+      "has_media": true
+    },
+    {
+      "title": "Type an address, get your whole neighbourhood in 3D",
+      "creator": {
+        "handle": "0x_kern",
+        "name": "Kern"
+      },
+      "why": "One prompt in Claude Code turned 350 5th Ave into a 3D city: 1,122 buildings, 37 streets, 6 parks, lit windows and a camera flight down the street, all from free OpenStreetMap data.",
+      "stats": {
+        "likes": 26,
+        "views": 864,
+        "reposts": 0
+      },
+      "post_id": "2126678673717633175",
+      "post_date": "2026-11-28T14:04:42.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126678199962664960/img/hjGNX1hX3KPqMoGx.jpg",
+      "category": "Maps",
+      "model": "Claude Code",
+      "prompt_url": "https://x.com/0x_kern/status/2126678673717633175",
+      "note": "The full prompt is in the post, so you can try it on your own address.",
+      "rank": 6,
+      "post_url": "https://x.com/0x_kern/status/2126678673717633175",
+      "has_media": true
+    },
+    {
+      "title": "Tokyo's Daikanyama as a little animated world",
+      "creator": {
+        "handle": "iscreampiano",
+        "name": "Bella Q"
+      },
+      "why": "An animation of her favorite Tokyo shopping district, built with Claude Code from real world images. Cozy and you can open it yourself.",
+      "stats": {
+        "likes": 12,
+        "views": 627,
+        "reposts": 2
+      },
+      "post_id": "2126632769451331791",
+      "post_date": "2026-11-28T11:02:17.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126629833279164416/img/gU7_kfy0Hrecroyk.jpg",
+      "category": "Motion",
+      "model": "Claude Code",
+      "artifact_url": "https://www.thebellaqiao.com/daikanyama/",
+      "artifact_label": "Open the animation",
+      "rank": 7,
+      "post_url": "https://x.com/iscreampiano/status/2126632769451331791",
+      "has_media": true
+    },
+    {
+      "title": "Storm a full scale Parthenon in your browser",
+      "creator": {
+        "handle": "capitolino_org",
+        "name": "Capitolino"
+      },
+      "why": "A full scale temple built with Claude Opus 5.5, Three.js and Blender. Grab a sword, fight off wild boars and protect Kaisar.",
+      "stats": {
+        "likes": 6,
+        "views": 762,
+        "reposts": 1
+      },
+      "post_id": "2126619946784551417",
+      "post_date": "2026-11-28T10:11:20.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126619908767449088/img/guFvTpqZaSQVG6u7.jpg",
+      "category": "Games",
+      "model": "Claude Opus 5.5",
+      "artifact_url": "https://kaisar.capitolino.org",
+      "artifact_label": "Play it",
+      "rank": 8,
+      "post_url": "https://x.com/capitolino_org/status/2126619946784551417",
+      "has_media": true
+    },
+    {
+      "post_id": "2125779541952246039",
+      "post_url": "https://x.com/karpathy/status/2125779541952246039",
+      "post_date": "2026-11-26T02:31:52.000Z",
+      "creator": {
+        "handle": "karpathy",
+        "name": "Andrej Karpathy"
+      },
+      "stats": {
+        "likes": 28934,
+        "views": 3146529,
+        "reposts": 2433,
+        "views_delta_24h": 123571
+      },
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy.jpg",
+      "title": "A Civilization-style map of the real USA",
+      "model": "Claude Opus 5.5 via Claude Code",
+      "why": "Karpathy asked Claude to turn 31 real public datasets into a Civ-style game map, and about 7 hours and 45K lines of code later it works. Gold is GDP, San Jose gets a Campus, Detroit is Motor City, and you can explore 3,100+ counties on a hex grid.",
+      "artifact_url": "https://karpathy.ai/usaciv/",
+      "artifact_label": "Play it live",
+      "note": "Still on fire, so it is back with fresh stats.",
+      "rank": 9,
+      "category": "Maps",
+      "has_media": true
+    },
+    {
+      "post_id": "2125622238481371372",
+      "post_url": "https://x.com/fluxxrider/status/2125622238481371372",
+      "post_date": "2026-11-25T16:06:48.000Z",
+      "creator": {
+        "handle": "fluxxrider",
+        "name": "Nikita"
+      },
+      "stats": {
+        "likes": 41178,
+        "views": 12584378,
+        "reposts": 3204,
+        "views_delta_24h": 80151
+      },
+      "image": "https://pbs.twimg.com/news_img/2125622238787596288/nLasmZpS?format=png&name=orig",
+      "title": "The Last Boring Slide",
+      "model": "Claude Opus 5.6 (artifact)",
+      "why": "One prompt, zero creative direction, and Claude spat out a full cinematic slideshow about the intelligence explosion that edits itself on screen. The creator says the tilted ending is a callback to an arrow that was one degree off earlier, which is a wild amount of taste for a one-shot.",
+      "artifact_url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "artifact_label": "Open the Claude artifact",
+      "prompt": "make a presentation on the future of AI and basically the intelligence explosion. You can go full no anchor bias, like things are going to get crazy because they are. I want this presentation to be the most elaborately, insanely amazing presentation you've ever seen, with all sorts of graphics, transitions, whatever you want. I believe you can make it amazing because you have taste and you have the ability. Good luck, Claude.",
+      "prompt_url": "https://x.com/fluxxrider/status/2125701190872915996",
+      "note": "Still the biggest Claude build on X right now, back with fresh stats. The prompt is in the creator's follow-up post.",
+      "from_hamza": "liked",
+      "rank": 10,
+      "category": "Slides",
+      "has_media": true
+    }
+  ],
+  "stats_note": "Stats as returned by the X API on 2026-11-29"
+}
