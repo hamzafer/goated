@@ -1,0 +1,241 @@
+{
+  "date": "2026-11-30",
+  "title": "Day 3: All aboard the Golden Line",
+  "intro": "Sonnet Next built an endless train ride out of pure code, Claude moved onto the Touch Bar, and Opus kept flexing in 3D. Plus two classics with fresh stats. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "title": "An endless cinematic train ride, all code",
+      "creator": {
+        "handle": "prasenx",
+        "name": "Prasenjit"
+      },
+      "why": "Got routed to Sonnet Next in Claude Code and asked for an endless cinematic train ride in three.js. No images, no 3D models, just code, and you can ride it yourself in the browser.",
+      "stats": {
+        "likes": 1666,
+        "views": 111056,
+        "reposts": 121
+      },
+      "post_id": "2127035541594296533",
+      "post_url": "https://x.com/prasenx/status/2127035541594296533",
+      "post_date": "2026-11-29T13:42:46.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127034338797854721/img/VeJ-J7H4KPcvaiOb.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "artifact_url": "https://starknightt.github.io/golden-line",
+      "artifact_label": "Ride it live",
+      "model": "Claude Sonnet Next via Claude Code",
+      "rank": 1,
+      "from_hamza": null
+    },
+    {
+      "title": "Claude living on the MacBook Touch Bar",
+      "creator": {
+        "handle": "punyakrit_22",
+        "name": "Punyakrit"
+      },
+      "why": "The Touch Bar sat there useless for 7 years, then someone put Claude on it. Half joke, half genius, and the internet loved it.",
+      "stats": {
+        "likes": 17093,
+        "views": 938289,
+        "reposts": 668
+      },
+      "post_id": "2126659623193063607",
+      "post_url": "https://x.com/punyakrit_22/status/2126659623193063607",
+      "post_date": "2026-11-28T12:49:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126567742069460992/img/9rO_JOjcfBlFLg_s.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "model": "Claude",
+      "from_hamza": "liked",
+      "rank": 2
+    },
+    {
+      "title": "Claude Opus 5.5 vs Gemini 4 Argon, side by side",
+      "creator": {
+        "handle": "Nexoxh",
+        "name": "Nexo"
+      },
+      "why": "A straight head to head video of what Opus 5.5 and Gemini 4 Argon build. Over 600K people watched it, so everyone wants to know who wins.",
+      "stats": {
+        "likes": 6457,
+        "views": 603183,
+        "reposts": 181
+      },
+      "post_id": "2126961099807363551",
+      "post_url": "https://x.com/Nexoxh/status/2126961099807363551",
+      "post_date": "2026-11-29T08:46:57.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126961021461950464/img/_-r5GaW6BFC26FUa.jpg",
+      "has_media": true,
+      "model": "Claude Opus 5.5",
+      "from_hamza": "liked",
+      "rank": 3
+    },
+    {
+      "title": "A one-shot video of life in a decade if AI goes wrong",
+      "creator": {
+        "handle": "WalkerAmerica",
+        "name": "Walker"
+      },
+      "why": "Asked Claude for a video on what daily life looks like in ten years if the AI doom case plays out, and it gave him the whole thing in one shot. Dark, but properly impressive.",
+      "stats": {
+        "likes": 1082,
+        "views": 165705,
+        "reposts": 221
+      },
+      "post_id": "2127094551269752947",
+      "post_url": "https://x.com/WalkerAmerica/status/2127094551269752947",
+      "post_date": "2026-11-29T17:37:15.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127094242111623168/img/-Qy-iP_827ZXzNlB.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude",
+      "rank": 4,
+      "from_hamza": null
+    },
+    {
+      "title": "Where smart people post, according to Claude",
+      "creator": {
+        "handle": "IterIntellectus",
+        "name": "vittorio"
+      },
+      "why": "Claude made a visual of where the smart people hang out online, and it blew up past 1.3M views. Funny, spicy and very shareable.",
+      "stats": {
+        "likes": 13362,
+        "views": 1336420,
+        "reposts": 1256
+      },
+      "post_id": "2127051258934817174",
+      "post_url": "https://x.com/IterIntellectus/status/2127051258934817174",
+      "post_date": "2026-11-29T14:45:13.000Z",
+      "image": "https://pbs.twimg.com/media/HYTNuKRWUAAuPjp.jpg",
+      "has_media": true,
+      "model": "Claude",
+      "from_hamza": "liked",
+      "rank": 5
+    },
+    {
+      "title": "Same armoured vehicle, Blender vs Three.js",
+      "creator": {
+        "handle": "shmopixbzn",
+        "name": "shmopix"
+      },
+      "why": "Opus 5.6 built the same armoured vehicle twice from the same 3 photos. Blender took 71 minutes, the Three.js one shot took 56, and you get to judge which looks better.",
+      "stats": {
+        "likes": 68,
+        "views": 2753,
+        "reposts": 9
+      },
+      "post_id": "2127169071569334663",
+      "post_url": "https://x.com/shmopixbzn/status/2127169071569334663",
+      "post_date": "2026-11-29T22:33:22.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127162254277668865/img/JrriEUwP1crJpE93.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "rank": 6,
+      "from_hamza": null
+    },
+    {
+      "title": "Before the First Light: the whole universe in one artifact",
+      "creator": {
+        "handle": "itsnurettin",
+        "name": "Nuri"
+      },
+      "why": "Claude Code built an interactive journey from the birth of the universe to the fate of everything, and it lives as a Claude artifact you can open right now.",
+      "stats": {
+        "likes": 3,
+        "views": 92,
+        "reposts": 0
+      },
+      "post_id": "2127185615884374079",
+      "post_url": "https://x.com/itsnurettin/status/2127185615884374079",
+      "post_date": "2026-11-29T23:39:06.000Z",
+      "image": "https://pbs.twimg.com/media/HYVIBqEXUAAPzew.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "artifact_url": "https://claude.ai/artifact/8Lpv3RtYSih4UyFmR8V6ZN",
+      "artifact_label": "Open the Claude artifact",
+      "model": "Claude Opus 5.5 via Claude Code",
+      "note": "Tiny numbers, big idea. Hidden gem of the day.",
+      "rank": 7,
+      "from_hamza": null
+    },
+    {
+      "title": "Samurai on a sakura bridge, Opus vs GPT blind test",
+      "creator": {
+        "handle": "HavisT83099",
+        "name": "Havis"
+      },
+      "why": "Same prompt, no assets, one shot each: a samurai draws his katana while wind rips petals off the trees. One side took 6 minutes and $5.62, the other 28 minutes and $9.91. Guess which one is Opus.",
+      "stats": {
+        "likes": 28,
+        "views": 1799,
+        "reposts": 0
+      },
+      "post_id": "2127032777296040337",
+      "post_url": "https://x.com/HavisT83099/status/2127032777296040337",
+      "post_date": "2026-11-29T13:31:47.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127032707133657088/img/xKDbOYaY3bN5GeFf.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.5",
+      "prompt": "a samurai on a sakura bridge draws his katana, wind tears the petals off the trees",
+      "rank": 8,
+      "from_hamza": null
+    },
+    {
+      "post_id": "2125779541952246039",
+      "post_url": "https://x.com/karpathy/status/2125779541952246039",
+      "post_date": "2026-11-26T02:31:52.000Z",
+      "creator": {
+        "handle": "karpathy",
+        "name": "Andrej Karpathy"
+      },
+      "stats": {
+        "likes": 29147,
+        "views": 3211804,
+        "reposts": 2471,
+        "views_delta_24h": 65275
+      },
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy.jpg",
+      "title": "A Civilization-style map of the real USA",
+      "model": "Claude Opus 5.5 via Claude Code",
+      "why": "Karpathy asked Claude to turn 31 real public datasets into a Civ-style game map, and about 7 hours and 45K lines of code later it works. Gold is GDP, San Jose gets a Campus, Detroit is Motor City, and you can explore 3,100+ counties on a hex grid.",
+      "artifact_url": "https://karpathy.ai/usaciv/",
+      "artifact_label": "Play it live",
+      "note": "Still hot days later, back with fresh stats.",
+      "rank": 9,
+      "category": "Maps",
+      "has_media": true,
+      "from_hamza": null
+    },
+    {
+      "post_id": "2125622238481371372",
+      "post_url": "https://x.com/fluxxrider/status/2125622238481371372",
+      "post_date": "2026-11-25T16:06:48.000Z",
+      "creator": {
+        "handle": "fluxxrider",
+        "name": "Nikita"
+      },
+      "stats": {
+        "likes": 41363,
+        "views": 12656331,
+        "reposts": 3228,
+        "views_delta_24h": 71953
+      },
+      "image": "https://pbs.twimg.com/news_img/2125622238787596288/nLasmZpS?format=png&name=orig",
+      "title": "The Last Boring Slide",
+      "model": "Claude Opus 5.6 (artifact)",
+      "why": "One prompt, zero creative direction, and Claude spat out a full cinematic slideshow about the intelligence explosion that edits itself on screen. The creator says the tilted ending is a callback to an arrow that was one degree off earlier, which is a wild amount of taste for a one-shot.",
+      "artifact_url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "artifact_label": "Open the Claude artifact",
+      "prompt": "make a presentation on the future of AI and basically the intelligence explosion. You can go full no anchor bias, like things are going to get crazy because they are. I want this presentation to be the most elaborately, insanely amazing presentation you've ever seen, with all sorts of graphics, transitions, whatever you want. I believe you can make it amazing because you have taste and you have the ability. Good luck, Claude.",
+      "prompt_url": "https://x.com/fluxxrider/status/2125701190872915996",
+      "note": "Still the biggest Claude build on X, back with fresh stats. The prompt is in the creator's follow-up post.",
+      "from_hamza": "liked",
+      "rank": 10,
+      "category": "Slides",
+      "has_media": true
+    }
+  ]
+}
