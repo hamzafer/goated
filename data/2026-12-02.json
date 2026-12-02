@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-02",
+  "title": "Day 5: Blade Runner in Unreal",
+  "intro": "Claude helped build a Blade Runner scene in Unreal Engine 5.8, a noise synth went full pachinko, and the Golden Line train keeps rolling. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "title": "A Blade Runner scene in Unreal Engine 5.8",
+      "creator": {
+        "handle": "echtzeittokyo",
+        "name": "echtzeittokyo エヒトツァイト"
+      },
+      "why": "Built a full Blade Runner style scene in Unreal Engine 5.8 with Claude doing the heavy lifting on Fable 5.2 and Opus 5.5, and he shared the whole breakdown. Looks straight out of the movie.",
+      "stats": {
+        "likes": 996,
+        "views": 39836,
+        "reposts": 87
+      },
+      "post_id": "2127813220690010219",
+      "post_url": "https://x.com/echtzeittokyo/status/2127813220690010219",
+      "post_date": "2026-12-01T17:12:59.000Z",
+      "category": "3D",
+      "model": "Claude Fable 5.2 and Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127812764068425728/img/rxtxPr_l2irc1RbP.jpg",
+      "has_media": true,
+      "rank": 1
+    },
+    {
+      "title": "An endless cinematic train ride, all code",
+      "creator": {
+        "handle": "prasenx",
+        "name": "Prasenjit"
+      },
+      "why": "Sonnet Next in Claude Code built an endless cinematic train ride in three.js. No images, no 3D models, just code, and views more than doubled since we last checked. You can ride it in the browser.",
+      "stats": {
+        "likes": 2405,
+        "views": 231889,
+        "reposts": 168,
+        "views_delta_24h": 120833
+      },
+      "post_id": "2127035541594296533",
+      "post_url": "https://x.com/prasenx/status/2127035541594296533",
+      "post_date": "2026-11-29T13:42:46.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127034338797854721/img/VeJ-J7H4KPcvaiOb.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "artifact_url": "https://starknightt.github.io/golden-line",
+      "artifact_label": "Ride it live",
+      "model": "Claude Sonnet Next via Claude Code",
+      "from_hamza": null,
+      "rank": 2
+    },
+    {
+      "title": "A deep fried harsh noise modular synth",
+      "creator": {
+        "handle": "parhelion318",
+        "name": "Dr. Apolotary"
+      },
+      "why": "A fully patchable noise synth with randomizable presets, punch in effects and over the top pachinko style visuals. Made with Fable 5.2 and Opus 5.5 plus Astra 6.2, and it is gloriously unhinged.",
+      "stats": {
+        "likes": 604,
+        "views": 20162,
+        "reposts": 54
+      },
+      "post_id": "2127619858322079827",
+      "post_url": "https://x.com/parhelion318/status/2127619858322079827",
+      "post_date": "2026-12-01T04:24:38.000Z",
+      "category": "Apps",
+      "model": "Claude Fable 5.2 and Opus 5.5, with Astra 6.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127619632391700480/img/0Q8hUAVI9w6ziW2z.jpg",
+      "has_media": true,
+      "rank": 3
+    },
+    {
+      "title": "Claude does 3D CAD, then it becomes a game demo",
+      "creator": {
+        "handle": "mattworkman",
+        "name": "Matt Workman"
+      },
+      "why": "Matt said Claude is cracked at 3D CAD modelling, people doubted him, so he turned the model into a playable game demo. High poly and running thanks to Nanite.",
+      "stats": {
+        "likes": 139,
+        "views": 6252,
+        "reposts": 11
+      },
+      "post_id": "2127884334778691599",
+      "post_url": "https://x.com/mattworkman/status/2127884334778691599",
+      "post_date": "2026-12-01T21:55:34.000Z",
+      "category": "Games",
+      "model": "Claude",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127883358612905984/img/oSkM9kinUWRa9FFV.jpg",
+      "has_media": true,
+      "rank": 4
+    },
+    {
+      "title": "Where smart people post, according to Claude",
+      "creator": {
+        "handle": "IterIntellectus",
+        "name": "vittorio"
+      },
+      "why": "Claude made a visual of where the smart people hang out online, and it keeps going, now past 1.7M views. Funny, spicy and very shareable.",
+      "stats": {
+        "likes": 15614,
+        "views": 1753858,
+        "reposts": 1521,
+        "views_delta_24h": 417438
+      },
+      "post_id": "2127051258934817174",
+      "post_url": "https://x.com/IterIntellectus/status/2127051258934817174",
+      "post_date": "2026-11-29T14:45:13.000Z",
+      "image": "https://pbs.twimg.com/media/HYTNuKRWUAAuPjp.jpg",
+      "has_media": true,
+      "model": "Claude",
+      "from_hamza": "liked",
+      "rank": 5
+    },
+    {
+      "title": "A one-shot video of life in a decade if AI goes wrong",
+      "creator": {
+        "handle": "WalkerAmerica",
+        "name": "Walker"
+      },
+      "why": "Asked Claude for a video on what daily life looks like in ten years if the AI doom case plays out, and it gave him the whole thing in one shot. Likes nearly doubled since last time.",
+      "stats": {
+        "likes": 2013,
+        "views": 266927,
+        "reposts": 448,
+        "views_delta_24h": 101222
+      },
+      "post_id": "2127094551269752947",
+      "post_url": "https://x.com/WalkerAmerica/status/2127094551269752947",
+      "post_date": "2026-11-29T17:37:15.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127094242111623168/img/-Qy-iP_827ZXzNlB.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude",
+      "from_hamza": null,
+      "rank": 6
+    },
+    {
+      "title": "Claude Code renders a AAA looking Blender scene",
+      "creator": {
+        "handle": "monokern",
+        "name": "monokern"
+      },
+      "why": "Hooked an RTX 6000 into Claude Code through Higgsfield MCP and let the agent handle lighting, materials and the render. Raw scene on the left, the finished shot on the right, no render settings touched.",
+      "stats": {
+        "likes": 149,
+        "views": 6868,
+        "reposts": 8
+      },
+      "post_id": "2127870349140254920",
+      "post_url": "https://x.com/monokern/status/2127870349140254920",
+      "post_date": "2026-12-01T20:59:59.000Z",
+      "category": "3D",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127868645829120000/img/P3FqCE7QrtWTKfAX.jpg",
+      "has_media": true,
+      "rank": 7
+    },
+    {
+      "title": "Papertrails, a walk through an endless pop up book",
+      "creator": {
+        "handle": "RagerrrYT",
+        "name": "RagerYT"
+      },
+      "why": "A little paper traveller walking through a never ending pop up book, built with Fable 5.2 and Opus 5.5. The dev even open sourced the art style as an agent skill so anyone can use it.",
+      "stats": {
+        "likes": 87,
+        "views": 3727,
+        "reposts": 14
+      },
+      "post_id": "2127726253939560496",
+      "post_url": "https://x.com/RagerrrYT/status/2127726253939560496",
+      "post_date": "2026-12-01T11:27:24.000Z",
+      "category": "Games",
+      "model": "Claude Fable 5.2 and Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127725790447943680/img/10vo2NSe8Y9kVodO.jpg",
+      "has_media": true,
+      "rank": 8
+    },
+    {
+      "title": "A whole book turned into a 3D world, Claude vs GPT",
+      "creator": {
+        "handle": "danshipper",
+        "name": "Dan Shipper"
+      },
+      "why": "Dan's benchmark asks models to turn a full length book into a 3D world plus story, like SparkNotes as a game, and charts where Claude and GPT spent their time.",
+      "stats": {
+        "likes": 182,
+        "views": 23507,
+        "reposts": 7
+      },
+      "post_id": "2127563872374796323",
+      "post_url": "https://x.com/danshipper/status/2127563872374796323",
+      "post_date": "2026-12-01T00:42:10.000Z",
+      "image": "https://pbs.twimg.com/media/HYafyKAWgAAJZCY.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude",
+      "from_hamza": null,
+      "rank": 9
+    },
+    {
+      "title": "Fable 5.2 vs Opus 5.5, GTA style motorcycle chase",
+      "creator": {
+        "handle": "0xmurasame",
+        "name": "Murasame"
+      },
+      "why": "Same prompt, same rooftop jumps. Fable built a cinematic chase with real shadows and city detail for $18 in 28 minutes, while Opus took $41 and 63 minutes. Fun look at the new Claude lineup.",
+      "stats": {
+        "likes": 57,
+        "views": 12872,
+        "reposts": 1
+      },
+      "post_id": "2127548502628569544",
+      "post_url": "https://x.com/0xmurasame/status/2127548502628569544",
+      "post_date": "2026-11-30T23:41:05.000Z",
+      "category": "Motion",
+      "model": "Claude Fable 5.2 vs Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127548328845987840/img/h6trqUVOEggCpyqE.jpg",
+      "has_media": true,
+      "rank": 10
+    }
+  ]
+}
