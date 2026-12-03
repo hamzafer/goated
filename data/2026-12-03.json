@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-03",
+  "title": "Day 6: Blender MCP takes over",
+  "intro": "Claude is running whole 3D pipelines through Blender MCP today: AAA undead characters, GTA VI vibes and a rigged Lucia. Plus a fjord flight you can play and two code only games. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "A Blade Runner scene in Unreal Engine 5.8",
+      "creator": {
+        "handle": "echtzeittokyo",
+        "name": "echtzeittokyo エヒトツァイト"
+      },
+      "why": "Claude (Fable 5.2 and Opus 5.5) helped build a Blade Runner scene in Unreal Engine 5.8, with a full breakdown in the post. Its views doubled since yesterday.",
+      "stats": {
+        "likes": 1847,
+        "views": 80657,
+        "reposts": 155,
+        "views_delta_24h": 40821
+      },
+      "post_id": "2127813220690010219",
+      "post_url": "https://x.com/echtzeittokyo/status/2127813220690010219",
+      "post_date": "2026-12-01T17:12:59.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127812764068425728/img/rxtxPr_l2irc1RbP.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 2,
+      "title": "AAA undead characters through Blender MCP",
+      "creator": {
+        "handle": "luccacerf",
+        "name": "Lucca Cerf"
+      },
+      "why": "Hy3D 3.6 meshes went into Blender through Blender MCP with Claude, got rigged and animated, then dropped into Unity for an AI driven battle. An undead night elf, an archer and a banshee, all at game quality.",
+      "stats": {
+        "likes": 412,
+        "views": 27541,
+        "reposts": 22
+      },
+      "post_id": "2128151578058047730",
+      "post_url": "https://x.com/luccacerf/status/2128151578058047730",
+      "post_date": "2026-12-02T15:37:30.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128151372931477504/img/73UgC3p7RJkuBXHB.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "GTA VI Key Lento vibes in about 6 hours",
+      "creator": {
+        "handle": "dhaiwat",
+        "name": "Dhaiwat"
+      },
+      "why": "After reading about GTA VI's rendering pipeline, Dhaiwat recreated that Key Lento look with Fable and Blender MCP in about 6 hours, for $6 of GPU time.",
+      "stats": {
+        "likes": 338,
+        "views": 24865,
+        "reposts": 17
+      },
+      "post_id": "2128238204646195646",
+      "post_url": "https://x.com/dhaiwat/status/2128238204646195646",
+      "post_date": "2026-12-02T21:21:43.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128237675648057345/img/8SkbPGAfWZR4YTXy.jpg",
+      "has_media": true,
+      "model": "Fable"
+    },
+    {
+      "rank": 4,
+      "title": "An endless flight through the Norwegian fjords",
+      "creator": {
+        "handle": "prasenx",
+        "name": "Prasenjit"
+      },
+      "why": "Same creator as the Golden Line train ride. Sonnet Next in Claude Code made an endless fjord flight in three.js with no images and no 3D models, and you can fly it in your browser.",
+      "stats": {
+        "likes": 183,
+        "views": 8646,
+        "reposts": 4
+      },
+      "post_id": "2128120992493166951",
+      "post_url": "https://x.com/prasenx/status/2128120992493166951",
+      "post_date": "2026-12-02T13:35:57.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128120482163785729/img/K-BIr30GJzbZZXmI.jpg",
+      "has_media": true,
+      "model": "Sonnet Next",
+      "artifact_url": "https://starknightt.github.io/fjord-flight",
+      "artifact_label": "Fly it"
+    },
+    {
+      "rank": 5,
+      "title": "A 75 second robot short film, all Three.js",
+      "creator": {
+        "handle": "AIMevzulari",
+        "name": "Eray’la Yapay Zeka"
+      },
+      "why": "Claude made a whole 75 second short film in pure Three.js from one prompt file: a rusty little robot climbs a lighthouse in a storm and gives up its own power core to light the lamp. No 3D models, no Blender.",
+      "stats": {
+        "likes": 134,
+        "views": 9465,
+        "reposts": 8
+      },
+      "post_id": "2128212078544540129",
+      "post_url": "https://x.com/AIMevzulari/status/2128212078544540129",
+      "post_date": "2026-12-02T19:37:54.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128211465186185216/img/ZS6Zrj3i2peeLGyV.jpg",
+      "has_media": true,
+      "note": "The post is in Turkish. The prompt idea it describes: a rusty little robot climbing a lighthouse in a storm, giving its own power core to light the lamp."
+    },
+    {
+      "rank": 6,
+      "title": "Claude Code renders a AAA looking Blender scene",
+      "creator": {
+        "handle": "monokern",
+        "name": "monokern"
+      },
+      "why": "Claude Code got an RTX 6000 through Higgsfield MCP and handled the lighting, materials and the render itself. Left is the raw scene, right is what came out.",
+      "stats": {
+        "likes": 275,
+        "views": 16977,
+        "reposts": 15,
+        "views_delta_24h": 10109
+      },
+      "post_id": "2127870349140254920",
+      "post_url": "https://x.com/monokern/status/2127870349140254920",
+      "post_date": "2026-12-01T20:59:59.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127868645829120000/img/P3FqCE7QrtWTKfAX.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 7,
+      "title": "GTA 6 Lucia as a rigged 3D character",
+      "creator": {
+        "handle": "rewind02",
+        "name": "rewind"
+      },
+      "why": "Opus 5.5 runs a whole MCP pipeline from reference images to a rigged, animated character in Unreal 5, and the post lays out all 9 steps. Best tip: check deformation before materials.",
+      "stats": {
+        "likes": 141,
+        "views": 8661,
+        "reposts": 12
+      },
+      "post_id": "2128186995012698488",
+      "post_url": "https://x.com/rewind02/status/2128186995012698488",
+      "post_date": "2026-12-02T17:58:14.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128186930227523584/img/aEgkFd0oXzuQKn4x.jpg",
+      "has_media": true,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 8,
+      "title": "Claude does 3D CAD, then it becomes a game demo",
+      "creator": {
+        "handle": "mattworkman",
+        "name": "Matt Workman"
+      },
+      "why": "Matt Workman shows Claude is cracked at 3D CAD modelling by turning a high poly model into a game demo, leaning on Nanite to handle the detail.",
+      "stats": {
+        "likes": 208,
+        "views": 10815,
+        "reposts": 15,
+        "views_delta_24h": 4563
+      },
+      "post_id": "2127884334778691599",
+      "post_url": "https://x.com/mattworkman/status/2127884334778691599",
+      "post_date": "2026-12-01T21:55:34.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127883358612905984/img/oSkM9kinUWRa9FFV.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 9,
+      "title": "A browser horror game demo in 4 hours",
+      "creator": {
+        "handle": "maxt3chno",
+        "name": "Max"
+      },
+      "why": "A full horror game demo that runs in the browser with Three.js and Vite, built in 4 hours with Fable 5.2 and Astra 6.2. No assets, everything you see and hear is code.",
+      "stats": {
+        "likes": 55,
+        "views": 2453,
+        "reposts": 4
+      },
+      "post_id": "2128258573444501628",
+      "post_url": "https://x.com/maxt3chno/status/2128258573444501628",
+      "post_date": "2026-12-02T22:42:39.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128258304551895040/img/7qVJn4ojklLJqEm1.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Astra 6.2"
+    },
+    {
+      "rank": 10,
+      "title": "An FPS from a single prompt, no asset files",
+      "creator": {
+        "handle": "iamchuck504",
+        "name": "Chuck"
+      },
+      "why": "One prompt, 2 hours 40 minutes, and out came an FPS where everything including the music is generated in code. Claude Fable 5.2 ran the show as the orchestrator over Opus 5.5 and Astra 6.2.",
+      "stats": {
+        "likes": 7,
+        "views": 1800,
+        "reposts": 0
+      },
+      "post_id": "2128353925380080013",
+      "post_url": "https://x.com/iamchuck504/status/2128353925380080013",
+      "post_date": "2026-12-03T05:01:33.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128352672092741632/img/97GuvQJCZmEzHH82.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5, Astra 6.2"
+    }
+  ]
+}
