@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-04",
+  "title": "Day 7: Relight anything, swim anywhere",
+  "intro": "A real time video relighter takes the top spot, plus a whole ocean in one HTML file, Starry Night painted stroke by stroke in Blender, and the GTA VI and Blade Runner builds still climbing. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Relight a video in real time",
+      "creator": {
+        "handle": "egebese",
+        "name": "Ege Beşe"
+      },
+      "why": "Ege built a tool that relights a video live without regenerating a single frame. Fable 5.2 and Opus 5.5 did the heavy lifting, with Gemini helping out.",
+      "stats": {
+        "likes": 346,
+        "views": 25287,
+        "reposts": 24
+      },
+      "post_id": "2128501624524157120",
+      "post_url": "https://x.com/egebese/status/2128501624524157120",
+      "post_date": "2026-12-03T14:48:27.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128500941712240640/img/kgIiqjCa1SDEGkU3.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 2,
+      "title": "GTA VI Key Lento vibes in about 6 hours",
+      "creator": {
+        "handle": "dhaiwat",
+        "name": "Dhaiwat"
+      },
+      "why": "Still climbing. Dhaiwat read about GTA VI's render pipeline and rebuilt the look himself with Fable and Blender MCP for $6 of GPU.",
+      "stats": {
+        "likes": 644,
+        "views": 58357,
+        "reposts": 28,
+        "views_delta_24h": 33492
+      },
+      "post_id": "2128238204646195646",
+      "post_url": "https://x.com/dhaiwat/status/2128238204646195646",
+      "post_date": "2026-12-02T21:21:43.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128237675648057345/img/8SkbPGAfWZR4YTXy.jpg",
+      "has_media": true,
+      "model": "Fable"
+    },
+    {
+      "rank": 3,
+      "title": "A Blade Runner scene in Unreal Engine 5.8",
+      "creator": {
+        "handle": "echtzeittokyo",
+        "name": "echtzeittokyo エヒトツァイト"
+      },
+      "why": "The neon rain scene is still pulling views on day three. Built in Unreal 5.8 with Claude driving, full breakdown in the post.",
+      "stats": {
+        "likes": 2006,
+        "views": 98846,
+        "reposts": 165,
+        "views_delta_24h": 18189
+      },
+      "post_id": "2127813220690010219",
+      "post_url": "https://x.com/echtzeittokyo/status/2127813220690010219",
+      "post_date": "2026-12-01T17:12:59.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127812764068425728/img/rxtxPr_l2irc1RbP.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 4,
+      "title": "Abyssal Garden, a whole ocean in one 97 KB HTML file",
+      "creator": {
+        "handle": "Arcane_Aii",
+        "name": "Arcane | Artificial Intelligence"
+      },
+      "why": "A swimmable procedural underwater world built with Claude Fable 5.2: kelp forests, manta rays, sunken ships, all from code with WebGPU shaders. A subagent even audited its own renders.",
+      "stats": {
+        "likes": 110,
+        "views": 2907,
+        "reposts": 10
+      },
+      "post_id": "2128472439676129393",
+      "post_url": "https://x.com/Arcane_Aii/status/2128472439676129393",
+      "post_date": "2026-12-03T12:52:29.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128472266136748032/img/fRrOdE-6h430BPCB.jpg",
+      "has_media": true,
+      "model": "Fable 5.2",
+      "note": "Shared by Arcane, who says it is free to play in the browser, MIT licensed, and the repo includes the original prompt file. The post itself does not link the repo."
+    },
+    {
+      "rank": 5,
+      "title": "AAA undead characters through Blender MCP",
+      "creator": {
+        "handle": "luccacerf",
+        "name": "Lucca Cerf"
+      },
+      "why": "Hy3D meshes go into Blender with Claude over MCP, get rigged and animated from video mocap, then fight in Unity. Three characters, around 2M faces each.",
+      "stats": {
+        "likes": 519,
+        "views": 36643,
+        "reposts": 30,
+        "views_delta_24h": 9102
+      },
+      "post_id": "2128151578058047730",
+      "post_url": "https://x.com/luccacerf/status/2128151578058047730",
+      "post_date": "2026-12-02T15:37:30.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128151372931477504/img/73UgC3p7RJkuBXHB.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 6,
+      "title": "A night train interior in Blender",
+      "creator": {
+        "handle": "rewind02",
+        "name": "rewind"
+      },
+      "why": "Opus 5.5 over Blender MCP models one bay of a commuter car, arrays it down the whole length, then lights and renders a moody late night sweep. Full 9 step workflow in the post.",
+      "stats": {
+        "likes": 62,
+        "views": 7033,
+        "reposts": 2
+      },
+      "post_id": "2128454768230027744",
+      "post_url": "https://x.com/rewind02/status/2128454768230027744",
+      "post_date": "2026-12-03T11:42:16.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128454519612702720/img/bPuVEf6-TUNrVhNh.jpg",
+      "has_media": true,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 7,
+      "title": "Starry Night painted in 3D, stroke by stroke",
+      "creator": {
+        "handle": "Stefan_3D_AI",
+        "name": "Stefan 3D AI"
+      },
+      "why": "Fable 5.2 wrote a Python paint simulator that lays down 33,936 thick strokes in Blender. Watch the light sweep across the paint ridges at 0:21.",
+      "stats": {
+        "likes": 61,
+        "views": 2530,
+        "reposts": 2
+      },
+      "post_id": "2128591565870518627",
+      "post_url": "https://x.com/Stefan_3D_AI/status/2128591565870518627",
+      "post_date": "2026-12-03T20:45:51.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128590819636703232/img/NsOzujdFMUsSsXwb.jpg",
+      "has_media": true,
+      "model": "Fable 5.2"
+    },
+    {
+      "rank": 8,
+      "title": "Haiku vs Sonnet vs Opus vs Fable on one voxel city",
+      "creator": {
+        "handle": "ridark_eth",
+        "name": "Ridark"
+      },
+      "why": "Same prompt, four Claude models, one voxel city. Sonnet threw in a neon skyline, Ferris wheel and fireworks, and the cost and time numbers are all in the post.",
+      "stats": {
+        "likes": 55,
+        "views": 6866,
+        "reposts": 5
+      },
+      "post_id": "2128594031512822015",
+      "post_url": "https://x.com/ridark_eth/status/2128594031512822015",
+      "post_date": "2026-12-03T20:55:39.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128593878391341057/img/V1FL6RpRemeBtAiK.jpg",
+      "has_media": true,
+      "model": "Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2"
+    },
+    {
+      "rank": 9,
+      "title": "Claude plays Battleship against itself",
+      "creator": {
+        "handle": "kinderlayer",
+        "name": "Kinder"
+      },
+      "why": "Fable 5.2 vs Opus 5.5, every shot reasoned out loud, and it comes down to the last destroyer on each side.",
+      "stats": {
+        "likes": 48,
+        "views": 1865,
+        "reposts": 0
+      },
+      "post_id": "2128545385765290362",
+      "post_url": "https://x.com/kinderlayer/status/2128545385765290362",
+      "post_date": "2026-12-03T17:42:21.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128545139228377088/img/fvD95gw4TX68ITRI.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 10,
+      "title": "A train ride through painted cities",
+      "creator": {
+        "handle": "ishxsharma",
+        "name": "Isha Sharma"
+      },
+      "why": "A cozy little interaction made with Claude Code: you ride a train past painted cities with a tiny cat in the window seat. You can try it live.",
+      "stats": {
+        "likes": 8,
+        "views": 340,
+        "reposts": 0
+      },
+      "post_id": "2128679497385853375",
+      "post_url": "https://x.com/ishxsharma/status/2128679497385853375",
+      "post_date": "2026-12-04T02:35:15.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128679204371734528/img/-MC-2JT5jJPiabIz.jpg",
+      "has_media": true,
+      "artifact_url": "https://www.ishxshxrmx.com/train.html",
+      "artifact_label": "Ride the train"
+    }
+  ]
+}
