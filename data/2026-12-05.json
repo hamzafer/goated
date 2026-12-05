@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-05",
+  "title": "Day 8: Window seats and iron giants",
+  "intro": "The cozy train ride blew up overnight and takes the top spot, plus an iron giant flying through pink clouds in Godot, a synth that plays your photos, and a fully programmatic snowy animation from Claude Code. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "A train ride through painted cities",
+      "creator": {
+        "handle": "ishxsharma",
+        "name": "Isha Sharma"
+      },
+      "why": "Yesterday's sleeper hit. A cozy Claude Code interaction where you ride a train past painted cities with a tiny cat in the window seat, and it jumped past 15K views. You can ride it live.",
+      "stats": {
+        "likes": 343,
+        "views": 15616,
+        "reposts": 17,
+        "views_delta_24h": 15276
+      },
+      "post_id": "2128679497385853375",
+      "post_url": "https://x.com/ishxsharma/status/2128679497385853375",
+      "post_date": "2026-12-04T02:35:15.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128679204371734528/img/-MC-2JT5jJPiabIz.jpg",
+      "has_media": true,
+      "artifact_url": "https://www.ishxshxrmx.com/train.html",
+      "artifact_label": "Ride the train",
+      "model": "Claude Code"
+    },
+    {
+      "rank": 2,
+      "title": "Relight a video in real time",
+      "creator": {
+        "handle": "egebese",
+        "name": "Ege Beşe"
+      },
+      "why": "Still climbing. Ege's tool relights a video live without regenerating a single frame, built with Fable 5.2 and Opus 5.5 with Gemini helping out.",
+      "stats": {
+        "likes": 428,
+        "views": 35150,
+        "reposts": 25,
+        "views_delta_24h": 9863
+      },
+      "post_id": "2128501624524157120",
+      "post_url": "https://x.com/egebese/status/2128501624524157120",
+      "post_date": "2026-12-03T14:48:27.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128500941712240640/img/kgIiqjCa1SDEGkU3.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 3,
+      "title": "An iron giant flight in Godot",
+      "creator": {
+        "handle": "Vexo200",
+        "name": "Vexo"
+      },
+      "why": "A rusty iron giant with a mage on its shoulder, rocket boots, a fire landing and a flight through pink clouds. The flight was built with Opus 5.5 inside Godot, the slow way.",
+      "stats": {
+        "likes": 121,
+        "views": 8698,
+        "reposts": 3
+      },
+      "post_id": "2128900930049589309",
+      "post_url": "https://x.com/Vexo200/status/2128900930049589309",
+      "post_date": "2026-12-04T17:15:09.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128900819000963072/img/jy82qrwiqiAXMc-n.jpg",
+      "has_media": true,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 4,
+      "title": "Haiku vs Sonnet vs Opus vs Fable on one voxel city",
+      "creator": {
+        "handle": "ridark_eth",
+        "name": "Ridark"
+      },
+      "why": "Same prompt, four Claude models, one voxel city, with cost and time for each. Views more than doubled since yesterday.",
+      "stats": {
+        "likes": 105,
+        "views": 17491,
+        "reposts": 7,
+        "views_delta_24h": 10625
+      },
+      "post_id": "2128594031512822015",
+      "post_url": "https://x.com/ridark_eth/status/2128594031512822015",
+      "post_date": "2026-12-03T20:55:39.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128593878391341057/img/V1FL6RpRemeBtAiK.jpg",
+      "has_media": true,
+      "model": "Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2"
+    },
+    {
+      "rank": 5,
+      "title": "The bandage warden, built two ways",
+      "creator": {
+        "handle": "0xKense1",
+        "name": "Kensei"
+      },
+      "why": "He can't model, so Claude turned his character into a real 3D figure two ways: Tripo plus Opus 5.5 on one side, Fable 5.2 on the other. The setup steps are in the post.",
+      "stats": {
+        "likes": 56,
+        "views": 4473,
+        "reposts": 5
+      },
+      "post_id": "2128960467322253804",
+      "post_url": "https://x.com/0xKense1/status/2128960467322253804",
+      "post_date": "2026-12-04T21:11:44.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128960147460378624/img/Czscr4e-CaGuk3Lu.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 6,
+      "title": "A snowy animation with zero video models",
+      "creator": {
+        "handle": "whizz_xD",
+        "name": "whizz"
+      },
+      "why": "Built with Claude Code and Opus 5.5, all programmatic: Python made the character, animation, snow, fog and even the sound, and Blender Cycles rendered it. Fresh this morning.",
+      "stats": {
+        "likes": 42,
+        "views": 1077,
+        "reposts": 2
+      },
+      "post_id": "2129110673883902311",
+      "post_url": "https://x.com/whizz_xD/status/2129110673883902311",
+      "post_date": "2026-12-05T07:08:36.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129110629306736640/img/Xcxds1AeuDCWUdSR.jpg",
+      "has_media": true,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 7,
+      "title": "A synth that plays your photos",
+      "creator": {
+        "handle": "parhelion318",
+        "name": "Dr. Apolotary"
+      },
+      "why": "Scan and bend an image, feed it into a modular synth, then wreck the image while you play so every run sounds different. Made with Fable 5.2 and Opus 5.5.",
+      "stats": {
+        "likes": 37,
+        "views": 1586,
+        "reposts": 5
+      },
+      "post_id": "2128851957511262524",
+      "post_url": "https://x.com/parhelion318/status/2128851957511262524",
+      "post_date": "2026-12-04T14:00:33.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128851720688250880/img/N25BkfaRMT_qMKJ0.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 8,
+      "title": "Dragon katana, Fable vs Opus",
+      "creator": {
+        "handle": "shmopixbzn",
+        "name": "shmopix"
+      },
+      "why": "Same prompt, same dragon katana, no downloaded assets or textures. Fable 5.2 went Blender and Cycles in 1h 15m, Opus 5.5 went Three.js in 46 minutes.",
+      "stats": {
+        "likes": 29,
+        "views": 2114,
+        "reposts": 7
+      },
+      "post_id": "2128855087107674217",
+      "post_url": "https://x.com/shmopixbzn/status/2128855087107674217",
+      "post_date": "2026-12-04T14:12:59.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128852671977177088/img/0YctqtFCO_2YSxmO.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    },
+    {
+      "rank": 9,
+      "title": "A pencil sketched robot in one shot",
+      "creator": {
+        "handle": "doe_naps",
+        "name": "Doe"
+      },
+      "why": "Fable 5.2 one shot a little robot that looks like graphite on paper. You can orbit, zoom and poke it and it reacts every time.",
+      "stats": {
+        "likes": 28,
+        "views": 808,
+        "reposts": 3
+      },
+      "post_id": "2128756663087981051",
+      "post_url": "https://x.com/doe_naps/status/2128756663087981051",
+      "post_date": "2026-12-04T07:41:53.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128754003421040640/img/2RXBGiG2ju-Ukg-Q.jpg",
+      "has_media": true,
+      "model": "Fable 5.2"
+    },
+    {
+      "rank": 10,
+      "title": "A watercolor site that paints itself",
+      "creator": {
+        "handle": "titepommee",
+        "name": "Sourasith"
+      },
+      "why": "A river at dusk that paints itself as you scroll, red envelopes that open, and a dragon that burns the words when you hold the click. First pass with Fable 5.2, polished with Opus 5.5.",
+      "stats": {
+        "likes": 19,
+        "views": 689,
+        "reposts": 1
+      },
+      "post_id": "2128903455544615078",
+      "post_url": "https://x.com/titepommee/status/2128903455544615078",
+      "post_date": "2026-12-04T17:25:11.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128903397998813185/img/8munOw4awCRF2K4w.jpg",
+      "has_media": true,
+      "model": "Fable 5.2, Opus 5.5"
+    }
+  ]
+}
