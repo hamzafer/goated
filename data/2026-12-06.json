@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-06",
+  "title": "Day 9: Giants, temples and gingerbread",
+  "intro": "The iron giant in Godot exploded overnight and takes the top spot. Plus a trailer made entirely of code, a foggy temple world in Three.js, a four model horse film showdown, and a gingerbread house that went from 54 to 705 objects. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "An iron giant flight in Godot",
+      "creator": {
+        "handle": "Vexo200",
+        "name": "Vexo"
+      },
+      "why": "The breakout of the week. A rusty iron giant with a mage on its shoulder, rocket boots, a fire landing and a flight through pink clouds, with the flight built by Opus 5.5 inside Godot. It went from under 9K to 45K views in a day.",
+      "stats": {
+        "likes": 679,
+        "views": 45236,
+        "reposts": 26,
+        "views_delta_24h": 36538
+      },
+      "post_id": "2128900930049589309",
+      "post_url": "https://x.com/Vexo200/status/2128900930049589309",
+      "post_date": "2026-12-04T17:15:09.000Z",
+      "category": "Games",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128900819000963072/img/jy82qrwiqiAXMc-n.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 2,
+      "title": "A code-only trailer from a Sonnet checkpoint",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "A full cinematic trailer where every frame is code, only the narration is not. Rez says it came from a routed Sonnet checkpoint and some frames honestly look like stills.",
+      "stats": {
+        "likes": 93,
+        "views": 3806,
+        "reposts": 3
+      },
+      "post_id": "2129317097931235754",
+      "post_url": "https://x.com/RezAIT00/status/2129317097931235754",
+      "post_date": "2026-12-05T20:48:51.000Z",
+      "category": "Motion",
+      "model": "Sonnet",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129315477939773440/img/Lr-NC5mhy6jj1lZg.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "A Chinese temple world in Three.js",
+      "creator": {
+        "handle": "titepommee",
+        "name": "Sourasith"
+      },
+      "why": "An immersive temple world, all code in Three.js, Fable 5.2 for the first pass and Opus 5.5 to polish. Love the detail where the fog on the cloud bridge thins as you walk through it.",
+      "stats": {
+        "likes": 52,
+        "views": 2251,
+        "reposts": 5
+      },
+      "post_id": "2129226207392907495",
+      "post_url": "https://x.com/titepommee/status/2129226207392907495",
+      "post_date": "2026-12-05T14:47:41.000Z",
+      "category": "3D",
+      "model": "Fable 5.2, Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129226092321914880/img/gVm80BbBJ2gl-4l3.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 4,
+      "title": "Four models, one horse film",
+      "creator": {
+        "handle": "EnvolDev",
+        "name": "Tony"
+      },
+      "why": "Same 25 second 3D film prompt, horses crossing a mountain stream, coded by four models. Fable 5.2 nails the walking horses and the splash, Opus 5.5 gets nice water, and the post shows the cost and time of each.",
+      "stats": {
+        "likes": 38,
+        "views": 6030,
+        "reposts": 2
+      },
+      "post_id": "2129261414904922309",
+      "post_url": "https://x.com/EnvolDev/status/2129261414904922309",
+      "post_date": "2026-12-05T17:07:35.000Z",
+      "category": "Motion",
+      "model": "Fable 5.2, Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129260578975965184/img/96xMpdHAsdHntgXB.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 5,
+      "title": "Relight a video in real time",
+      "creator": {
+        "handle": "egebese",
+        "name": "Ege Beşe"
+      },
+      "why": "Still on the shelf. Ege's tool relights a video live without regenerating a single frame, built with Fable 5.2 and Opus 5.5 with Gemini helping out.",
+      "stats": {
+        "likes": 433,
+        "views": 37174,
+        "reposts": 25,
+        "views_delta_24h": 2024
+      },
+      "post_id": "2128501624524157120",
+      "post_url": "https://x.com/egebese/status/2128501624524157120",
+      "post_date": "2026-12-03T14:48:27.000Z",
+      "category": "Apps",
+      "model": "Fable 5.2, Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128500941712240640/img/kgIiqjCa1SDEGkU3.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 6,
+      "title": "One Spitfire, Three.js vs Blender",
+      "creator": {
+        "handle": "ignattoo",
+        "name": "Ignat"
+      },
+      "why": "Early access Opus 5.6 built the same Spitfire twice. The Three.js one is a single 1,110 line HTML file that added wingtip vapour trails nobody asked for, the Blender one looks stunning but took 53 minutes to render.",
+      "stats": {
+        "likes": 15,
+        "views": 805,
+        "reposts": 2
+      },
+      "post_id": "2129376784827162887",
+      "post_url": "https://x.com/ignattoo/status/2129376784827162887",
+      "post_date": "2026-12-06T00:46:02.000Z",
+      "category": "3D",
+      "model": "Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129375858393497600/img/jtmzkPN9laPpb4VX.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 7,
+      "title": "A train ride through painted cities",
+      "creator": {
+        "handle": "ishxsharma",
+        "name": "Isha Sharma"
+      },
+      "why": "The cozy one keeps going. Ride a train past painted cities with a tiny cat in the window seat, built with Claude Code, and you can ride it live.",
+      "stats": {
+        "likes": 358,
+        "views": 16887,
+        "reposts": 19,
+        "views_delta_24h": 1271
+      },
+      "post_id": "2128679497385853375",
+      "post_url": "https://x.com/ishxsharma/status/2128679497385853375",
+      "post_date": "2026-12-04T02:35:15.000Z",
+      "category": "Apps",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128679204371734528/img/-MC-2JT5jJPiabIz.jpg",
+      "has_media": true,
+      "artifact_url": "https://www.ishxshxrmx.com/train.html",
+      "artifact_label": "Ride the train"
+    },
+    {
+      "rank": 8,
+      "title": "Gingerbread house, 54 vs 705 objects",
+      "creator": {
+        "handle": "tidyowl",
+        "name": "Tidyowl"
+      },
+      "why": "Four words got 54 objects, a real brief got 705: candy tiles, dripping icing, a peppermint wreath and falling snow. Claude wrote every line of both Blender scripts. Perfect festive proof that the second prompt matters.",
+      "stats": {
+        "likes": 11,
+        "views": 391,
+        "reposts": 1
+      },
+      "post_id": "2129296999690502167",
+      "post_url": "https://x.com/tidyowl/status/2129296999690502167",
+      "post_date": "2026-12-05T19:28:59.000Z",
+      "category": "3D",
+      "model": "Opus",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129296761097224192/img/lw7ecI8yDSbmfogn.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 9,
+      "title": "Scroll a blueprint into a house",
+      "creator": {
+        "handle": "DivyVaghasiya7",
+        "name": "Divy"
+      },
+      "why": "Not a video, a live site. Scroll and the blueprint turns into a house, then you walk in through the front door. Built in Three.js with Fable 5.2.",
+      "stats": {
+        "likes": 11,
+        "views": 385,
+        "reposts": 1
+      },
+      "post_id": "2129456403475783941",
+      "post_url": "https://x.com/DivyVaghasiya7/status/2129456403475783941",
+      "post_date": "2026-12-06T06:02:24.000Z",
+      "category": "Apps",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129456147396702208/img/vBsRFRJn_TP4T77u.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 10,
+      "title": "A video call app, one shotted",
+      "creator": {
+        "handle": "kevin_kipp",
+        "name": "Kevin Kipp"
+      },
+      "why": "Kevin ported his partytracks package to Effect with help from Fable, then Opus 5.5 one shotted a video conferencing app on top of it with Effect UI and Effect Cluster.",
+      "stats": {
+        "likes": 11,
+        "views": 641,
+        "reposts": 2
+      },
+      "post_id": "2129357241023381578",
+      "post_url": "https://x.com/kevin_kipp/status/2129357241023381578",
+      "post_date": "2026-12-05T23:28:22.000Z",
+      "category": "Apps",
+      "model": "Fable 5.2, Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HYz9qNfbUAALt_0.jpg",
+      "has_media": true,
+      "artifact_url": "https://www.npmjs.com/package/effect-cloudflare-webrtc",
+      "artifact_label": "npm package"
+    }
+  ]
+}
