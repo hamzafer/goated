@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-07",
+  "title": "Day 10: Whole worlds from one prompt",
+  "intro": "Rez had a monster weekend with three routed Sonnet builds on the list, led by a one shot world that pulled 134K views. Plus a 3D printed shelf part Claude modeled from a sentence, a pure code film from Chetaslua, and a lot of Blender. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "A whole world in one shot",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "A routed Sonnet checkpoint built this in ONE shot for about $87 in API pricing. There are bugs, but pause the video anywhere and you keep finding more detail.",
+      "stats": {
+        "likes": 2438,
+        "views": 134220,
+        "reposts": 142
+      },
+      "post_id": "2129582921811918914",
+      "post_url": "https://x.com/RezAIT00/status/2129582921811918914",
+      "post_date": "2026-12-06T14:25:08.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129582819940655104/img/zKkzjQ7GFVJkUDLU.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Sonnet 5.5 (routed)",
+      "from_hamza": null
+    },
+    {
+      "rank": 2,
+      "title": "A 3D printed shelf part from one sentence",
+      "creator": {
+        "handle": "RobertDaleSmith",
+        "name": "Robert Dale Smith"
+      },
+      "why": "One sentence, one image and a link to the shelf. Claude worked out the measurements, matched the design and modeled it to print without supports. Real object, real fit.",
+      "stats": {
+        "likes": 1009,
+        "views": 138261,
+        "reposts": 27
+      },
+      "post_id": "2129616497718755746",
+      "post_url": "https://x.com/RobertDaleSmith/status/2129616497718755746",
+      "post_date": "2026-12-06T16:38:34.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129615648770707456/img/CY4wevqtZHSZCytL.jpg",
+      "has_media": true,
+      "category": "3D",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "A city on a music box",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "A living city wrapped around a music box cylinder where every tower plucks a steel tooth to play a waltz. The song is synthesized in pure code, single prompt, zero edits, about $23.",
+      "stats": {
+        "likes": 1193,
+        "views": 47194,
+        "reposts": 78
+      },
+      "post_id": "2129648692613234759",
+      "post_url": "https://x.com/RezAIT00/status/2129648692613234759",
+      "post_date": "2026-12-06T18:46:29.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129648531698749440/img/GGzcsHnnfC5H7VzZ.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Sonnet 5.5 (routed)",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Sonnet Next, pure code film",
+      "creator": {
+        "handle": "chetaslua",
+        "name": "Chetaslua"
+      },
+      "why": "Visuals and audio, all pure code, from one shot. It took about 3 hours including 2 hours of rendering, and it does not look like slop at all.",
+      "stats": {
+        "likes": 1097,
+        "views": 45482,
+        "reposts": 52
+      },
+      "post_id": "2129484154987553032",
+      "post_url": "https://x.com/chetaslua/status/2129484154987553032",
+      "post_date": "2026-12-06T07:52:41.000Z",
+      "image": "https://pbs.twimg.com/media/HY1yfaHbsAAWGz0.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Sonnet Next",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "An iron giant flight in Godot",
+      "creator": {
+        "handle": "Vexo200",
+        "name": "Vexo"
+      },
+      "why": "Still climbing. A rusty iron giant with a mage on its shoulder, rocket boots, a fire landing and a flight through pink clouds, with the flight built by Opus 5.5 inside Godot.",
+      "stats": {
+        "likes": 695,
+        "views": 48249,
+        "reposts": 27,
+        "views_delta_24h": 3013
+      },
+      "post_id": "2128900930049589309",
+      "post_url": "https://x.com/Vexo200/status/2128900930049589309",
+      "post_date": "2026-12-04T17:15:09.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128900819000963072/img/jy82qrwiqiAXMc-n.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "Seven worlds inside a marble",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "One HTML file, about 7,200 lines, no models, textures or audio files. It dives into a marble, flies through 7 nested worlds, out a bedroom window and back to the same marble with zero cuts.",
+      "stats": {
+        "likes": 201,
+        "views": 9540,
+        "reposts": 13
+      },
+      "post_id": "2129754548877005266",
+      "post_url": "https://x.com/RezAIT00/status/2129754548877005266",
+      "post_date": "2026-12-07T01:47:08.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129753684892348416/img/hYTG2bO6h4o7BrU2.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Sonnet 5.5 (routed)",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Temple of Heaven, built in Blender by Claude",
+      "creator": {
+        "handle": "whizz_xD",
+        "name": "whizz"
+      },
+      "why": "From a brief, 7 storyboard sketches and 16 reference images, Claude Code wrote the Python, built the hall from scratch, rendered it and iterated 25 versions into a 22 second cinematic.",
+      "stats": {
+        "likes": 84,
+        "views": 2048,
+        "reposts": 13
+      },
+      "post_id": "2129504574343942322",
+      "post_url": "https://x.com/whizz_xD/status/2129504574343942322",
+      "post_date": "2026-12-06T09:13:49.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129504355392827392/img/eH97tQ7lS5UqIEfI.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Scroll a blueprint into a house",
+      "creator": {
+        "handle": "DivyVaghasiya7",
+        "name": "Divy"
+      },
+      "why": "Not a video, a live site. Scroll and the blueprint turns into a house, then you walk in through the front door. Built in Three.js with Fable 5.2, and it took off overnight.",
+      "stats": {
+        "likes": 81,
+        "views": 4338,
+        "reposts": 6,
+        "views_delta_24h": 3953
+      },
+      "post_id": "2129456403475783941",
+      "post_url": "https://x.com/DivyVaghasiya7/status/2129456403475783941",
+      "post_date": "2026-12-06T06:02:24.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129456147396702208/img/vBsRFRJn_TP4T77u.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "model": "Fable 5.2",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "Rainy Kyoto alley, six AIs in Blender",
+      "creator": {
+        "handle": "mizugame_22",
+        "name": "MizuGame"
+      },
+      "why": "Same one line prompt for a photoreal rainy night alley in Kyoto, and each model drives Blender itself, 19 to 37 passes. Fable 5.2 and Opus 5.5 go up against GPT and Gemini.",
+      "stats": {
+        "likes": 65,
+        "views": 3778,
+        "reposts": 5
+      },
+      "post_id": "2129553946456846624",
+      "post_url": "https://x.com/mizugame_22/status/2129553946456846624",
+      "post_date": "2026-12-06T12:30:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127526407429566464/img/soV89PYTENsKV0cl.jpg",
+      "has_media": true,
+      "category": "3D",
+      "prompt": "雨の夜の京都の路地を、写真と見まがうほど写実的に。",
+      "from_hamza": null,
+      "note": "The prompt is Japanese for: a rainy night alley in Kyoto, so realistic it could pass for a photo."
+    },
+    {
+      "rank": 10,
+      "title": "Museum pieces in pure code",
+      "creator": {
+        "handle": "DarkFactorr",
+        "name": "Dark Factor"
+      },
+      "why": "A bronze bell with 36 bosses and green patina, an openwork silver incense ball, a rusted iron fish and a glazed dish, all built by Claude in Blender without touching the viewport.",
+      "stats": {
+        "likes": 45,
+        "views": 2862,
+        "reposts": 3
+      },
+      "post_id": "2129320313964134604",
+      "post_url": "https://x.com/DarkFactorr/status/2129320313964134604",
+      "post_date": "2026-12-05T21:01:38.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129320144631431168/img/7o6ew39ZYijdBR21.jpg",
+      "has_media": true,
+      "category": "3D",
+      "from_hamza": null
+    }
+  ]
+}
