@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-08",
+  "title": "Day 11: Giants, Blender and one shot games",
+  "intro": "Opus 5.5 turned one drawing into a rigged 4.5 m forest boss, Sonnet Next went wild in Blender, and routed Opus 5.6 one shot a whole game. Rez's one shot world and the 3D printed shelf part are still climbing, so they get a stats refresh. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "A forest giant boss from one drawing",
+      "creator": {
+        "handle": "0xKense1",
+        "name": "Kensei"
+      },
+      "why": "One drawing in, a rigged and animated 4.5 m forest giant out. Opus 5.5 drove Blender through Claude Code, merged 859 loose pieces into one body, placed the skeleton and animated a ground slam, arm sweep and idle for a Zelda like game.",
+      "stats": {
+        "likes": 557,
+        "views": 35966,
+        "reposts": 52
+      },
+      "post_id": "2129946540277928051",
+      "post_url": "https://x.com/0xKense1/status/2129946540277928051",
+      "post_date": "2026-12-07T14:30:02.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129945825103249408/img/BoS8gPf-o8TB_U3O.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "note": "The base mesh came from Tripo, then Claude did the cleanup, rigging and animation in Blender. He says the full prompt is in the first reply."
+    },
+    {
+      "rank": 2,
+      "title": "Sonnet Next's Blender flex",
+      "creator": {
+        "handle": "Angaisb_",
+        "name": "Angel"
+      },
+      "why": "The ask was just make something impressive in Blender. Every single piece was modeled in pure code, nothing downloaded.",
+      "stats": {
+        "likes": 539,
+        "views": 18423,
+        "reposts": 18
+      },
+      "post_id": "2130043331099177007",
+      "post_url": "https://x.com/Angaisb_/status/2130043331099177007",
+      "post_date": "2026-12-07T20:54:39.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130043260986933249/img/9EqYM4eYeghOYO4n.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Sonnet Next",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "A whole world in one shot",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "Yesterday's number one is still flying, now past 216K views. A routed Sonnet build done in ONE shot, packed with detail everywhere you pause.",
+      "stats": {
+        "likes": 3370,
+        "views": 216893,
+        "reposts": 199,
+        "views_delta_24h": 82673
+      },
+      "post_id": "2129582921811918914",
+      "post_url": "https://x.com/RezAIT00/status/2129582921811918914",
+      "post_date": "2026-12-06T14:25:08.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129582819940655104/img/zKkzjQ7GFVJkUDLU.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Sonnet 5.5 (routed)",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "A full game from one prompt on routed Opus 5.6",
+      "creator": {
+        "handle": "Octoberry",
+        "name": "O"
+      },
+      "why": "Got routed to Opus 5.6 and it one shot this whole game from a single prompt in about an hour. An early look at what the next Opus can do.",
+      "stats": {
+        "likes": 349,
+        "views": 14535,
+        "reposts": 17
+      },
+      "post_id": "2129954704050295031",
+      "post_url": "https://x.com/Octoberry/status/2129954704050295031",
+      "post_date": "2026-12-07T15:02:28.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129953779940237312/img/FP-OP4J8v00H1Ami.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Opus 5.6 (routed)",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "A 3D printed shelf part from one sentence",
+      "creator": {
+        "handle": "RobertDaleSmith",
+        "name": "Robert Dale Smith"
+      },
+      "why": "Still climbing, now over 204K views. One sentence, one image and a link, and Claude measured, matched the design and modeled a part that prints without supports.",
+      "stats": {
+        "likes": 1322,
+        "views": 204816,
+        "reposts": 37,
+        "views_delta_24h": 66555
+      },
+      "post_id": "2129616497718755746",
+      "post_url": "https://x.com/RobertDaleSmith/status/2129616497718755746",
+      "post_date": "2026-12-06T16:38:34.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129615648770707456/img/CY4wevqtZHSZCytL.jpg",
+      "has_media": true,
+      "category": "3D",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "A city inside the grooves of a vinyl",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "A microscopic city in the grooves of a record, in ONE HTML file. The code cuts an original song into the canyon walls and the stylus traces the geometry to play it back. No models, no textures, no audio files.",
+      "stats": {
+        "likes": 177,
+        "views": 5606,
+        "reposts": 9
+      },
+      "post_id": "2129965007869714712",
+      "post_url": "https://x.com/RezAIT00/status/2129965007869714712",
+      "post_date": "2026-12-07T15:43:25.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129963756880814080/img/lmF9LVOGZr8i29fa.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Sonnet 5.5 (routed)",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "A playable game in 35 minutes",
+      "creator": {
+        "handle": "Mr_Salio",
+        "name": "Salio"
+      },
+      "why": "Sonnet 5.6 Next one shot a fully playable game in around 35 minutes. Mid size model, real game.",
+      "stats": {
+        "likes": 68,
+        "views": 2580,
+        "reposts": 4
+      },
+      "post_id": "2130029401328828907",
+      "post_url": "https://x.com/Mr_Salio/status/2130029401328828907",
+      "post_date": "2026-12-07T19:59:17.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130029260400156672/img/qf_-RGP2mdb7w0p4.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Sonnet 5.6 Next",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "An article turned into a 70 second film",
+      "creator": {
+        "handle": "jamisafari",
+        "name": "Jami Safari"
+      },
+      "why": "Fable 5.2 one shot a whole long article into a 70 second film. Every frame and every sound made in code.",
+      "stats": {
+        "likes": 41,
+        "views": 6701,
+        "reposts": 3
+      },
+      "post_id": "2129941473554817394",
+      "post_url": "https://x.com/jamisafari/status/2129941473554817394",
+      "post_date": "2026-12-07T14:09:54.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129940120946315264/img/IGqvUjz2tQRzS5ak.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Fable 5.2",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "The Three Musketeers, stickman edition",
+      "creator": {
+        "handle": "chetaslua",
+        "name": "Chetaslua"
+      },
+      "why": "A stickman sword film made by Sonnet Next with Blender and pure Python. He says this is the weakest checkpoint.",
+      "stats": {
+        "likes": 53,
+        "views": 3066,
+        "reposts": 1
+      },
+      "post_id": "2130189012245901601",
+      "post_url": "https://x.com/chetaslua/status/2130189012245901601",
+      "post_date": "2026-12-08T06:33:32.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130188305274933248/img/7-P4bCfa1F80p9qx.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Sonnet Next",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "A diamond watch ad for about $5",
+      "creator": {
+        "handle": "shmidtqq",
+        "name": "shmidt"
+      },
+      "why": "One photo of a watch in. Opus 5.5 designed an original chronograph, wrote the whole Blender scene, rented two GPUs and path traced 3,600 frames with 659 pave diamonds, in 56 minutes for about $5.",
+      "stats": {
+        "likes": 56,
+        "views": 2932,
+        "reposts": 3
+      },
+      "post_id": "2129942804331704456",
+      "post_url": "https://x.com/shmidtqq/status/2129942804331704456",
+      "post_date": "2026-12-07T14:15:11.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129942612119535616/img/Ut7u-1en2Rra8car.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Opus 5.5",
+      "from_hamza": null
+    }
+  ]
+}
