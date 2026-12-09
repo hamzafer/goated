@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-09",
+  "title": "Day 12: xQc's Roblox city, a rideable coaster and Blender everywhere",
+  "intro": "xQc let Claude Code's Opus agent swarms build a GTA style Roblox city, Sonnet Next made a rollercoaster you can actually ride and a full MMO from one prompt, and Blender builds keep stacking up. Sonnet Next's Blender flex, the forest giant and Rez's one shot world are still climbing, so they get a stats refresh. Numbers are exactly what the X API returned.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "xQc's first Roblox game on Claude Code",
+      "creator": {
+        "handle": "drahirt",
+        "name": "tri"
+      },
+      "why": "xQc tried the top Claude Code plan for the first time and it spun up Opus agent swarms to build a whole GTA inspired city for his first Roblox game. Streamer meets swarm, and it actually looks legit.",
+      "stats": {
+        "likes": 3818,
+        "views": 358043,
+        "reposts": 69
+      },
+      "post_id": "2130495484896969158",
+      "post_url": "https://x.com/drahirt/status/2130495484896969158",
+      "post_date": "2026-12-09T02:51:20.000Z",
+      "category": "Games",
+      "model": "Opus",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130495336833552384/img/uRb8q171mDV7JGbF.jpg",
+      "has_media": true,
+      "note": "Clip of xQc's stream posted by tri."
+    },
+    {
+      "rank": 2,
+      "title": "Sonnet Next's Blender flex",
+      "creator": {
+        "handle": "Angaisb_",
+        "name": "Angel 🎄"
+      },
+      "why": "Asked Sonnet Next to make something impressive in Blender and every single piece got modeled with pure code, nothing downloaded. Still climbing hard a day later.",
+      "stats": {
+        "likes": 1022,
+        "views": 68564,
+        "reposts": 36,
+        "views_delta_24h": 50141
+      },
+      "post_id": "2130043331099177007",
+      "post_url": "https://x.com/Angaisb_/status/2130043331099177007",
+      "post_date": "2026-12-07T20:54:39.000Z",
+      "category": "3D",
+      "model": "Sonnet Next",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130043260986933249/img/9EqYM4eYeghOYO4n.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "A forest giant boss from one drawing",
+      "creator": {
+        "handle": "0xKense1",
+        "name": "Kensei"
+      },
+      "why": "One drawing became a rigged 4.5 m forest giant with a ground slam, arm sweep and idle, with Opus 5.5 cleaning up 859 loose pieces in Blender through Claude Code. The step by step is right in the post.",
+      "stats": {
+        "likes": 831,
+        "views": 59983,
+        "reposts": 83,
+        "views_delta_24h": 24017
+      },
+      "post_id": "2129946540277928051",
+      "post_url": "https://x.com/0xKense1/status/2129946540277928051",
+      "post_date": "2026-12-07T14:30:02.000Z",
+      "category": "3D",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129945825103249408/img/BoS8gPf-o8TB_U3O.jpg",
+      "has_media": true,
+      "note": "The creator says the full prompt is in the first reply on X."
+    },
+    {
+      "rank": 4,
+      "title": "A whole world in one shot",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "Routed Sonnet 5.5 one shot a detailed little world that would take a dev team weeks, for about $87 in API pricing. Pause the video and you keep finding stuff.",
+      "stats": {
+        "likes": 3476,
+        "views": 239279,
+        "reposts": 205,
+        "views_delta_24h": 22386
+      },
+      "post_id": "2129582921811918914",
+      "post_url": "https://x.com/RezAIT00/status/2129582921811918914",
+      "post_date": "2026-12-06T14:25:08.000Z",
+      "category": "Games",
+      "model": "Sonnet 5.5 (routed)",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129582819940655104/img/zKkzjQ7GFVJkUDLU.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 5,
+      "title": "A rollercoaster in pure Three.js",
+      "creator": {
+        "handle": "prasenx",
+        "name": "Prasenjit"
+      },
+      "why": "Got routed to Sonnet Next in Claude Code, asked for a rollercoaster, and got a full ride with no images and no 3D models, just Three.js. And you can ride it yourself.",
+      "stats": {
+        "likes": 185,
+        "views": 14059,
+        "reposts": 6
+      },
+      "post_id": "2130293475245777216",
+      "post_url": "https://x.com/prasenx/status/2130293475245777216",
+      "post_date": "2026-12-08T13:28:38.000Z",
+      "category": "3D",
+      "model": "Sonnet Next",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130292947136716800/img/3dn7Gem7I-TRRTGW.jpg",
+      "has_media": true,
+      "artifact_url": "https://starknightt.github.io/rollercoaster",
+      "artifact_label": "Ride it"
+    },
+    {
+      "rank": 6,
+      "title": "Emberfall, a WoW style MMO from one prompt",
+      "creator": {
+        "handle": "omni1896837",
+        "name": "omni"
+      },
+      "why": "A playable WoW style MMO in UE5 that Sonnet Next built autonomously for about 10 hours from a single prompt. Everything in the trailer is playable, per the creator.",
+      "stats": {
+        "likes": 20,
+        "views": 3690,
+        "reposts": 3
+      },
+      "post_id": "2130379825089020042",
+      "post_url": "https://x.com/omni1896837/status/2130379825089020042",
+      "post_date": "2026-12-08T19:11:45.000Z",
+      "category": "Games",
+      "model": "Sonnet Next",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130378617376870400/img/1dqxXKod2bGGM_v1.jpg",
+      "has_media": true,
+      "note": "Some music and models were licensed online assets, the creator says. The game is not public yet."
+    },
+    {
+      "rank": 7,
+      "title": "A train station that was never filmed",
+      "creator": {
+        "handle": "0x_kern",
+        "name": "Kern"
+      },
+      "why": "Opus 5.5 built a whole train station in Blender, modeling about 95 percent of it itself with mostly procedural shaders. It even made its own making of video.",
+      "stats": {
+        "likes": 66,
+        "views": 4265,
+        "reposts": 5
+      },
+      "post_id": "2130285863246406129",
+      "post_url": "https://x.com/0x_kern/status/2130285863246406129",
+      "post_date": "2026-12-08T12:58:23.000Z",
+      "category": "3D",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130285383476707328/img/K_J77p1V94zCi6tl.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 8,
+      "title": "Sonnet vs Opus vs Fable: a rainy railroad crossing",
+      "creator": {
+        "handle": "mizugame_22",
+        "name": "MizuGame｜無駄にガチなAI使い"
+      },
+      "why": "Same one line prompt, three Claude models each driving Blender on their own for 19 to 23 rounds to render a photoreal rainy night train crossing. Fun way to see the models side by side.",
+      "stats": {
+        "likes": 24,
+        "views": 3599,
+        "reposts": 1
+      },
+      "post_id": "2130278723945459714",
+      "post_url": "https://x.com/mizugame_22/status/2130278723945459714",
+      "post_date": "2026-12-08T12:30:01.000Z",
+      "category": "3D",
+      "model": "Sonnet 5.5, Opus 5.5, Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130084981162774528/img/_8q-cT2JoN27RvcT.jpg",
+      "has_media": true,
+      "prompt": "雨の夜、住宅街の小さな踏切を電車が通り過ぎていく様子を、写真と見まがうほど写実的に。",
+      "note": "Prompt is in Japanese. The creator's English: a train passing a small railroad crossing on a rainy night, photoreal."
+    },
+    {
+      "rank": 9,
+      "title": "An interactive lightning farm in 3D pixel art",
+      "creator": {
+        "handle": "techartist_",
+        "name": "Techartist"
+      },
+      "why": "A cute interactive lightning farm in 3D pixel art built with Claude, Tripo and Three.js, and the code is open sourced under MIT.",
+      "stats": {
+        "likes": 50,
+        "views": 1575,
+        "reposts": 6
+      },
+      "post_id": "2130400200867119512",
+      "post_url": "https://x.com/techartist_/status/2130400200867119512",
+      "post_date": "2026-12-08T20:32:43.000Z",
+      "category": "3D",
+      "model": "Claude",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130399132997279744/img/PJy_Fl4-G04ptI_0.jpg",
+      "has_media": true,
+      "artifact_url": "https://iamtechartist.com/pixel-art-lightning-farm-source/",
+      "artifact_label": "Source code"
+    },
+    {
+      "rank": 10,
+      "title": "Starship launch to catch in pure Three.js",
+      "creator": {
+        "handle": "AnikaCodes",
+        "name": "Anika"
+      },
+      "why": "Sonnet 5.5 Extra High coded a whole Starship launch and tower catch in pure Three.js, with zero footage, models or audio files.",
+      "stats": {
+        "likes": 34,
+        "views": 2340,
+        "reposts": 0
+      },
+      "post_id": "2130236621480145350",
+      "post_url": "https://x.com/AnikaCodes/status/2130236621480145350",
+      "post_date": "2026-12-08T09:42:43.000Z",
+      "category": "Motion",
+      "model": "Sonnet 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HZAeG2ha8AAc-fJ.jpg",
+      "has_media": true
+    }
+  ]
+}
