@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-10",
+  "title": "Day 13: a turtle into a black hole, a chord sphere and xQc goes huge",
+  "intro": "Sonnet 5.6 sightings keep cooking: a turtle POV trip through biomes into a black hole, a playable 3D sphere of every chord, Fable bossing local Qwen workers, and xQc's Roblox city blowing up overnight.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "A turtle ride through every biome into a black hole",
+      "creator": {
+        "handle": "camperaigg"
+      },
+      "why": "Sonnet 5.6 built a full 3D turtle POV trip through biomes that ends inside a black hole. One prompt, about two hours, under 9 bucks, pure Three.js.",
+      "stats": {
+        "likes": 2298,
+        "views": 122400,
+        "reposts": 118
+      },
+      "post_id": "2130668035719508099",
+      "post_url": "https://x.com/camperaigg/status/2130668035719508099",
+      "post_date": "2026-12-09T14:17:00.000Z",
+      "category": "Motion",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130658502775545856/img/Wt-TAUewKuVIV39W.jpg",
+      "model": "Sonnet 5.6"
+    },
+    {
+      "rank": 2,
+      "title": "xQc's first Roblox game on Claude Code",
+      "creator": {
+        "handle": "drahirt"
+      },
+      "why": "xQc fired up the Ultra Claude Code plan live on stream and Opus agent swarms built a GTA style Roblox city. This one went from big to massive overnight.",
+      "stats": {
+        "likes": 11309,
+        "views": 2165165,
+        "reposts": 190,
+        "views_delta_24h": 1807122
+      },
+      "post_id": "2130495484896969158",
+      "post_url": "https://x.com/drahirt/status/2130495484896969158",
+      "post_date": "2026-12-09T02:51:20.000Z",
+      "category": "Games",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130495336833552384/img/uRb8q171mDV7JGbF.jpg",
+      "model": "Opus"
+    },
+    {
+      "rank": 3,
+      "title": "Fable as the boss, local Qwen as the crew",
+      "creator": {
+        "handle": "bebuu_ai"
+      },
+      "why": "Fable 5.2 orchestrates 12 subagents while a local Qwen 4 35B writes the code, so the whole build took about 15 to 20 minutes and only around 8% of a Claude Pro usage window.",
+      "stats": {
+        "likes": 1916,
+        "views": 258296,
+        "reposts": 136
+      },
+      "post_id": "2130652983771938954",
+      "post_url": "https://x.com/bebuu_ai/status/2130652983771938954",
+      "post_date": "2026-12-09T13:17:11.000Z",
+      "category": "Apps",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130652824849793024/img/gvYneVAspScUsGd3.jpg",
+      "model": "Fable 5.2"
+    },
+    {
+      "rank": 4,
+      "title": "Sphere of Fifths: every chord as a playable 3D dot",
+      "creator": {
+        "handle": "Arcane_Aii"
+      },
+      "why": "All 4,096 chords and scales mapped onto a 3D sphere you can click, play, chain and export as MIDI. One 186 KB HTML file, zero libraries, sketched with Fable 5.2.",
+      "stats": {
+        "likes": 532,
+        "views": 18036,
+        "reposts": 121
+      },
+      "post_id": "2130601179361276138",
+      "post_url": "https://x.com/Arcane_Aii/status/2130601179361276138",
+      "post_date": "2026-12-09T09:51:20.000Z",
+      "category": "Apps",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130601114529894400/img/o3AveluSlt2822Tz.jpg",
+      "model": "Fable 5.2",
+      "artifact_url": "http://sphereoffifths.com",
+      "artifact_label": "Play Sphere of Fifths",
+      "note": "Posted by @Arcane_Aii, who says it was sketched with Claude Fable 5.2 max, refined in Claude Code and reviewed with Codex."
+    },
+    {
+      "rank": 5,
+      "title": "An endless steam train ride in pure code",
+      "creator": {
+        "handle": "whizz_xD"
+      },
+      "why": "Claude Sonnet built a looping steam train journey in Three.js with Claude Code. No images, no 3D models, just code, and it is weirdly calming.",
+      "stats": {
+        "likes": 188,
+        "views": 5975,
+        "reposts": 15
+      },
+      "post_id": "2130581394439176687",
+      "post_url": "https://x.com/whizz_xD/status/2130581394439176687",
+      "post_date": "2026-12-09T08:32:43.000Z",
+      "category": "Motion",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130581266873438208/img/51Vx4rBXEs0OH5hy.jpg",
+      "model": "Sonnet"
+    },
+    {
+      "rank": 6,
+      "title": "A rollercoaster in pure Three.js",
+      "creator": {
+        "handle": "prasenx"
+      },
+      "why": "Sonnet Next built a rideable rollercoaster with zero images or models. Still climbing in views and you can ride it right now.",
+      "stats": {
+        "likes": 221,
+        "views": 30505,
+        "reposts": 6,
+        "views_delta_24h": 16446
+      },
+      "post_id": "2130293475245777216",
+      "post_url": "https://x.com/prasenx/status/2130293475245777216",
+      "post_date": "2026-12-08T13:28:38.000Z",
+      "category": "3D",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130292947136716800/img/3dn7Gem7I-TRRTGW.jpg",
+      "model": "Sonnet Next",
+      "artifact_url": "https://starknightt.github.io/rollercoaster",
+      "artifact_label": "Ride it"
+    },
+    {
+      "rank": 7,
+      "title": "An interactive lightning farm in 3D pixel art",
+      "creator": {
+        "handle": "techartist_"
+      },
+      "why": "A pixel art lightning farm built with Claude, Tripo and Three.js, and the code is open source under MIT. Views took off since yesterday.",
+      "stats": {
+        "likes": 163,
+        "views": 17719,
+        "reposts": 9,
+        "views_delta_24h": 16144
+      },
+      "post_id": "2130400200867119512",
+      "post_url": "https://x.com/techartist_/status/2130400200867119512",
+      "post_date": "2026-12-08T20:32:43.000Z",
+      "category": "3D",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130399132997279744/img/PJy_Fl4-G04ptI_0.jpg",
+      "repo_url": "https://iamtechartist.com/pixel-art-lightning-farm-source/"
+    },
+    {
+      "rank": 8,
+      "title": "A bullet train crash test with 1,007 parts",
+      "creator": {
+        "handle": "konstantinsaifo"
+      },
+      "why": "Fable 5.2 designed a bullet train part by part, crush tubes to bogie motors, and Opus 5.5 built the crash test site to see how fast it can hit before the cab gives.",
+      "stats": {
+        "likes": 18,
+        "views": 18860,
+        "reposts": 3
+      },
+      "post_id": "2130567922019971308",
+      "post_url": "https://x.com/konstantinsaifo/status/2130567922019971308",
+      "post_date": "2026-12-09T07:39:11.000Z",
+      "category": "3D",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130567706038452224/img/KM44Tz99hhPug9oH.jpg",
+      "model": "Opus 5.5 + Fable 5.2"
+    },
+    {
+      "rank": 9,
+      "title": "A GTA style driving game built on a phone",
+      "creator": {
+        "handle": "Marlenuii"
+      },
+      "why": "Police chases, drifting, rollovers and a whole coastal city, built in a few hours with Claude Code, Three.js and Rapier on just a phone. Playable in the browser.",
+      "stats": {
+        "likes": 18,
+        "views": 720,
+        "reposts": 1
+      },
+      "post_id": "2130622173698043945",
+      "post_url": "https://x.com/Marlenuii/status/2130622173698043945",
+      "post_date": "2026-12-09T11:14:45.000Z",
+      "category": "Games",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130622106022944769/img/fs_o5mlv2Q6SHjQu.jpg",
+      "artifact_url": "https://vice-drive-marlen.vercel.app",
+      "artifact_label": "Play Vice Drive"
+    },
+    {
+      "rank": 10,
+      "title": "Walk into Van Gogh's bedroom",
+      "creator": {
+        "handle": "ZazaGDev"
+      },
+      "why": "Three.js plus Claude Code turned the famous painting into a room you can actually walk around in your browser.",
+      "stats": {
+        "likes": 24,
+        "views": 478,
+        "reposts": 0
+      },
+      "post_id": "2130725106020454560",
+      "post_url": "https://x.com/ZazaGDev/status/2130725106020454560",
+      "post_date": "2026-12-09T18:03:46.000Z",
+      "category": "3D",
+      "has_media": true,
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130724938893910016/img/NVX8ous9PKY7G3sw.jpg",
+      "artifact_url": "https://zazag.dev/lab/paintings/van-gogh-bedroom/",
+      "artifact_label": "Walk in"
+    }
+  ]
+}
