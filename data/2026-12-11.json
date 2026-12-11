@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-11",
+  "title": "Day 14: a GTA swamp in 32 minutes, a Claude built MMORPG and a code only Santa",
+  "intro": "Fable 5.2 and Opus 5.6 went head to head on a GTA 6 airboat swamp, Claude drove Unreal for a week to build a whole MMORPG town, Sonnet 5.6 one shots kept landing, and the turtle black hole ride is still climbing.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "A GTA 6 airboat swamp in 32 minutes",
+      "creator": {
+        "handle": "Haruk9an",
+        "name": "Harukjan"
+      },
+      "why": "Same prompt, GTA 6 scene as the reference, two Claude models. Fable 5.2 did it in 32 minutes for $12, Opus 5.6 took 47 minutes for $16, and both look like a real game.",
+      "stats": {
+        "likes": 134,
+        "views": 65625,
+        "reposts": 7
+      },
+      "post_id": "2131037324163035526",
+      "post_url": "https://x.com/Haruk9an/status/2131037324163035526",
+      "post_date": "2026-12-10T14:44:25.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131036973515018240/img/xdBzE6ntZJtaQTZd.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Fable 5.2 vs Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 2,
+      "title": "A turtle ride through every biome into a black hole",
+      "creator": {
+        "handle": "camperaigg"
+      },
+      "why": "Still the one everybody is sharing. Sonnet 5.6 built a full 3D turtle POV trip that ends inside a black hole, and it kept stacking views overnight.",
+      "stats": {
+        "likes": 3538,
+        "views": 208889,
+        "reposts": 198,
+        "views_delta_24h": 86489
+      },
+      "post_id": "2130668035719508099",
+      "post_url": "https://x.com/camperaigg/status/2130668035719508099",
+      "post_date": "2026-12-09T14:17:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130658502775545856/img/Wt-TAUewKuVIV39W.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Sonnet 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Claude built a whole MMORPG town in Unreal 5.9",
+      "creator": {
+        "handle": "0x_kern",
+        "name": "Kern"
+      },
+      "why": "One week from an empty project: 265 houses, 5 races, 16 quests, AI party members, mounts and a glider. Claude drove Unreal through Python and the human never opened the editor.",
+      "stats": {
+        "likes": 73,
+        "views": 4951,
+        "reposts": 1
+      },
+      "post_id": "2131021068747841637",
+      "post_url": "https://x.com/0x_kern/status/2131021068747841637",
+      "post_date": "2026-12-10T13:39:49.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131020002518016000/img/-S9lFq0ztqkmBAot.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Fable 5.2 + Opus 5.5",
+      "repo_url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+      "note": "Fable 5.2 ran the main chat plus 257 helper chats, Opus 5.5 took the simple tasks. The thread also lists 11 free GitHub projects for building games with Claude Code."
+    },
+    {
+      "rank": 4,
+      "title": "Sonnet 5.6 one shot in pure Three.js",
+      "creator": {
+        "handle": "GrandVisionsAI",
+        "name": "Grand Visions"
+      },
+      "why": "One shot, no 3D models, no textures, no audio files, just code. Took 30 minutes and about a quarter of a 5 hour limit.",
+      "stats": {
+        "likes": 194,
+        "views": 8667,
+        "reposts": 7
+      },
+      "post_id": "2131073661805445436",
+      "post_url": "https://x.com/GrandVisionsAI/status/2131073661805445436",
+      "post_date": "2026-12-10T17:08:49.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131073410998456320/img/oENcGun4f0LYpcUS.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Sonnet 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "A Blender world from one Opus 5.6 prompt",
+      "creator": {
+        "handle": "Kairovth",
+        "name": "Kairo"
+      },
+      "why": "Everything in the clip was made in Blender from a single prompt. Honestly you could mistake it for a video game.",
+      "stats": {
+        "likes": 161,
+        "views": 2447,
+        "reposts": 16
+      },
+      "post_id": "2130906505679384953",
+      "post_url": "https://x.com/Kairovth/status/2130906505679384953",
+      "post_date": "2026-12-10T06:04:35.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130906268520886272/img/Rc3pvGGLP_TZZ4YB.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "xQc's first Roblox game on Claude Code",
+      "creator": {
+        "handle": "drahirt"
+      },
+      "why": "The Opus agent swarm GTA style Roblox city from xQc's stream is now past 2.4M views. Still the biggest Claude build clip on the shelf.",
+      "stats": {
+        "likes": 11708,
+        "views": 2403839,
+        "reposts": 193,
+        "views_delta_24h": 238674
+      },
+      "post_id": "2130495484896969158",
+      "post_url": "https://x.com/drahirt/status/2130495484896969158",
+      "post_date": "2026-12-09T02:51:20.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130495336833552384/img/uRb8q171mDV7JGbF.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Opus",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "A rain of swords, fully made in Claude Code",
+      "creator": {
+        "handle": "tiabitcoin"
+      },
+      "why": "Opus 5.5 in Claude Code drove Blender for the scene, sword rain physics and render, Python for motion, effects and music sync, Whisper for lines and ffmpeg for the cut.",
+      "stats": {
+        "likes": 85,
+        "views": 10914,
+        "reposts": 3
+      },
+      "post_id": "2130944696096792966",
+      "post_url": "https://x.com/tiabitcoin/status/2130944696096792966",
+      "post_date": "2026-12-10T08:36:21.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130943889255378944/img/RRf-kwCl4yOgsUct.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Santa's train station, all made from code",
+      "creator": {
+        "handle": "racer_xID"
+      },
+      "why": "No video model at all. Opus 5.5 in Claude Code wrote Python that built Santa, the station and the train, Blender rendered it, and the fog, snow, flares and sound were all synthesized in code.",
+      "stats": {
+        "likes": 59,
+        "views": 595,
+        "reposts": 21
+      },
+      "post_id": "2131275191682576423",
+      "post_url": "https://x.com/racer_xID/status/2131275191682576423",
+      "post_date": "2026-12-11T06:29:37.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131150141226692610/img/AVMBJrsgpCe8jSvC.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "A sky whale over floating cities",
+      "creator": {
+        "handle": "ridark_eth",
+        "name": "Ridark"
+      },
+      "why": "One prompt, two results in Three.js: Fable 5.2 on top, Opus 5.5 below. All code, no retouching, and the light on the tail is gorgeous.",
+      "stats": {
+        "likes": 58,
+        "views": 9477,
+        "reposts": 3
+      },
+      "post_id": "2131035375795876335",
+      "post_url": "https://x.com/ridark_eth/status/2131035375795876335",
+      "post_date": "2026-12-10T14:36:40.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131034946307280896/img/L8NY-tkUV437BpTB.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Fable 5.2 vs Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "Lumbre: a slow rainy side scroller in one HTML file",
+      "creator": {
+        "handle": "agrande",
+        "name": "Alberto Grande"
+      },
+      "why": "Fable 5.2 wrote all the code. No engine, no image files, every pixel drawn in raw WebGL and the rain synthesized live, all in one 521 KB HTML file you can play now.",
+      "stats": {
+        "likes": 35,
+        "views": 1823,
+        "reposts": 6
+      },
+      "post_id": "2131077790426611978",
+      "post_url": "https://x.com/agrande/status/2131077790426611978",
+      "post_date": "2026-12-10T17:25:13.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131007906090790912/img/YAg1Tv7g15oggcze.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Fable 5.2",
+      "artifact_url": "http://lumbre-game.vercel.app",
+      "artifact_label": "Play Lumbre",
+      "from_hamza": null
+    }
+  ]
+}
