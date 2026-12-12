@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-12",
+  "title": "Day 15: a solarpunk city, an xQc cutscene and a zombie town in Unreal",
+  "intro": "Astra 6.3 launched and took over the timeline, but Claude builders kept shipping: a Fable 5.2 solarpunk city, xQc's Roblox cutscene, an Unreal zombie town from Opus 5.5, and the GTA swamp blew up to 867K views.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "A solarpunk city that looks like Unreal 5",
+      "creator": {
+        "handle": "0xDeliriumm",
+        "name": "Deliriumm"
+      },
+      "why": "Fable 5.2 plus Three.js and Blender built a whole drone flythrough of a green city with wet streets, traffic and crowds. He says it cost under $10 in tokens.",
+      "stats": {
+        "likes": 862,
+        "views": 86193,
+        "reposts": 75
+      },
+      "post_id": "2131426489035894954",
+      "post_url": "https://x.com/0xDeliriumm/status/2131426489035894954",
+      "post_date": "2026-12-11T16:30:49.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131426424812642304/img/yi8WYGFQpi8s7BP0.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Fable 5.2",
+      "from_hamza": null
+    },
+    {
+      "rank": 2,
+      "title": "xQc gets a cutscene from Claude for his Roblox game",
+      "creator": {
+        "handle": "drahirt",
+        "name": "tri"
+      },
+      "why": "The xQc vibe coding saga keeps going. Fable 5.2 built a cutscene for his Roblox game and his reaction says it all.",
+      "stats": {
+        "likes": 1011,
+        "views": 67921,
+        "reposts": 15
+      },
+      "post_id": "2131590577904869822",
+      "post_url": "https://x.com/drahirt/status/2131590577904869822",
+      "post_date": "2026-12-12T03:22:51.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131590538444820480/img/FOp_HfNV0wEBAcK4.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Fable 5.2",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "A foggy zombie city built in Unreal by talking to Claude",
+      "creator": {
+        "handle": "danikkk_wqs",
+        "name": "Brucky"
+      },
+      "why": "Opus 5.5 through Claude Code and the Unreal MCP plugin made a rainy dead city with wrecked cars, infected enemies and a rifle hero, right in the editor.",
+      "stats": {
+        "likes": 674,
+        "views": 63236,
+        "reposts": 58
+      },
+      "post_id": "2131399503395635354",
+      "post_url": "https://x.com/danikkk_wqs/status/2131399503395635354",
+      "post_date": "2026-12-11T14:43:35.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131398686584254464/img/QAMATur4ZB1989cr.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "A GTA 6 airboat swamp in 32 minutes",
+      "creator": {
+        "handle": "Haruk9an",
+        "name": "Harukjan"
+      },
+      "why": "Same prompt, two Claude models, a GTA 6 swamp as the reference. Fable 5.2 did it in 32 minutes for $12 and Opus 5.6 in 47 for $16. Views went from 65K to 867K in a day.",
+      "stats": {
+        "likes": 301,
+        "views": 867024,
+        "reposts": 11,
+        "views_delta_24h": 801399
+      },
+      "post_id": "2131037324163035526",
+      "post_url": "https://x.com/Haruk9an/status/2131037324163035526",
+      "post_date": "2026-12-10T14:44:25.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131036973515018240/img/xdBzE6ntZJtaQTZd.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Fable 5.2 vs Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Shelf-Made Tycoon, a Claude Code game on Steam",
+      "creator": {
+        "handle": "RagerrrYT",
+        "name": "RagerYT"
+      },
+      "why": "A solo dev built a cozy warehouse tycoon game with Claude Code and says it grossed $49,523 in its first two weeks on Steam.",
+      "stats": {
+        "likes": 273,
+        "views": 18570,
+        "reposts": 24
+      },
+      "post_id": "2131408457144140036",
+      "post_url": "https://x.com/RagerrrYT/status/2131408457144140036",
+      "post_date": "2026-12-11T15:19:10.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131408184719925248/img/7YWyZpfamTdiv_4u.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "Live internet radio on a $40 ESP32 watch",
+      "creator": {
+        "handle": "RetroChainer",
+        "name": "RetroChainer"
+      },
+      "why": "Someone vibe coded radio stations into a tiny ESP32 watch with Claude. Pick a genre, pick a station, and a real live stream plays from the board. No phone.",
+      "stats": {
+        "likes": 220,
+        "views": 44597,
+        "reposts": 12
+      },
+      "post_id": "2131344943075442946",
+      "post_url": "https://x.com/RetroChainer/status/2131344943075442946",
+      "post_date": "2026-12-11T11:06:47.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131344596613439488/img/JYX0r-pmT9DIjWYF.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "model": "Claude",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Sonnet 5.6 Three.js scene in 51 minutes",
+      "creator": {
+        "handle": "Octoberry",
+        "name": "O🌷"
+      },
+      "why": "Pure Three.js from Sonnet 5.6 in just over 51 minutes, and people are putting it next to the new Astra 6.3 outputs and liking the Claude one more.",
+      "stats": {
+        "likes": 129,
+        "views": 12393,
+        "reposts": 7
+      },
+      "post_id": "2131320959923593536",
+      "post_url": "https://x.com/Octoberry/status/2131320959923593536",
+      "post_date": "2026-12-11T09:31:29.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131318476291588097/img/GrP94Dks0ZMrxesC.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Sonnet 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Four Claude models, four playable voxel cities",
+      "creator": {
+        "handle": "kinderlayer",
+        "name": "Kinder"
+      },
+      "why": "One prompt for a 3D city sim in a single HTML file, run on every Claude tier. All four came back with traffic lights, trains and a working economy. Haiku did it for $2.",
+      "stats": {
+        "likes": 49,
+        "views": 2171,
+        "reposts": 1
+      },
+      "post_id": "2131394083759243339",
+      "post_url": "https://x.com/kinderlayer/status/2131394083759243339",
+      "post_date": "2026-12-11T14:22:03.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131393988884062208/img/IIqB7FjWBHYkoAw2.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Haiku, Sonnet, Opus, Fable",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "A pixel art fighting game moveset with a guitar solo super",
+      "creator": {
+        "handle": "0X_Vetra",
+        "name": "VETRA"
+      },
+      "why": "Fable 5.2 animated a full 57 second pixel art moveset: jabs, uppercut stars, a guitar swing special and a super where he shreds inside a lightning dome.",
+      "stats": {
+        "likes": 57,
+        "views": 5652,
+        "reposts": 4
+      },
+      "post_id": "2131542802668429339",
+      "post_url": "https://x.com/0X_Vetra/status/2131542802668429339",
+      "post_date": "2026-12-12T00:13:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131542763116134401/img/kUFHEsji0-2X7X5z.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Fable 5.2",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "One portrait to a rigged MetaHuman",
+      "creator": {
+        "handle": "hakimieiqbal",
+        "name": "Hakimi Eiqbal"
+      },
+      "why": "Claude Code with Fable 5.2 ran the pipeline from one photo to a fully rigged MetaHuman with working facial expressions in Unreal, using Blender MCP along the way.",
+      "stats": {
+        "likes": 53,
+        "views": 3333,
+        "reposts": 4
+      },
+      "post_id": "2131316328766075048",
+      "post_url": "https://x.com/hakimieiqbal/status/2131316328766075048",
+      "post_date": "2026-12-11T09:13:05.000Z",
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2131316310424338432/pu/img/rPgRdgv5HyYCGA5m.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Fable 5.2",
+      "from_hamza": null
+    }
+  ]
+}
