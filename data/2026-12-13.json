@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-13",
+  "title": "Day 16: a singing cat Christmas game, xQc car physics and the GTA swamp hits 1.9M",
+  "intro": "Astra hype is still loud, but Claude builders kept going: an Opus 5.5 cat musical Christmas game, xQc's Roblox car physics, a Fable vs Astra jelly showdown, and the GTA swamp crossed 1.9M views.",
+  "picks": [
+    {
+      "rank": 1,
+      "creator": {
+        "handle": "YukaHara1019",
+        "name": "ユカ☕"
+      },
+      "stats": {
+        "likes": 101,
+        "views": 276740,
+        "reposts": 3
+      },
+      "post_id": "2131791176219209799",
+      "post_url": "https://x.com/YukaHara1019/status/2131791176219209799",
+      "post_date": "2026-12-12T16:39:57.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131791067032985600/img/N5b0JqG9B2xQrpEC.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "A cat musical Christmas game in New York",
+      "why": "Opus 5.5 built a whole musical game where a cat sings her way through Christmas night in cat language. Four mini games, white or black cat, and the ending changes with your choices. She made most of it tapping on her phone.",
+      "category": "Games",
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 2,
+      "creator": {
+        "handle": "drahirt",
+        "name": "tri"
+      },
+      "stats": {
+        "likes": 2356,
+        "views": 242307,
+        "reposts": 24,
+        "views_delta_24h": 174386
+      },
+      "post_id": "2131590577904869822",
+      "post_url": "https://x.com/drahirt/status/2131590577904869822",
+      "post_date": "2026-12-12T03:22:51.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131590538444820480/img/FOp_HfNV0wEBAcK4.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "xQc gets a cutscene from Claude for his Roblox game",
+      "why": "The xQc vibe coding saga keeps going. Fable 5.2 built a cutscene for his Roblox game and his reaction says it all.",
+      "category": "Games",
+      "model": "Fable 5.2"
+    },
+    {
+      "rank": 3,
+      "creator": {
+        "handle": "0xDeliriumm",
+        "name": "Deliriumm"
+      },
+      "stats": {
+        "likes": 1961,
+        "views": 235858,
+        "reposts": 164,
+        "views_delta_24h": 149665
+      },
+      "post_id": "2131426489035894954",
+      "post_url": "https://x.com/0xDeliriumm/status/2131426489035894954",
+      "post_date": "2026-12-11T16:30:49.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131426424812642304/img/yi8WYGFQpi8s7BP0.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "A solarpunk city that looks like Unreal 5",
+      "why": "Fable 5.2 plus Three.js and Blender built a whole drone flythrough of a green city with wet streets, traffic and crowds. He says it cost under $10 in tokens.",
+      "category": "3D",
+      "model": "Fable 5.2"
+    },
+    {
+      "rank": 4,
+      "creator": {
+        "handle": "Haruk9an",
+        "name": "Harukjan"
+      },
+      "stats": {
+        "likes": 433,
+        "views": 1919532,
+        "reposts": 15,
+        "views_delta_24h": 1052508
+      },
+      "post_id": "2131037324163035526",
+      "post_url": "https://x.com/Haruk9an/status/2131037324163035526",
+      "post_date": "2026-12-10T14:44:25.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131036973515018240/img/xdBzE6ntZJtaQTZd.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "A GTA 6 airboat swamp in 32 minutes",
+      "why": "Same prompt, two Claude models, a GTA 6 swamp as the reference. Fable 5.2 did it in 32 minutes for $12 and Opus 5.6 in 47 for $16. Views went from 867K to 1.9M in a day.",
+      "category": "3D",
+      "model": "Fable 5.2 vs Opus 5.6"
+    },
+    {
+      "rank": 5,
+      "creator": {
+        "handle": "danikkk_wqs",
+        "name": "Brucky"
+      },
+      "stats": {
+        "likes": 858,
+        "views": 82554,
+        "reposts": 77,
+        "views_delta_24h": 19318
+      },
+      "post_id": "2131399503395635354",
+      "post_url": "https://x.com/danikkk_wqs/status/2131399503395635354",
+      "post_date": "2026-12-11T14:43:35.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131398686584254464/img/QAMATur4ZB1989cr.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "A foggy zombie city built in Unreal by talking to Claude",
+      "why": "Opus 5.5 through Claude Code and the Unreal MCP plugin made a rainy dead city with wrecked cars, infected enemies and a rifle hero, right in the editor.",
+      "category": "Games",
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 6,
+      "creator": {
+        "handle": "semichenkko",
+        "name": "Semichenko"
+      },
+      "stats": {
+        "likes": 54,
+        "views": 60546,
+        "reposts": 3
+      },
+      "post_id": "2131673747123843482",
+      "post_url": "https://x.com/semichenkko/status/2131673747123843482",
+      "post_date": "2026-12-12T08:53:20.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131673704228696064/img/sdnfkUHfseRkPwwD.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "Jelly physics showdown: Fable 5.2 vs Astra 6.3",
+      "why": "Same jelly physics task for both models, and the wobbly lemon results look nothing alike. One looks edible, one looks like a plastic doorstop. He shares the full workflow in the thread.",
+      "category": "Motion",
+      "model": "Fable 5.2"
+    },
+    {
+      "rank": 7,
+      "creator": {
+        "handle": "PogCrumbs",
+        "name": "PogCrumbs"
+      },
+      "stats": {
+        "likes": 48,
+        "views": 8943,
+        "reposts": 1
+      },
+      "post_id": "2131740378772492560",
+      "post_url": "https://x.com/PogCrumbs/status/2131740378772492560",
+      "post_date": "2026-12-12T13:18:06.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131740183661887489/img/hoFC2ytQhmwMOrvE.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "xQc shows off the car physics he built with Claude",
+      "why": "More from the xQc Roblox saga. He shows haters the car physics he built with Claude, and it actually drives.",
+      "category": "Games",
+      "model": "Claude"
+    },
+    {
+      "rank": 8,
+      "creator": {
+        "handle": "RetroChainer",
+        "name": "RetroChainer"
+      },
+      "stats": {
+        "likes": 269,
+        "views": 54510,
+        "reposts": 12,
+        "views_delta_24h": 9913
+      },
+      "post_id": "2131344943075442946",
+      "post_url": "https://x.com/RetroChainer/status/2131344943075442946",
+      "post_date": "2026-12-11T11:06:47.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131344596613439488/img/JYX0r-pmT9DIjWYF.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "Live internet radio on a $40 ESP32 watch",
+      "why": "Someone vibe coded radio stations into a tiny ESP32 watch with Claude. Pick a genre, pick a station, and a real live stream plays from the board. No phone.",
+      "category": "Apps",
+      "model": "Claude"
+    },
+    {
+      "rank": 9,
+      "creator": {
+        "handle": "iamtanzil_",
+        "name": "Tanzil Chowdhury"
+      },
+      "stats": {
+        "likes": 82,
+        "views": 4719,
+        "reposts": 8
+      },
+      "post_id": "2131602191005962420",
+      "post_url": "https://x.com/iamtanzil_/status/2131602191005962420",
+      "post_date": "2026-12-12T04:09:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131597708263927808/img/UfoNd2_tIpnDvL8H.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "A slick site built with Claude and Nano Banana 3",
+      "why": "No Figma at all. Nano Banana 3 made the visuals and Claude built the site around them.",
+      "category": "Apps",
+      "model": "Claude"
+    },
+    {
+      "rank": 10,
+      "creator": {
+        "handle": "ataturkoglubora",
+        "name": "Bora Ata Türkoğlu"
+      },
+      "stats": {
+        "likes": 16,
+        "views": 560,
+        "reposts": 2
+      },
+      "post_id": "2131853701232873925",
+      "post_url": "https://x.com/ataturkoglubora/status/2131853701232873925",
+      "post_date": "2026-12-12T20:48:24.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131853449759272960/img/KpRvwaf9UFmaxeoq.jpg",
+      "has_media": true,
+      "from_hamza": null,
+      "title": "explain-anything: a Claude Code skill that makes a site and a video",
+      "why": "Give it any URL and this Claude Code skill spits out a fresh landing page with animated isometric cubes plus a 60 second intro video with music, made from the same scenes.",
+      "category": "Apps",
+      "model": "Claude Code"
+    }
+  ]
+}
