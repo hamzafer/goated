@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-14",
+  "title": "Day 17: an Xbox game built by Claude agents and the GTA swamp passes 6M",
+  "intro": "Two devs shipped a full 3D Xbox platformer with Fable 5.2 and Opus 5.5, Meng To dropped a gorgeous pixel platformer, a browser F1 game hit 43K daily players, and the GTA swamp crossed 6.2M views.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Mak Universe: a 3D Xbox platformer built by Claude agents in a week",
+      "creator": {
+        "handle": "Stefan_3D_AI",
+        "name": "Stefan 3D AI"
+      },
+      "why": "Two devs pointed Fable 5.2 and Opus 5.5 at the new Xbox CLI and got a full console platformer running on an Xbox One X. 200+ 3D models, 24 music tracks, 11.3 billion tokens.",
+      "stats": {
+        "likes": 122,
+        "views": 30114,
+        "reposts": 9
+      },
+      "post_id": "2132089194835238995",
+      "post_url": "https://x.com/Stefan_3D_AI/status/2132089194835238995",
+      "post_date": "2026-12-13T12:24:11.000Z",
+      "category": "Games",
+      "model": "Fable 5.2 + Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132074397888552961/img/tAGpg8ORK7iMO6oc.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 2,
+      "title": "A GTA 6 airboat swamp in 32 minutes",
+      "creator": {
+        "handle": "Haruk9an",
+        "name": "Harukjan"
+      },
+      "why": "Still exploding. The Fable 5.2 swamp went from about 1.9M to over 6.2M views in a day.",
+      "stats": {
+        "likes": 1107,
+        "views": 6256854,
+        "reposts": 26,
+        "views_delta_24h": 4337322
+      },
+      "post_id": "2131037324163035526",
+      "post_url": "https://x.com/Haruk9an/status/2131037324163035526",
+      "post_date": "2026-12-10T14:44:25.000Z",
+      "category": "3D",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131036973515018240/img/xdBzE6ntZJtaQTZd.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "A moody pixel platformer that runs in the browser",
+      "creator": {
+        "handle": "MengTo",
+        "name": "Meng To"
+      },
+      "why": "Meng To pushed Fable 5.2 until every scene had rain, swaying vines and god rays, and shared the skills he used.",
+      "stats": {
+        "likes": 118,
+        "views": 8877,
+        "reposts": 9
+      },
+      "post_id": "2132114419505418261",
+      "post_url": "https://x.com/MengTo/status/2132114419505418261",
+      "post_date": "2026-12-13T14:04:25.000Z",
+      "category": "Games",
+      "model": "Fable 5.2",
+      "repo_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/pixel-game/SKILL.md",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2132114324508532738/pu/img/-Gk7B10G4n6BVLt0.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 4,
+      "title": "A browser F1 game with 43,000+ daily players",
+      "creator": {
+        "handle": "gourav_io",
+        "name": "Gourav"
+      },
+      "why": "Built with Fable 5.2 and three.js, free, no download, and creators covering it have pulled 2M+ views.",
+      "stats": {
+        "likes": 43,
+        "views": 3266,
+        "reposts": 4
+      },
+      "post_id": "2132109859982356901",
+      "post_url": "https://x.com/gourav_io/status/2132109859982356901",
+      "post_date": "2026-12-13T13:46:17.000Z",
+      "category": "Games",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132101116527808512/img/BuUvKcQxrBKOLSOy.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 5,
+      "title": "xQc gets a cutscene from Claude for his Roblox game",
+      "creator": {
+        "handle": "drahirt",
+        "name": "tri"
+      },
+      "why": "The xQc reaction to his Fable 5.2 cutscene keeps climbing, now past 280K views.",
+      "stats": {
+        "likes": 2421,
+        "views": 284751,
+        "reposts": 25,
+        "views_delta_24h": 42444
+      },
+      "post_id": "2131590577904869822",
+      "post_url": "https://x.com/drahirt/status/2131590577904869822",
+      "post_date": "2026-12-12T03:22:51.000Z",
+      "category": "Games",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131590538444820480/img/FOp_HfNV0wEBAcK4.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 6,
+      "title": "A desert rally film where every frame is code",
+      "creator": {
+        "handle": "racer_xID",
+        "name": "𝙍𝘼𝘾𝙀𝙍"
+      },
+      "why": "Claude Code with Opus 5.5 modeled five rally cars, drivers and the desert in Python and rendered it in Blender. Zero AI video tools.",
+      "stats": {
+        "likes": 65,
+        "views": 1484,
+        "reposts": 34
+      },
+      "post_id": "2132134965890404707",
+      "post_url": "https://x.com/racer_xID/status/2132134965890404707",
+      "post_date": "2026-12-13T15:26:03.000Z",
+      "category": "Motion",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132134224048123905/img/2-CqJL_u7U86bLu1.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 7,
+      "title": "A cat musical Christmas game in New York",
+      "creator": {
+        "handle": "YukaHara1019",
+        "name": "ユカ☕"
+      },
+      "why": "Yuka's Opus 5.5 holiday game is still pulling views, now around 346K.",
+      "stats": {
+        "likes": 134,
+        "views": 345841,
+        "reposts": 3,
+        "views_delta_24h": 69101
+      },
+      "post_id": "2131791176219209799",
+      "post_url": "https://x.com/YukaHara1019/status/2131791176219209799",
+      "post_date": "2026-12-12T16:39:57.000Z",
+      "category": "Games",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131791067032985600/img/N5b0JqG9B2xQrpEC.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 8,
+      "title": "A live watch face editor for a $40 watch",
+      "creator": {
+        "handle": "RetroChainer",
+        "name": "RetroChainer"
+      },
+      "why": "Drag the time on your laptop and the watch in your hand follows. The whole editor was built with Claude Opus 5.5 and it is open source.",
+      "stats": {
+        "likes": 27,
+        "views": 4060,
+        "reposts": 6
+      },
+      "post_id": "2132205030837031265",
+      "post_url": "https://x.com/RetroChainer/status/2132205030837031265",
+      "post_date": "2026-12-13T20:04:28.000Z",
+      "category": "Apps",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132204804575301633/img/0AivapjAXg3dSADu.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 9,
+      "title": "Cold Smoke: a ski and snowboard game you can play",
+      "creator": {
+        "handle": "huiskylabs",
+        "name": "Huisky"
+      },
+      "why": "A full ski game built with Fable 5.2, about 1.5MB of code, and it is playable right now.",
+      "stats": {
+        "likes": 23,
+        "views": 1530,
+        "reposts": 3
+      },
+      "post_id": "2132168838045380833",
+      "post_url": "https://x.com/huiskylabs/status/2132168838045380833",
+      "post_date": "2026-12-13T17:40:39.000Z",
+      "category": "Games",
+      "model": "Fable 5.2",
+      "artifact_url": "https://huisky.xyz/cold-smoke/play",
+      "artifact_label": "Play Cold Smoke",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132168410511589377/img/_O1LVGPhKnX18ri5.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 10,
+      "title": "four: a 60 second anime horror film made in code",
+      "creator": {
+        "handle": "compilmstudio",
+        "name": "Compilm"
+      },
+      "why": "Claude Fable 5.2 wrote the whole film with Blender and Python, and the code is up on GitHub.",
+      "stats": {
+        "likes": 3,
+        "views": 150,
+        "reposts": 2
+      },
+      "post_id": "2131981666881266030",
+      "post_url": "https://x.com/compilmstudio/status/2131981666881266030",
+      "post_date": "2026-12-13T05:16:54.000Z",
+      "category": "Motion",
+      "model": "Fable 5.2",
+      "artifact_url": "https://youtu.be/KDLIlA7cDzg",
+      "artifact_label": "Watch on YouTube",
+      "repo_url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2131981435800334336/pu/img/8H2bOIApxsycBUHu.jpg",
+      "has_media": true
+    }
+  ]
+}
