@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-15",
+  "title": "Day 18: a farm heist game, a paper inn that comes alive and the swamp passes 7M",
+  "intro": "A slower Claude day while everyone tests Astra, but still bangers: a 3D farm heist game built in 4 days, a Blender hot-spring inn made from pure code, a co-op prison shooter, and the GTA swamp crossing 7.1M views.",
+  "picks": [
+    {
+      "title": "A 3D farm heist game Opus 5.5 built in 4 days",
+      "creator": {
+        "handle": "Tschinkel_",
+        "name": "Thomas Tschinkel"
+      },
+      "why": "Run a farm and steal animals from the barns next door. About 130 prompts turned into 66,000 lines of code, and even the music is code.",
+      "stats": {
+        "likes": 40,
+        "views": 3508,
+        "reposts": 1
+      },
+      "post_id": "2132501017375932915",
+      "post_url": "https://x.com/Tschinkel_/status/2132501017375932915",
+      "post_date": "2026-12-14T15:40:37.000Z",
+      "category": "Games",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132500777541283840/img/7JQ3Os6hzqkD5baY.jpg",
+      "has_media": true,
+      "rank": 1
+    },
+    {
+      "title": "A snowy hot-spring inn where the paper model turns real",
+      "creator": {
+        "handle": "0x_kern",
+        "name": "Kern"
+      },
+      "why": "Claude Code wrote about 2,200 lines of Python and Blender rendered all 1,440 frames. No downloaded models, no textures, no 3D artist.",
+      "stats": {
+        "likes": 77,
+        "views": 6116,
+        "reposts": 5
+      },
+      "post_id": "2132373363850965070",
+      "post_url": "https://x.com/0x_kern/status/2132373363850965070",
+      "post_date": "2026-12-14T07:13:22.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132373267365113856/img/gsfJCc4uFzDTx_Bs.jpg",
+      "has_media": true,
+      "note": "The valley mesh alone has 232,206 points.",
+      "rank": 2
+    },
+    {
+      "title": "LOCKDOWN: a 4 player co-op prison shooter",
+      "creator": {
+        "handle": "RasterRain",
+        "name": "Raster Rain"
+      },
+      "why": "An environment artist built a co-op shooter against waves of mutated inmates in about a week with Opus 5.5 and Fable 5.2, and it's still getting updates.",
+      "stats": {
+        "likes": 36,
+        "views": 58074,
+        "reposts": 7
+      },
+      "post_id": "2132421188148207637",
+      "post_url": "https://x.com/RasterRain/status/2132421188148207637",
+      "post_date": "2026-12-14T10:23:24.000Z",
+      "category": "Games",
+      "model": "Opus 5.5 + Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132420878596272128/img/Ih0uG1GPZOrKgzmw.jpg",
+      "has_media": true,
+      "note": "Characters were generated with Meshy.",
+      "rank": 3
+    },
+    {
+      "rank": 4,
+      "title": "A GTA 6 airboat swamp in 32 minutes",
+      "creator": {
+        "handle": "Haruk9an",
+        "name": "Harukjan"
+      },
+      "why": "The swamp that won't quit. The Fable 5.2 airboat scene added about 920K more views and is now past 7.1M.",
+      "stats": {
+        "likes": 1304,
+        "views": 7178432,
+        "reposts": 28,
+        "views_delta_24h": 921578
+      },
+      "post_id": "2131037324163035526",
+      "post_url": "https://x.com/Haruk9an/status/2131037324163035526",
+      "post_date": "2026-12-10T14:44:25.000Z",
+      "category": "3D",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131036973515018240/img/xdBzE6ntZJtaQTZd.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 5,
+      "title": "Mak Universe: a 3D Xbox platformer built by Claude agents in a week",
+      "creator": {
+        "handle": "Stefan_3D_AI",
+        "name": "Stefan 3D AI"
+      },
+      "why": "Yesterday's top pick keeps climbing. The Claude built Xbox platformer jumped from about 30K to 54K views.",
+      "stats": {
+        "likes": 198,
+        "views": 54282,
+        "reposts": 16,
+        "views_delta_24h": 24168
+      },
+      "post_id": "2132089194835238995",
+      "post_url": "https://x.com/Stefan_3D_AI/status/2132089194835238995",
+      "post_date": "2026-12-13T12:24:11.000Z",
+      "category": "Games",
+      "model": "Fable 5.2 + Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132074397888552961/img/tAGpg8ORK7iMO6oc.jpg",
+      "has_media": true
+    },
+    {
+      "title": "A walking piano spider built in Blender from pure code",
+      "creator": {
+        "handle": "andreysuperior",
+        "name": "Superior"
+      },
+      "why": "Fable 5.2 got one photo and turned it into a spider with ivory fangs, a brass gear drum inside and eight chrome legs that actually walk.",
+      "stats": {
+        "likes": 44,
+        "views": 3384,
+        "reposts": 5
+      },
+      "post_id": "2132234122407944252",
+      "post_url": "https://x.com/andreysuperior/status/2132234122407944252",
+      "post_date": "2026-12-13T22:00:04.000Z",
+      "category": "3D",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132100808837615616/img/Xa9OzPo89TXhn5h-.jpg",
+      "has_media": true,
+      "rank": 6
+    },
+    {
+      "title": "A foggy zombie city built in Unreal by talking to Opus 5.5",
+      "creator": {
+        "handle": "lumenxbt",
+        "name": "Lumen"
+      },
+      "why": "Rain, wrecked cars, infected chasing you and a rifle wielding hero, all built through Claude Code and the Unreal MCP plugin.",
+      "stats": {
+        "likes": 75,
+        "views": 5437,
+        "reposts": 7
+      },
+      "post_id": "2132283214353830211",
+      "post_url": "https://x.com/lumenxbt/status/2132283214353830211",
+      "post_date": "2026-12-14T01:15:08.000Z",
+      "category": "Games",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132283049463136256/img/-rmwaYDWt_mjZ-NJ.jpg",
+      "has_media": true,
+      "rank": 7
+    },
+    {
+      "title": "Kage: a night walk through a Kyoto temple",
+      "creator": {
+        "handle": "ronixtec",
+        "name": "ronix"
+      },
+      "why": "Claude Code built a 3D scroll site with a red moon, torii gates, lanterns and falling leaves. Every scroll moves you into a new scene.",
+      "stats": {
+        "likes": 31,
+        "views": 1469,
+        "reposts": 18
+      },
+      "post_id": "2132462622326800632",
+      "post_url": "https://x.com/ronixtec/status/2132462622326800632",
+      "post_date": "2026-12-14T13:08:03.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132462531696320513/img/co5rFbxcBvyaEZmS.jpg",
+      "has_media": true,
+      "rank": 8
+    },
+    {
+      "title": "1.1 million real stars in a Claude artifact",
+      "creator": {
+        "handle": "milan_janosov",
+        "name": "Milan Janosov"
+      },
+      "why": "Every point is a real star from ESA's Gaia telescope with its actual position, colour and brightness, all running in your browser.",
+      "stats": {
+        "likes": 4,
+        "views": 298,
+        "reposts": 2
+      },
+      "post_id": "2132557241236468152",
+      "post_url": "https://x.com/milan_janosov/status/2132557241236468152",
+      "post_date": "2026-12-14T19:24:01.000Z",
+      "category": "Maps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HZhdgjaWgAAq92e.jpg",
+      "has_media": true,
+      "rank": 9
+    },
+    {
+      "title": "A Desert Strike style chopper game made on a phone",
+      "creator": {
+        "handle": "froessell",
+        "name": "✌︎ frederik ✌︎"
+      },
+      "why": "Built with Fable 5.2 on a phone while waiting for his kids at gymnastics class. Pure retro arcade vibes.",
+      "stats": {
+        "likes": 9,
+        "views": 568,
+        "reposts": 0
+      },
+      "post_id": "2132569884592845109",
+      "post_url": "https://x.com/froessell/status/2132569884592845109",
+      "post_date": "2026-12-14T20:14:16.000Z",
+      "category": "Games",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132569373936062464/img/wcnmVGqt1NnDHxec.jpg",
+      "has_media": true,
+      "note": "Art made with https://sprite-stacking.dev",
+      "rank": 10
+    }
+  ]
+}
