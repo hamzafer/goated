@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-16",
+  "title": "Day 19: 18 widgets with prompts, an $800 camera feature for a few bucks, and the swamp keeps climbing",
+  "intro": "Widgets day. Someone designed 18 gorgeous home screen widgets in pure code with Claude Code and shared every prompt, a church got camera auto-tracking in an hour of vibe coding, plus a Claude artifact for huge numbers, a Roblox city you smash, and Blender spells.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "18 home screen widgets that are actually pretty",
+      "creator": {
+        "handle": "CreativeDima",
+        "name": "Dima ♞"
+      },
+      "why": "Claude gave everyone widgets and Dima made 18 that look designer level, all code with Claude Code, no After Effects. He says all 18 prompts are in the thread, so you can steal them.",
+      "stats": {
+        "likes": 716,
+        "views": 62235,
+        "reposts": 35
+      },
+      "post_id": "2132862939912696198",
+      "post_url": "https://x.com/CreativeDima/status/2132862939912696198",
+      "post_date": "2026-12-15T15:38:46.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132862475473195008/img/72LHyyyyza3Gt68A.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "from_hamza": null,
+      "model": "Claude Code"
+    },
+    {
+      "rank": 2,
+      "title": "A church camera auto-tracking app in an hour",
+      "creator": {
+        "handle": "JakeGosselin",
+        "name": "Jake Gosselin"
+      },
+      "why": "Canon charges $800 per camera for tracking. Jake vibe coded his own with Claude Code in about an hour for a few bucks of tokens, and it follows the speaker live.",
+      "stats": {
+        "likes": 478,
+        "views": 21475,
+        "reposts": 22
+      },
+      "post_id": "2133000927854383544",
+      "post_url": "https://x.com/JakeGosselin/status/2133000927854383544",
+      "post_date": "2026-12-16T00:47:05.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133000821562384384/img/vLZFkxUZ0HCGUDJ-.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "from_hamza": null,
+      "model": "Claude Code"
+    },
+    {
+      "rank": 3,
+      "title": "A GTA 6 airboat swamp in 32 minutes",
+      "creator": {
+        "handle": "Haruk9an",
+        "name": "Harukjan"
+      },
+      "why": "The swamp that won't quit. The Fable 5.2 airboat scene added about 920K more views and is now past 7.1M.",
+      "stats": {
+        "likes": 1319,
+        "views": 7289249,
+        "reposts": 28,
+        "views_delta_24h": 110817
+      },
+      "post_id": "2131037324163035526",
+      "post_url": "https://x.com/Haruk9an/status/2131037324163035526",
+      "post_date": "2026-12-10T14:44:25.000Z",
+      "category": "3D",
+      "model": "Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131036973515018240/img/xdBzE6ntZJtaQTZd.jpg",
+      "has_media": true
+    },
+    {
+      "title": "LOCKDOWN: a 4 player co-op prison shooter",
+      "creator": {
+        "handle": "RasterRain",
+        "name": "Raster Rain"
+      },
+      "why": "An environment artist built a co-op shooter against waves of mutated inmates in about a week with Opus 5.5 and Fable 5.2, and it's still getting updates.",
+      "stats": {
+        "likes": 46,
+        "views": 99065,
+        "reposts": 7,
+        "views_delta_24h": 40991
+      },
+      "post_id": "2132421188148207637",
+      "post_url": "https://x.com/RasterRain/status/2132421188148207637",
+      "post_date": "2026-12-14T10:23:24.000Z",
+      "category": "Games",
+      "model": "Opus 5.5 + Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132420878596272128/img/Ih0uG1GPZOrKgzmw.jpg",
+      "has_media": true,
+      "note": "Characters were generated with Meshy.",
+      "rank": 4
+    },
+    {
+      "rank": 5,
+      "title": "A Claude artifact for feeling huge numbers",
+      "creator": {
+        "handle": "amorriscode",
+        "name": "Anthony Morris ツ"
+      },
+      "why": "Exponentials and giant distances are impossible to picture, so Anthony made a playful Claude artifact to explore them. You can open it and play right now.",
+      "stats": {
+        "likes": 76,
+        "views": 5539,
+        "reposts": 1
+      },
+      "post_id": "2132869047016730725",
+      "post_url": "https://x.com/amorriscode/status/2132869047016730725",
+      "post_date": "2026-12-15T16:03:02.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132868513081794560/img/b6WQGRkpGCyV_pPd.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "from_hamza": null,
+      "artifact_url": "https://claude.ai/artifact/1cFWsSZkV8QjJ1vjMitu3S",
+      "artifact_label": "Open the artifact"
+    },
+    {
+      "rank": 6,
+      "title": "A Roblox city you grow and smash, built in one evening",
+      "creator": {
+        "handle": "0xKense1",
+        "name": "Kensei"
+      },
+      "why": "Claude Code hooked into Roblox Studio, Opus 5.5 running 3 agents at once to build the city, mountains and smash effects. 10 prompts, about 2.5 hours of runs, $58 at API prices for 1,500 breakable things.",
+      "stats": {
+        "likes": 26,
+        "views": 2067,
+        "reposts": 3
+      },
+      "post_id": "2132959258622754997",
+      "post_url": "https://x.com/0xKense1/status/2132959258622754997",
+      "post_date": "2026-12-15T22:01:30.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132959062752890881/img/Ow4qEvkZMAOeQmKM.jpg",
+      "has_media": true,
+      "category": "Games",
+      "from_hamza": null,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 7,
+      "title": "5 magic spells built in Blender in one day",
+      "creator": {
+        "handle": "Vexo200",
+        "name": "Vexo"
+      },
+      "why": "Lightning grabs, fire arcs, ice spikes bursting into 474 shards, a black hole and a meteor with real fire and smoke sim. All Python inside Blender written by Opus 5.5, even the sounds.",
+      "stats": {
+        "likes": 20,
+        "views": 668,
+        "reposts": 0
+      },
+      "post_id": "2132962453436923934",
+      "post_url": "https://x.com/Vexo200/status/2132962453436923934",
+      "post_date": "2026-12-15T22:14:12.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132962303981043712/img/tFu83XaAH4d7xZgy.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "from_hamza": null,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 8,
+      "title": "A gingerbread boss that shatters into 275 pieces",
+      "creator": {
+        "handle": "Solenxp",
+        "name": "Solen"
+      },
+      "why": "Opus 5.5 wrote a Blender script that throws a sword through a gingerbread boss mid stride and breaks him into 275 torn dough chunks with real physics. The whole script ran in 220 seconds.",
+      "stats": {
+        "likes": 20,
+        "views": 1722,
+        "reposts": 0
+      },
+      "post_id": "2132951263201427851",
+      "post_url": "https://x.com/Solenxp/status/2132951263201427851",
+      "post_date": "2026-12-15T21:29:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132951138752249856/img/VKkL15hmJ6d7cIph.jpg",
+      "has_media": true,
+      "category": "3D",
+      "from_hamza": null,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 9,
+      "title": "Mak Universe: a 3D Xbox platformer built by Claude agents in a week",
+      "creator": {
+        "handle": "Stefan_3D_AI",
+        "name": "Stefan 3D AI"
+      },
+      "why": "Yesterday's top pick keeps climbing. The Claude built Xbox platformer jumped from about 30K to 54K views.",
+      "stats": {
+        "likes": 227,
+        "views": 73477,
+        "reposts": 17,
+        "views_delta_24h": 19195
+      },
+      "post_id": "2132089194835238995",
+      "post_url": "https://x.com/Stefan_3D_AI/status/2132089194835238995",
+      "post_date": "2026-12-13T12:24:11.000Z",
+      "category": "Games",
+      "model": "Fable 5.2 + Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132074397888552961/img/tAGpg8ORK7iMO6oc.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 10,
+      "title": "Scorched Earth remade in isometric",
+      "creator": {
+        "handle": "PcPhilanthropy",
+        "name": "PC Philanthropy"
+      },
+      "why": "The classic DOS tank game rebuilt in an isometric style with Claude, plus some new environmental factors. Pure nostalgia with a fresh look.",
+      "stats": {
+        "likes": 20,
+        "views": 830,
+        "reposts": 3
+      },
+      "post_id": "2132992623862583411",
+      "post_url": "https://x.com/PcPhilanthropy/status/2132992623862583411",
+      "post_date": "2026-12-16T00:14:05.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132992077998780416/img/Oi5N1N8ucAx3omKJ.jpg",
+      "has_media": true,
+      "category": "Games",
+      "from_hamza": null
+    }
+  ]
+}
