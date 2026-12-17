@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-17",
+  "title": "Day 20: a stadium you can walk through, a clay city ride map, and Jake ships again",
+  "intro": "Big 3D day. Someone rebuilt a whole football stadium you can explore in the browser, a ride hailing app turned into a little clay city, a mandelbulb made purely in code, plus Jake from the church camera app back with presentation software built by Claude Code.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "The new Benito Villamarin stadium, fully explorable in 3D",
+      "creator": {
+        "handle": "javicruz23",
+        "name": "JC"
+      },
+      "why": "JC and Pablo Galan rebuilt Real Betis' new stadium in 3D from the public plans. You pick a seat, walk it inside and out, and see it on match day. Blender plus Python and Three.js, with Opus (and Astra) in the mix.",
+      "stats": {
+        "likes": 962,
+        "views": 87464,
+        "reposts": 178
+      },
+      "post_id": "2133140697431904444",
+      "post_url": "https://x.com/javicruz23/status/2133140697431904444",
+      "post_date": "2026-12-16T10:02:28.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133140672941064192/img/D_PGVultT5rKH-q6.jpg",
+      "has_media": true,
+      "model": "Opus",
+      "artifact_url": "https://villamarin.prediberia.com",
+      "artifact_label": "Explore the stadium",
+      "note": "Best on PC, says the creator."
+    },
+    {
+      "rank": 2,
+      "title": "A church camera auto-tracking app in an hour",
+      "creator": {
+        "handle": "JakeGosselin",
+        "name": "Jake Gosselin"
+      },
+      "why": "Canon charges $800 per camera for tracking licenses. Jake got it done with Claude Code for a few bucks of tokens and about an hour of vibe coding. Still climbing hard.",
+      "stats": {
+        "likes": 3820,
+        "views": 158646,
+        "reposts": 175,
+        "views_delta_24h": 137171
+      },
+      "post_id": "2133000927854383544",
+      "post_url": "https://x.com/JakeGosselin/status/2133000927854383544",
+      "post_date": "2026-12-16T00:47:05.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133000821562384384/img/vLZFkxUZ0HCGUDJ-.jpg",
+      "has_media": true,
+      "model": "Claude Code"
+    },
+    {
+      "rank": 3,
+      "title": "18 home screen widgets that are actually pretty",
+      "creator": {
+        "handle": "CreativeDima",
+        "name": "Dima ♞"
+      },
+      "why": "Still the widget post everyone is saving. 18 designer level widgets, all code with Claude Code, and the prompts are in the thread.",
+      "stats": {
+        "likes": 1103,
+        "views": 103971,
+        "reposts": 61,
+        "views_delta_24h": 41736
+      },
+      "post_id": "2132862939912696198",
+      "post_url": "https://x.com/CreativeDima/status/2132862939912696198",
+      "post_date": "2026-12-15T15:38:46.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132862475473195008/img/72LHyyyyza3Gt68A.jpg",
+      "has_media": true,
+      "model": "Claude Code"
+    },
+    {
+      "rank": 4,
+      "title": "Church presentation software that builds itself every week",
+      "creator": {
+        "handle": "JakeGosselin",
+        "name": "Jake Gosselin"
+      },
+      "why": "Same Jake, second banger. Claude Code built his church custom presentation software that sets up the weekly playlist in minutes and designs the announcement and sermon slides. Free to download.",
+      "stats": {
+        "likes": 365,
+        "views": 18736,
+        "reposts": 17
+      },
+      "post_id": "2133186148100870329",
+      "post_url": "https://x.com/JakeGosselin/status/2133186148100870329",
+      "post_date": "2026-12-16T13:03:05.000Z",
+      "category": "Slides",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133185964197421056/img/aV9_PK5pw0S6uhXV.jpg",
+      "has_media": true,
+      "model": "Claude Code"
+    },
+    {
+      "rank": 5,
+      "title": "A ride hailing map made of white clay",
+      "creator": {
+        "handle": "flowwitkingsley",
+        "name": "designwithkingsley"
+      },
+      "why": "Instead of a flat 2D map, you book a ride in a tiny clay city and watch your car turn corners and pull up at your pin. SwiftUI, SceneKit and Metal shaders, all built and refined with Claude Code.",
+      "stats": {
+        "likes": 81,
+        "views": 2606,
+        "reposts": 3
+      },
+      "post_id": "2133273108270162224",
+      "post_url": "https://x.com/flowwitkingsley/status/2133273108270162224",
+      "post_date": "2026-12-16T18:48:37.000Z",
+      "category": "Maps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133273055442927616/img/P2dxtXqXzE1ZIXNK.jpg",
+      "has_media": true,
+      "model": "Claude Code (Opus 5.5)"
+    },
+    {
+      "rank": 6,
+      "title": "A mandelbulb dive where every frame is code",
+      "creator": {
+        "handle": "G_O_A_T_Onchain",
+        "name": "𝙍𝘼𝘾𝙀𝙍"
+      },
+      "why": "Zero AI video tools. Claude Code wrote one GLSL shader that raymarches a mandelbulb fractal with lighting, fog and shadows, then rendered all 1,500 frames into a 60fps video.",
+      "stats": {
+        "likes": 56,
+        "views": 1178,
+        "reposts": 20
+      },
+      "post_id": "2133196495033655315",
+      "post_url": "https://x.com/G_O_A_T_Onchain/status/2133196495033655315",
+      "post_date": "2026-12-16T13:44:11.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133195120396685312/img/sV4r81mIZoGJLENF.jpg",
+      "has_media": true,
+      "model": "Claude Code (Opus 5.5)"
+    },
+    {
+      "rank": 7,
+      "title": "6 widget prompt cards you just drop into Claude",
+      "creator": {
+        "handle": "rahulbhadoriiya",
+        "name": "Rahul Singh Bhadoriya"
+      },
+      "why": "Rahul turned 6 of his Nostala widgets into single image prompt cards with design, close ups and prompt together. Attach one in Claude and ask it to make the widget.",
+      "stats": {
+        "likes": 156,
+        "views": 10059,
+        "reposts": 5
+      },
+      "post_id": "2133242278844186658",
+      "post_url": "https://x.com/rahulbhadoriiya/status/2133242278844186658",
+      "post_date": "2026-12-16T16:46:07.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HZrMZeAaQAMx6E1.jpg",
+      "has_media": true,
+      "model": "Claude",
+      "prompt": "Make this widget."
+    },
+    {
+      "rank": 8,
+      "title": "A 3D magnet that pulls bad words off the page",
+      "creator": {
+        "handle": "thebuggeddev",
+        "name": "The Bugged Dev"
+      },
+      "why": "Drag a 3D magnet over your writing and it rips out swear words, jargon and AI slop letter by letter, swapping in nicer words. Every letter is animated in Three.js. Made with Claude Fable 5.2.",
+      "stats": {
+        "likes": 30,
+        "views": 1362,
+        "reposts": 2
+      },
+      "post_id": "2133182890527895600",
+      "post_url": "https://x.com/thebuggeddev/status/2133182890527895600",
+      "post_date": "2026-12-16T12:50:08.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133181101506183168/img/WPL52MCTuffGBWKi.jpg",
+      "has_media": true,
+      "model": "Fable 5.2"
+    },
+    {
+      "rank": 9,
+      "title": "A gumball machine where every capsule is a 3D world",
+      "creator": {
+        "handle": "LexnLin",
+        "name": "Leon Lin"
+      },
+      "why": "Leon built a gumball machine with Opus 5.5 in Three.js, and each capsule opens into its own explorable 3D world. The 3D models came from Tripo.",
+      "stats": {
+        "likes": 28,
+        "views": 2397,
+        "reposts": 0
+      },
+      "post_id": "2133260881010073680",
+      "post_url": "https://x.com/LexnLin/status/2133260881010073680",
+      "post_date": "2026-12-16T18:00:02.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133240799441641473/img/wuYWsjTjQpz84JuI.jpg",
+      "has_media": true,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 10,
+      "title": "Krampus boss chains that swing on their own",
+      "creator": {
+        "handle": "Solenxp",
+        "name": "Solen"
+      },
+      "why": "No more keyframing chains by hand. Claude Opus 5.5 wrote one Blender script that cut the Krampus boss chains loose and made them swing with physics in under 2 minutes.",
+      "stats": {
+        "likes": 33,
+        "views": 1229,
+        "reposts": 2
+      },
+      "post_id": "2133263572490670199",
+      "post_url": "https://x.com/Solenxp/status/2133263572490670199",
+      "post_date": "2026-12-16T18:10:44.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133262716001296384/img/kmbWyNEA3RmyOXe8.jpg",
+      "has_media": true,
+      "model": "Opus 5.5"
+    }
+  ]
+}
