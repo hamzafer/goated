@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-18",
+  "title": "Day 21: a 3D pelican chase, a pure-code neighborhood, and a balloon T-Rex",
+  "intro": "Opus 5.6 and Sonnet 5.6 sightings are taking over the timeline. Today's shelf has a full 3D animated pelican-on-a-bike short, a 16-home suburban street written purely in JavaScript, five Sonnet agents building a 3D world with zero Blender, a playable Christmas defense game, and a webcam color eyedropper.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Pelican on a bicycle, now a full 3D animated short",
+      "creator": {
+        "handle": "AnikaCodes",
+        "name": "Anika"
+      },
+      "why": "The classic AI benchmark went from cursed 2D SVGs to an 83-second 3D animated short made with Opus 5.6 and Blender, where a red bicycle hunts a pelican down the beach until it breaks down in tears and pedals into the sunset.",
+      "stats": {
+        "likes": 274,
+        "views": 13525,
+        "reposts": 11
+      },
+      "post_id": "2133470830927691969",
+      "post_url": "https://x.com/AnikaCodes/status/2133470830927691969",
+      "post_date": "2026-12-17T07:54:18.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HZucaM4bwAA95ii.jpg",
+      "has_media": true,
+      "model": "Opus 5.6"
+    },
+    {
+      "rank": 2,
+      "title": "A ride hailing map made of white clay",
+      "creator": {
+        "handle": "flowwitkingsley",
+        "name": "FlowwithKingsley"
+      },
+      "why": "Still surging from yesterday. A miniature 3D city sculpted out of white clay where you pick a car, watch it drive through curved Metal-shader streets, and get a two-minute arrival countdown, built with Claude Code in SwiftUI and SceneKit.",
+      "stats": {
+        "likes": 229,
+        "views": 7678,
+        "reposts": 13,
+        "views_delta_24h": 5072
+      },
+      "post_id": "2133273108270162224",
+      "post_url": "https://x.com/flowwitkingsley/status/2133273108270162224",
+      "post_date": "2026-12-16T18:48:37.000Z",
+      "category": "Maps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133273055442927616/img/P2dxtXqXzE1ZIXNK.jpg",
+      "has_media": true,
+      "model": "Claude Code",
+      "note": "Stats refreshed from Day 20 after nearly tripling in views."
+    },
+    {
+      "rank": 3,
+      "title": "Five Sonnet agents build a 3D world in pure code",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "Five Claude Sonnet agents (routed to Sonnet 5.6) teamed up on a single idea to render a full 3D scene from 100% code with zero Blender involved.",
+      "stats": {
+        "likes": 195,
+        "views": 7139,
+        "reposts": 11
+      },
+      "post_id": "2133629251056222432",
+      "post_url": "https://x.com/RezAIT00/status/2133629251056222432",
+      "post_date": "2026-12-17T18:23:49.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133628999251193856/img/D4JUyma9iPWBQp9C.jpg",
+      "has_media": true,
+      "model": "Sonnet 5.6"
+    },
+    {
+      "rank": 4,
+      "title": "A 16-home suburban neighborhood written in JavaScript",
+      "creator": {
+        "handle": "G_O_A_T_Onchain",
+        "name": "𝙍𝘼𝘾𝙀𝙍"
+      },
+      "why": "Sixteen furnished five-bedroom homes with backyard pools, caustic water reflections, and a camera that drops through sunset clouds before peeling the roof off like a dollhouse. Built with Claude Code (Opus 5.5) with zero downloaded models or textures.",
+      "stats": {
+        "likes": 74,
+        "views": 1366,
+        "reposts": 23
+      },
+      "post_id": "2133448673770021145",
+      "post_url": "https://x.com/G_O_A_T_Onchain/status/2133448673770021145",
+      "post_date": "2026-12-17T06:26:16.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133438191109554176/img/nZnFiw-GKfy5zUbP.jpg",
+      "has_media": true,
+      "model": "Opus 5.5",
+      "note": "Captured 1,800 stills in a headless browser and stitched into 60fps 1080p video with ffmpeg."
+    },
+    {
+      "rank": 5,
+      "title": "Christmas Gift Defense, a 90-second 3D browser game",
+      "creator": {
+        "handle": "EEJ_OOXO",
+        "name": "OOXO"
+      },
+      "why": "Built in a week by a creator with zero 3D experience using Claude Fable 5.2 and Tripo CLI. Fend off tree-bashing slimes and gift-stealing goblins right in your phone or desktop browser, complete with shareable score cards and lobby mini-games.",
+      "stats": {
+        "likes": 42,
+        "views": 1638,
+        "reposts": 18
+      },
+      "post_id": "2133470441344004429",
+      "post_url": "https://x.com/EEJ_OOXO/status/2133470441344004429",
+      "post_date": "2026-12-17T07:52:45.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133467645802594304/img/dJ1qyZiBYQ_lehrU.jpg",
+      "has_media": true,
+      "model": "Fable 5.2",
+      "artifact_url": "http://gift.eejooxo.workers.dev",
+      "artifact_label": "Play Christmas Gift Defense"
+    },
+    {
+      "rank": 6,
+      "title": "Fixing a frog's glued cape with real cloth physics",
+      "creator": {
+        "handle": "Solenxp",
+        "name": "Solen"
+      },
+      "why": "When a 3D mesh generator fused a frog character's cape straight to its arms, Claude Opus 5.5 stepped into Blender, rebuilt the cape as one clean sheet of cloth, and gave it real physics in under five minutes.",
+      "stats": {
+        "likes": 37,
+        "views": 1368,
+        "reposts": 4
+      },
+      "post_id": "2133682696601674232",
+      "post_url": "https://x.com/Solenxp/status/2133682696601674232",
+      "post_date": "2026-12-17T21:56:11.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133681584247103488/img/3jQ-e3oKmQUwRPSG.jpg",
+      "has_media": true,
+      "model": "Opus 5.5"
+    },
+    {
+      "rank": 7,
+      "title": "An open-world jet ski jump game in 10 minutes",
+      "creator": {
+        "handle": "Lummox_eth",
+        "name": "Lummox"
+      },
+      "why": "Built in 10 minutes with Claude Code and Tripo AI: steer a jet ski across open water, hit a ferry's wake, and launch through floating rings where jump height scales with speed, then swap in custom 3D rider models without breaking collisions.",
+      "stats": {
+        "likes": 34,
+        "views": 791,
+        "reposts": 2
+      },
+      "post_id": "2133646263522365636",
+      "post_url": "https://x.com/Lummox_eth/status/2133646263522365636",
+      "post_date": "2026-12-17T19:31:25.000Z",
+      "category": "Games",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133646240353009664/img/zBfR8OEkcoV6YsPG.jpg",
+      "has_media": true,
+      "model": "Claude Code",
+      "prompt": "Make a browser game where I steer a jet ski, hit a ferry's wake, and jump through a floating ring. Use simple shapes and make jump height depend on speed."
+    },
+    {
+      "rank": 8,
+      "title": "Warren, a research rabbit-hole mapper for Zotero and Obsidian",
+      "creator": {
+        "handle": "drrobcincotta",
+        "name": "Robert Cincotta"
+      },
+      "why": "Built by a non-coder using Claude Code to tame scattered academic PDF reading. One click pulls Zotero highlights into Obsidian linked straight to the source sentence, surfaces forgotten related papers from your library, and maps the whole rabbit hole onto a canvas.",
+      "stats": {
+        "likes": 17,
+        "views": 853,
+        "reposts": 0
+      },
+      "post_id": "2133653458318409899",
+      "post_url": "https://x.com/drrobcincotta/status/2133653458318409899",
+      "post_date": "2026-12-17T20:00:00.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133541199403528192/img/vZW4UhtmkIYu4uPT.jpg",
+      "has_media": true,
+      "model": "Claude Code"
+    },
+    {
+      "rank": 9,
+      "title": "A one-prompt webcam eyedropper that matches real-world colors",
+      "creator": {
+        "handle": "f0rgent",
+        "name": "f⭕️rgent"
+      },
+      "why": "Hold any real-world object up to your MacBook camera and your screen fills with that exact color and hex code. Built from a single Claude Opus 5.5 prompt, it flashes black and white to subtract room lighting and runs locally in your browser.",
+      "stats": {
+        "likes": 15,
+        "views": 1276,
+        "reposts": 1
+      },
+      "post_id": "2133528543812313281",
+      "post_url": "https://x.com/f0rgent/status/2133528543812313281",
+      "post_date": "2026-12-17T11:43:38.000Z",
+      "category": "Apps",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133526285095727104/img/yXI7WN-ROGCj3KRU.jpg",
+      "has_media": true,
+      "model": "Opus 5.5",
+      "artifact_url": "https://f0rgent.github.io/color-reader",
+      "artifact_label": "Try the color eyedropper",
+      "prompt_url": "https://github.com/f0rgent/f0rgent.github.io/blob/main/color-reader/prompt.md"
+    },
+    {
+      "rank": 10,
+      "title": "A balloon T-Rex twisted out of pure Three.js code",
+      "creator": {
+        "handle": "masamunecode",
+        "name": "Masamune"
+      },
+      "why": "Six balloons, 26 twists, zero 3D models. Claude Opus 5.6 bent and twisted individual tubes in Three.js to form the body, head, legs, and tail of a balloon dinosaur that stands up and roars.",
+      "stats": {
+        "likes": 11,
+        "views": 870,
+        "reposts": 0
+      },
+      "post_id": "2133528263595073706",
+      "post_url": "https://x.com/masamunecode/status/2133528263595073706",
+      "post_date": "2026-12-17T11:42:31.000Z",
+      "category": "3D",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133528205311033344/img/RJAxIZMEpYr0Od70.jpg",
+      "has_media": true,
+      "model": "Opus 5.6"
+    }
+  ]
+}
