@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-19",
+  "title": "Day 22: an 80-meter fabric sim, an ASMR wooden keyboard, and a game written in ARM64 assembly",
+  "intro": "Big range on the shelf today. Artist Boris Acket used Claude Code to simulate an 80-meter hanging fabric sculpture before touching a single piece, Opus 5.6 built an ASMR 3D wooden keyboard assembly and won a 40-ton canyon bridge physics challenge, and someone had parallel Opus agents write a particle-physics falling-blocks game in raw ARM64 assembly.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Boris Acket's 3D fabric simulator for EINDER",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Dutch artist Boris Acket used Claude Code to build a 3D physics simulator for his EINDER installation, letting him sketch how massive sheets of hanging fabric would move in the air before hanging a single piece in the hall.",
+      "stats": {
+        "likes": 4245,
+        "views": 340709,
+        "reposts": 195
+      },
+      "post_id": "2133949120301912506",
+      "post_url": "https://x.com/claudeai/status/2133949120301912506",
+      "post_date": "2026-12-18T15:34:51.000Z",
+      "image": "https://pbs.twimg.com/media/HZ1PfZSWQAA1jwk.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 2,
+      "title": "ASMR 3D wooden keyboard assembly",
+      "creator": {
+        "handle": "camperaigg",
+        "name": "camper 🦎🎣"
+      },
+      "why": "Asked Opus 5.6 to assemble a wooden mechanical keyboard in 3D and got a buttery-smooth animation complete with ASMR audio. Took 112 minutes and $27 in tokens.",
+      "stats": {
+        "likes": 480,
+        "views": 30342,
+        "reposts": 29
+      },
+      "post_id": "2133931218416890275",
+      "post_url": "https://x.com/camperaigg/status/2133931218416890275",
+      "post_date": "2026-12-18T14:23:43.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133930705810042881/img/LInHE9NJYs_rMNrf.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Roblox Hacker VFX built with Claude Fable 5.2",
+      "creator": {
+        "handle": "aur4less",
+        "name": "aura"
+      },
+      "why": "Clean cyber-glitch hacker visual effects built inside Roblox with Claude Fable 5.2, pulling over 25k views from the RobloxDev crowd.",
+      "stats": {
+        "likes": 421,
+        "views": 25782,
+        "reposts": 13
+      },
+      "post_id": "2133849059228373431",
+      "post_url": "https://x.com/aur4less/status/2133849059228373431",
+      "post_date": "2026-12-18T08:57:15.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133848910242398208/img/q5GaVf02knj2UwyF.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Fable 5.2",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Five Sonnet agents build a 3D world in pure code",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "Still blowing up from yesterday after more than doubling its views. Five Claude Sonnet agents (routed to Sonnet 5.6) teamed up on a single idea to render a full 3D scene from 100% code with zero Blender involved.",
+      "stats": {
+        "likes": 276,
+        "views": 17833,
+        "reposts": 14,
+        "views_delta_24h": 10694
+      },
+      "post_id": "2133629251056222432",
+      "post_url": "https://x.com/RezAIT00/status/2133629251056222432",
+      "post_date": "2026-12-17T18:23:49.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133628999251193856/img/D4JUyma9iPWBQp9C.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Sonnet 5.6",
+      "from_hamza": null,
+      "note": "Stats refreshed from Day 21 after gaining over 10k views in 24 hours."
+    },
+    {
+      "rank": 5,
+      "title": "Opus 5.6 builds the cheapest 40-ton canyon bridge",
+      "creator": {
+        "handle": "low_perplexity",
+        "name": "Arthur"
+      },
+      "why": "In a no-code bridge-building physics sim across a 40m canyon, Claude Opus 5.6 ran out of budget at minute 16 after 31 tests and still won with a $21,230 bridge that held a 40-ton truck.",
+      "stats": {
+        "likes": 54,
+        "views": 60456,
+        "reposts": 1
+      },
+      "post_id": "2133966455636967523",
+      "post_url": "https://x.com/low_perplexity/status/2133966455636967523",
+      "post_date": "2026-12-18T16:43:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133966311818399744/img/z9WKHiXCfElHqx2K.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "Warren, a research rabbit-hole mapper for Zotero and Obsidian",
+      "creator": {
+        "handle": "drrobcincotta",
+        "name": "Robert Cincotta"
+      },
+      "why": "Surging hard since yesterday, up more than 4x in views. A Claude Code tool that maps out your research rabbit holes across Zotero and Obsidian so you can trace how ideas connect.",
+      "stats": {
+        "likes": 68,
+        "views": 3836,
+        "reposts": 4,
+        "views_delta_24h": 2983
+      },
+      "post_id": "2133653458318409899",
+      "post_url": "https://x.com/drrobcincotta/status/2133653458318409899",
+      "post_date": "2026-12-17T20:00:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133541199403528192/img/vZW4UhtmkIYu4uPT.jpg",
+      "has_media": true,
+      "category": "Maps",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "note": "Stats refreshed from Day 21 after quadrupling in likes and views."
+    },
+    {
+      "rank": 7,
+      "title": "Free Claude skill for immersive 3D websites",
+      "creator": {
+        "handle": "MaybeFlorent",
+        "name": "Florent Ademaj"
+      },
+      "why": "An open-source Claude skill that turns simple prompts into interactive 3D web sections with custom layouts and animations instead of generic templates.",
+      "stats": {
+        "likes": 42,
+        "views": 1224,
+        "reposts": 9
+      },
+      "post_id": "2133970669750632822",
+      "post_url": "https://x.com/MaybeFlorent/status/2133970669750632822",
+      "post_date": "2026-12-18T17:00:29.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133970463164407808/img/5GjG4CgrPNuMiPzv.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "repo_url": "https://github.com/DanteboIz420/immersive-section-skill",
+      "model": "Claude",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Interactive 3D Lost City of Atlantis in Three.js and WebGPU",
+      "creator": {
+        "handle": "IryhaCodex",
+        "name": "Iryhaaa"
+      },
+      "why": "An underwater 3D Atlantis world where you can dive and explore the ruins freely. Every model is generated from pure code in Three.js + WebGPU with custom water physics running at 120 updates per second.",
+      "stats": {
+        "likes": 34,
+        "views": 1310,
+        "reposts": 13
+      },
+      "post_id": "2134037209393320218",
+      "post_url": "https://x.com/IryhaCodex/status/2134037209393320218",
+      "post_date": "2026-12-18T21:24:53.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134033617189756928/img/VUnGXh7lgooiC3dJ.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Opus 5.5",
+      "from_hamza": null,
+      "note": "Took 85 minutes and $38.62 in tokens."
+    },
+    {
+      "rank": 9,
+      "title": "Skull Crab 3D monster for Godot via headless Blender",
+      "creator": {
+        "handle": "ForkedPush",
+        "name": "Fork Dev"
+      },
+      "why": "Claude Opus 5.5 drove headless Blender to generate the 3D mesh and animations for this creepy Skull Crab monster, then dropped it straight into a Godot Engine game.",
+      "stats": {
+        "likes": 32,
+        "views": 943,
+        "reposts": 2
+      },
+      "post_id": "2133901739426263488",
+      "post_url": "https://x.com/ForkedPush/status/2133901739426263488",
+      "post_date": "2026-12-18T12:26:35.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133900892453666816/img/_1hK05-r_-5VbF7A.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "Butter Jelly Grave, a falling-blocks game written in raw ARM64 assembly",
+      "creator": {
+        "handle": "staskulesh",
+        "name": "Stas Kulesh"
+      },
+      "why": "Parallel Claude Opus agents in Claude Code wrote a 25,000-grain particle-physics falling-blocks game (with bouncing jelly, melting butter, and dripping slime) straight in ARM64 assembly without a compiler, running 2.5x faster than clang -O3.",
+      "stats": {
+        "likes": 10,
+        "views": 618,
+        "reposts": 0
+      },
+      "post_id": "2133850261684625503",
+      "post_url": "https://x.com/staskulesh/status/2133850261684625503",
+      "post_date": "2026-12-18T09:02:02.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133842296923697152/img/me1O_vKtmzO4aS0O.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Code",
+      "from_hamza": null
+    }
+  ]
+}
