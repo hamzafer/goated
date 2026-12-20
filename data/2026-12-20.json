@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-20",
+  "title": "Blender boss rigs, 3D GitHub cities, and instant launch trailers",
+  "intro": "Blender pipelines owned the timeline today, with Claude Code and Opus rigging 3D sorcerers and Zelda-style bosses from hundreds of loose mesh pieces, alongside a 3D pixel-art GitHub city, a cozy farming hit, and an interactive hand-drawn physics textbook.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Boris Acket's 3D fabric simulator for EINDER",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Dutch artist Boris Acket used Claude Code to build a 3D physics simulator for his EINDER installation, letting him sketch how massive sheets of hanging fabric move in the air before hanging a single piece in the hall. Still surging with +74K views overnight.",
+      "stats": {
+        "likes": 4892,
+        "views": 414825,
+        "reposts": 233,
+        "views_delta_24h": 74116
+      },
+      "post_id": "2133949120301912506",
+      "post_url": "https://x.com/claudeai/status/2133949120301912506",
+      "post_date": "2026-12-18T15:34:51.000Z",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HZ1PfZSWQAA1jwk.jpg"
+    },
+    {
+      "rank": 2,
+      "title": "Iron Sorcerer rigged and animated in Blender with Claude Code",
+      "creator": {
+        "handle": "0xKense1",
+        "name": "Kensei"
+      },
+      "why": "Started with a raw 3D model in 365 loose pieces and had Claude Code drive Blender via MCP to weld it into one mesh, armor the gloves plate by plate, hang a cloak on 63 spring bones, and code green smoke, fire, and lightning with zero manual weight painting.",
+      "stats": {
+        "likes": 449,
+        "views": 30842,
+        "reposts": 25
+      },
+      "post_id": "2134300535754805653",
+      "post_url": "https://x.com/0xKense1/status/2134300535754805653",
+      "post_date": "2026-12-19T14:51:15.000Z",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134275259356336128/img/31LU7Rh8kKCjIBRk.jpg"
+    },
+    {
+      "rank": 3,
+      "title": "ASMR 3D wooden keyboard assembly",
+      "creator": {
+        "handle": "camperaigg",
+        "name": "camper 🦎🎣"
+      },
+      "why": "Opus 5.6 built a silky smooth 3D wooden keyboard assembly animation with sound in 112 minutes for $27. Still climbing fast on the shelf with nearly +25K views in 24 hours.",
+      "stats": {
+        "likes": 716,
+        "views": 54952,
+        "reposts": 42,
+        "views_delta_24h": 24610
+      },
+      "post_id": "2133931218416890275",
+      "post_url": "https://x.com/camperaigg/status/2133931218416890275",
+      "post_date": "2026-12-18T14:23:43.000Z",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133930705810042881/img/LInHE9NJYs_rMNrf.jpg"
+    },
+    {
+      "rank": 4,
+      "title": "Roblox Hacker VFX built with Claude Fable 5.2",
+      "creator": {
+        "handle": "aur4less",
+        "name": "aura"
+      },
+      "why": "Crisp glitchy hacker visual effects inside Roblox built with Claude Fable 5.2, still pulling strong engagement with +14.5K views overnight.",
+      "stats": {
+        "likes": 638,
+        "views": 40314,
+        "reposts": 22,
+        "views_delta_24h": 14532
+      },
+      "post_id": "2133849059228373431",
+      "post_url": "https://x.com/aur4less/status/2133849059228373431",
+      "post_date": "2026-12-18T08:57:15.000Z",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133848910242398208/img/q5GaVf02knj2UwyF.jpg"
+    },
+    {
+      "rank": 5,
+      "title": "Git City: 3D pixel-art city of GitHub developers",
+      "creator": {
+        "handle": "makefunai",
+        "name": "makedotfun"
+      },
+      "why": "Samuel Rizzon (@samuelrizzondev) used Claude Code to turn every GitHub developer into a building in a 3D pixel-art city, already pulling in over $1,600 in cosmetic sales.",
+      "stats": {
+        "likes": 241,
+        "views": 6932,
+        "reposts": 11
+      },
+      "post_id": "2134279904997027985",
+      "post_url": "https://x.com/makefunai/status/2134279904997027985",
+      "post_date": "2026-12-19T13:29:17.000Z",
+      "has_media": true,
+      "category": "Maps",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HZ58CEUaIAAAa2C.jpg"
+    },
+    {
+      "rank": 6,
+      "title": "Tiny Harvest cozy farming game built with Claude Code",
+      "creator": {
+        "handle": "makefunai",
+        "name": "makedotfun"
+      },
+      "why": "Simon Grimm (@schlimmson) shipped a cozy iOS and Android farming game with Claude Code that made $43,834 in revenue in its first year.",
+      "stats": {
+        "likes": 151,
+        "views": 4053,
+        "reposts": 7
+      },
+      "post_id": "2134386836470653401",
+      "post_url": "https://x.com/makefunai/status/2134386836470653401",
+      "post_date": "2026-12-19T20:34:11.000Z",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HZ7dRHpasAEUr1f.jpg"
+    },
+    {
+      "rank": 7,
+      "title": "Opus 5.6 builds the cheapest 40-ton canyon bridge",
+      "creator": {
+        "handle": "low_perplexity",
+        "name": "Arthur"
+      },
+      "why": "Three AIs got the same 40m canyon and a 40-ton truck; Claude Opus 5.6 ran out of budget at minute 16 and still engineered the cheapest winning bridge. Up +55K views in 24 hours.",
+      "stats": {
+        "likes": 110,
+        "views": 115766,
+        "reposts": 2,
+        "views_delta_24h": 55310
+      },
+      "post_id": "2133966455636967523",
+      "post_url": "https://x.com/low_perplexity/status/2133966455636967523",
+      "post_date": "2026-12-18T16:43:44.000Z",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133966311818399744/img/z9WKHiXCfElHqx2K.jpg"
+    },
+    {
+      "rank": 8,
+      "title": "Forest Spirit 4.5m game boss rigged from one drawing",
+      "creator": {
+        "handle": "birmeya",
+        "name": "meya."
+      },
+      "why": "Fed a 3-view character drawing into Tripo, then used Claude Opus 5.5 in Claude Code to fuse 916 loose mesh pieces inside Blender, place the skeleton by measuring the body, and code ground slam, arm sweep, and idle animations.",
+      "stats": {
+        "likes": 71,
+        "views": 5018,
+        "reposts": 2
+      },
+      "post_id": "2134391879764480209",
+      "post_url": "https://x.com/birmeya/status/2134391879764480209",
+      "post_date": "2026-12-19T20:54:13.000Z",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Opus 5.5",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134391506190356480/img/KW0uFDEY7kxXBymG.jpg"
+    },
+    {
+      "rank": 9,
+      "title": "Interactive 3D hydrostatic pressure textbook lesson",
+      "creator": {
+        "handle": "thebuggeddev",
+        "name": "The Bugged Dev"
+      },
+      "why": "Turned a classic blackboard water-tower physics formula into an interactive 3D lesson styled like a hand-drawn textbook in under an hour with Claude Fable 5.2.",
+      "stats": {
+        "likes": 48,
+        "views": 1681,
+        "reposts": 5
+      },
+      "post_id": "2134341501438325154",
+      "post_url": "https://x.com/thebuggeddev/status/2134341501438325154",
+      "post_date": "2026-12-19T17:34:02.000Z",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134339336523141120/img/UYug7gD6McuEiiRE.jpg"
+    },
+    {
+      "rank": 10,
+      "title": "/brag Claude Code skill for instant launch trailers",
+      "creator": {
+        "handle": "AbirOnAI",
+        "name": "Abir Rahman"
+      },
+      "why": "A free open-source Claude Code skill running on HyperFrames that turns any side project into a 20-second launch video with music, motion, sound effects, and share copy from a single command.",
+      "stats": {
+        "likes": 27,
+        "views": 790,
+        "reposts": 19
+      },
+      "post_id": "2134452215914098889",
+      "post_url": "https://x.com/AbirOnAI/status/2134452215914098889",
+      "post_date": "2026-12-20T00:53:59.000Z",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134452189569695744/img/6-G-6d6A2wVkzHzx.jpg"
+    }
+  ]
+}
