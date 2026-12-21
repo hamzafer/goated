@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-21",
+  "title": "Opus 5.5 3D portfolios, open-world Superman, and glb2pixel",
+  "intro": "Fresh Claude builds from the last 24 hours: interactive 3D portfolios, an 8-day open-world Superman game, multiplayer browser racing, a 3D-to-pixel Godot converter, and two surging hits from yesterday.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Interactive 3D Portfolio Built with Claude Opus 5.5",
+      "creator": {
+        "handle": "0xtobiet_"
+      },
+      "why": "A full interactive 3D personal portfolio site built with Claude Opus 5.5 and deployed live on Vercel for people to explore right in the browser.",
+      "stats": {
+        "likes": 272,
+        "views": 27136,
+        "reposts": 41
+      },
+      "post_id": "2134657037829304583",
+      "post_url": "https://x.com/0xtobiet_/status/2134657037829304583",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134656386139058177/img/Yr-gzNaVWVn1UphX.jpg",
+      "category": "3D",
+      "model": "Claude Opus 5.5",
+      "artifact_url": "https://tobiii.vercel.app",
+      "artifact_label": "Open 3D portfolio",
+      "from_hamza": null
+    },
+    {
+      "rank": 2,
+      "title": "Claude Code Automated Blender Boss Rigging Pipeline",
+      "creator": {
+        "handle": "0xKense1"
+      },
+      "why": "Drives Blender MCP, UniRig, Springbones, Mantaflow, and Cycles via Claude Code to weld, rig, texture, and animate a full game boss automatically. Still climbing fast with +12.2K views since yesterday.",
+      "stats": {
+        "likes": 637,
+        "views": 43110,
+        "reposts": 35,
+        "views_delta_24h": 12268
+      },
+      "post_id": "2134300535754805653",
+      "post_url": "https://x.com/0xKense1/status/2134300535754805653",
+      "post_date": "2026-12-19",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134275259356336128/img/31LU7Rh8kKCjIBRk.jpg",
+      "category": "3D",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "SpaceJump: Mac Desktop Naming App ($10.4K Revenue)",
+      "creator": {
+        "handle": "makefunai"
+      },
+      "why": "Philipp Schickling built SpaceJump with Claude Code, a clean macOS utility for naming your Spaces desktops that has already crossed $10.4K in one-time purchase revenue on TrustMRR.",
+      "stats": {
+        "likes": 278,
+        "views": 8258,
+        "reposts": 18
+      },
+      "post_id": "2134561356611563936",
+      "post_url": "https://x.com/makefunai/status/2134561356611563936",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/media/HZ98BApaQAAwqI7.jpg",
+      "category": "Apps",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Tiny Harvest: Cozy Farming Game ($43.8K Revenue)",
+      "creator": {
+        "handle": "makefunai"
+      },
+      "why": "Simon Grimm built Tiny Harvest for iOS and Android using Claude Code, pulling $43,834 in first-year revenue. More than tripled its views overnight (+10.5K).",
+      "stats": {
+        "likes": 324,
+        "views": 14595,
+        "reposts": 19,
+        "views_delta_24h": 10542
+      },
+      "post_id": "2134386836470653401",
+      "post_url": "https://x.com/makefunai/status/2134386836470653401",
+      "post_date": "2026-12-19",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/media/HZ7dRHpasAEUr1f.jpg",
+      "category": "Games",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Evil Toymaker 4-Arm Mechanical Rig in Under 5 Minutes",
+      "creator": {
+        "handle": "Solenxp"
+      },
+      "why": "Claude Opus 5.5 drives Blender MCP and inverse-kinematics scripts to bolt four articulated machine arms onto a 3D villain and lift him off the floor in under 5 minutes.",
+      "stats": {
+        "likes": 75,
+        "views": 6572,
+        "reposts": 9
+      },
+      "post_id": "2134397187144434068",
+      "post_url": "https://x.com/Solenxp/status/2134397187144434068",
+      "post_date": "2026-12-19",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134396193950027776/img/yoyoG_y4wf7C2CHu.jpg",
+      "category": "3D",
+      "model": "Claude Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "20 Claude Artifacts for Instant Finance Dashboards",
+      "creator": {
+        "handle": "BoucherNicolas"
+      },
+      "why": "A collection of 20 ready-to-use Claude artifacts that turn raw trial balances, open AR ledgers, and payroll sheets into interactive finance dashboards without waiting on BI.",
+      "stats": {
+        "likes": 48,
+        "views": 2996,
+        "reposts": 6
+      },
+      "post_id": "2134710511648247913",
+      "post_url": "https://x.com/BoucherNicolas/status/2134710511648247913",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/media/HaAD5YEXgAAgLxZ.jpg",
+      "category": "Apps",
+      "model": "Claude Artifacts",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Roblox Matrix VFX Created with Claude Sonnet 5.5",
+      "creator": {
+        "handle": "aur4less"
+      },
+      "why": "Crisp green Matrix-style digital rain and kinetic VFX running inside Roblox, scripted with Claude Sonnet 5.5.",
+      "stats": {
+        "likes": 47,
+        "views": 2579,
+        "reposts": 0
+      },
+      "post_id": "2134459090231578881",
+      "post_url": "https://x.com/aur4less/status/2134459090231578881",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134452007541108736/img/XXY_4pRXxXhMCiSE.jpg",
+      "category": "Motion",
+      "model": "Claude Sonnet 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Ride or Die: Race the Apocalypse (Browser Multiplayer Racer)",
+      "creator": {
+        "handle": "hakimieiqbal"
+      },
+      "why": "Cel-shaded multiplayer combat racer built in one week with Claude Opus 5.5 handling all the code: 4 maps, 12 riders, 30+ vehicle mods, weapons, and free instant browser play.",
+      "stats": {
+        "likes": 32,
+        "views": 1231,
+        "reposts": 0
+      },
+      "post_id": "2134621614993969473",
+      "post_url": "https://x.com/hakimieiqbal/status/2134621614993969473",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2134621589119303680/pu/img/O22UumIh7-WVvmwc.jpg",
+      "category": "Games",
+      "model": "Claude Opus 5.5",
+      "artifact_url": "https://tesana.com/game/ride-or-die",
+      "artifact_label": "Play in browser",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "Open-World Superman Game Built in 8 Days",
+      "creator": {
+        "handle": "0xKense1"
+      },
+      "why": "A solo beginner with zero gamedev background two months ago used Claude Fable 5.2 to plan and Claude Opus 5.5 to build and rig a free-roaming Superman game in Unreal Engine 5.8.",
+      "stats": {
+        "likes": 28,
+        "views": 1604,
+        "reposts": 1
+      },
+      "post_id": "2134767150715842697",
+      "post_url": "https://x.com/0xKense1/status/2134767150715842697",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134766837313183744/img/SsvKrFYkSBLvJj55.jpg",
+      "category": "Games",
+      "model": "Claude Fable 5.2 + Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "glb2pixel: 3D Rigged Model to Pixel Sprites & Godot 4 Scene",
+      "creator": {
+        "handle": "pinariisko"
+      },
+      "why": "Open-source tool built with Claude Fable 5.2 in Claude Code that converts rigged 3D models into pixel-art sprite sheets and a Godot 4 scene, shipping with 20 characters and 4 winter towns.",
+      "stats": {
+        "likes": 17,
+        "views": 752,
+        "reposts": 1
+      },
+      "post_id": "2134703166939689217",
+      "post_url": "https://x.com/pinariisko/status/2134703166939689217",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134702618073038849/img/q_3-asfXmkwT3iff.jpg",
+      "category": "Apps",
+      "model": "Claude Fable 5.2 in Claude Code",
+      "repo_url": "https://github.com/CodeByPinar/glb2pixel",
+      "from_hamza": null
+    }
+  ]
+}
