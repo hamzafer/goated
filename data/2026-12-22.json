@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-22",
+  "title": "Opus 5.6 launch day: camera games, 3D worlds, and physics races",
+  "intro": "Claude Opus 5.6 and Sonnet 5.6 just dropped, and the timeline immediately went wild with camera-controlled Artifacts, one-shot Three.js cities, Unity worlds, and code-built physics sims.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Redwood Forest to Atoms Continuous Zoom",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Opus 5.6 wrote code for one seamless zoom from a redwood forest all the way down to individual atoms, complete with a live scale bar tracking every level.",
+      "stats": {
+        "likes": 8464,
+        "views": 1008831,
+        "reposts": 366
+      },
+      "post_id": "2135097194029949001",
+      "post_url": "https://x.com/claudeai/status/2135097194029949001",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 2,
+      "title": "26 Letters Physics Evolution Race",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude (built by @TylerNishida)"
+      },
+      "why": "Built by Tyler Nishida with Opus 5.6: all 26 letters of the alphabet teach themselves how to cross a room inside a physics simulation, then race each other.",
+      "stats": {
+        "likes": 5616,
+        "views": 389025,
+        "reposts": 277
+      },
+      "post_id": "2135145195868155910",
+      "post_url": "https://x.com/claudeai/status/2135145195868155910",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135138726548250624/img/c5WLf-UrLq1sbsWw.jpg",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Body-Controlled Snowboarding Game Artifact",
+      "creator": {
+        "handle": "maxleiter",
+        "name": "Max Leiter"
+      },
+      "why": "Max Leiter built a snowboarding game with Opus 5.6 that you steer with your body using the new camera access inside Claude Artifacts.",
+      "stats": {
+        "likes": 955,
+        "views": 81966,
+        "reposts": 73
+      },
+      "post_id": "2135110195638628677",
+      "post_url": "https://x.com/maxleiter/status/2135110195638628677",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135110170250477568/img/Pa032ERwqFY-OrcM.jpg",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "artifact_url": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+      "artifact_label": "Play in Claude Artifacts",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Ride or Die: Race the Apocalypse",
+      "creator": {
+        "handle": "hakimieiqbal",
+        "name": "Hakimi Eiqbal"
+      },
+      "why": "Still exploding on the timeline with over 117K new views since yesterday. A free cel-shaded multiplayer browser racing game with 4 maps, 12 riders, and combat mechanics coded in one week with Opus 5.5.",
+      "stats": {
+        "likes": 698,
+        "views": 119067,
+        "reposts": 45,
+        "views_delta_24h": 117836
+      },
+      "post_id": "2134621614993969473",
+      "post_url": "https://x.com/hakimieiqbal/status/2134621614993969473",
+      "post_date": "2026-12-20",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2134621589119303680/pu/img/O22UumIh7-WVvmwc.jpg",
+      "category": "Games",
+      "model": "Claude Opus 5.5",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Unity Montreal Office Rebuilt in 3D",
+      "creator": {
+        "handle": "unitygames",
+        "name": "Unity for Games"
+      },
+      "why": "Unity Principal AI Engineer Maxime Plantady used Claude Opus 5.6 inside Unity to rebuild their Montreal office nearly brick by brick as a real-time interactive 3D world.",
+      "stats": {
+        "likes": 530,
+        "views": 30149,
+        "reposts": 34
+      },
+      "post_id": "2135103153339056189",
+      "post_url": "https://x.com/unitygames/status/2135103153339056189",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2135102690552168448/pu/img/CQ6FDPWD6pnHK07H.jpg",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "Open-Source Task Management App (2.3K+ Stars)",
+      "creator": {
+        "handle": "zahragr8r",
+        "name": "Zahra"
+      },
+      "why": "Gr8r Studio built and shipped a slick open-source task management app with Claude Opus 5.5 that already crossed 2.3K GitHub stars.",
+      "stats": {
+        "likes": 321,
+        "views": 23326,
+        "reposts": 27
+      },
+      "post_id": "2134869318865416431",
+      "post_url": "https://x.com/zahragr8r/status/2134869318865416431",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134869237319766016/img/oAntz910qnBjHBZy.jpg",
+      "category": "Apps",
+      "model": "Claude Opus 5.5",
+      "artifact_url": "https://twitter.com/zahragr8r/status/2134869318865416431/video/1",
+      "artifact_label": "Try live demo",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Blender Shot Recreated From a Single Reference Image",
+      "creator": {
+        "handle": "Stefan_3D_AI",
+        "name": "Stefan 3D AI"
+      },
+      "why": "One reference image and one prompt through Blender MCP let Claude Fable 5.2 build the entire scene on its own: camera, lighting, bokeh, custom HDRI, and render settings.",
+      "stats": {
+        "likes": 141,
+        "views": 8799,
+        "reposts": 13
+      },
+      "post_id": "2134961260634730619",
+      "post_url": "https://x.com/Stefan_3D_AI/status/2134961260634730619",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134960963258638336/img/8UWvEuAz_uXhFnyU.jpg",
+      "category": "3D",
+      "model": "Claude Fable 5.2",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "One-Shot 2,920-Line Three.js New York City",
+      "creator": {
+        "handle": "aipulseda1ly",
+        "name": "aipulsedaily"
+      },
+      "why": "A single prompt to Claude Opus 5.6 generated one 2,920-line HTML file using only Three.js, with every building, yellow cab, tree, and pedestrian written purely in code.",
+      "stats": {
+        "likes": 80,
+        "views": 4521,
+        "reposts": 4
+      },
+      "post_id": "2135130750949208214",
+      "post_url": "https://x.com/aipulseda1ly/status/2135130750949208214",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135129634148610048/img/HjElIv3Zfr-6Nqt_.jpg",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "Pelican Riding a Bicycle One-Shot Short Film",
+      "creator": {
+        "handle": "alexboge",
+        "name": "Alex Boge"
+      },
+      "why": "A single prompt on Claude Opus 5.6 High generated an entire animated short film and its musical score in code, taking the classic pelican-on-a-bicycle benchmark into outer space.",
+      "stats": {
+        "likes": 67,
+        "views": 6268,
+        "reposts": 49
+      },
+      "post_id": "2135183539247419886",
+      "post_url": "https://x.com/alexboge/status/2135183539247419886",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135168125393944576/img/wLLkICBMwMiTSmAC.jpg",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "8-World Boat Ride Browser Game",
+      "creator": {
+        "handle": "kevin_t_ngo",
+        "name": "Kevin Ngo"
+      },
+      "why": "Playable right in your browser: a boat ride through 8 distinct worlds built with Opus 5.6 and fal, with characters modeled and animated using code and Blender.",
+      "stats": {
+        "likes": 62,
+        "views": 1798,
+        "reposts": 3
+      },
+      "post_id": "2135235385257271552",
+      "post_url": "https://x.com/kevin_t_ngo/status/2135235385257271552",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135231660631425024/img/idLk0wWp75MDtQUe.jpg",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "artifact_url": "https://water-boat-ride.vercel.app/",
+      "artifact_label": "Play in browser",
+      "from_hamza": null
+    }
+  ]
+}
