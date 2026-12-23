@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-23",
+  "title": "Claude 3D Builds drops, Opus 5.6 pelicans go cinema, and parallel Claude Code games",
+  "intro": "Anthropic followed Opus 5.6 with Claude 3D Builds in beta, while builders shipped full animated films, interactive Turkish rug artifacts, floating onsen villages, and a rush-hour Saigon 3D motorbike game.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Opus 4.5 vs Opus 5.6: Pelican on a Bicycle Evolution",
+      "creator": {
+        "handle": "alexalbert__",
+        "name": "Alex Albert"
+      },
+      "why": "Side-by-side comparison of Opus 4.5 from early 2026 versus Opus 5.6 at year end on the exact same open-ended prompt. Opus 5.6 wrote Python, Blender Cycles path-tracing, NumPy/SciPy physics, and sound all in code with zero image or video models.",
+      "stats": {
+        "likes": 29171,
+        "views": 2252852,
+        "reposts": 2336
+      },
+      "post_id": "2135100921264971953",
+      "post_url": "https://x.com/alexalbert__/status/2135100921264971953",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135099992872529920/img/_LqYJVkFGEHoAh66.jpg",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+      "from_hamza": "liked"
+    },
+    {
+      "rank": 2,
+      "title": "Claude 3D Builds: Winged Unicorn Mechanical Toy",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Anthropic launched Claude 3D Builds in beta so you can describe an object, test it in a live physics simulation, then print or build it yourself. The showcase lead is a geared winged unicorn toy whose legs trot and wings flap when pushed.",
+      "stats": {
+        "likes": 10665,
+        "views": 693149,
+        "reposts": 698
+      },
+      "post_id": "2135497794446372898",
+      "post_url": "https://x.com/claudeai/status/2135497794446372898",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg",
+      "category": "3D",
+      "model": "Claude 3D Builds",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Redwood Forest to Atoms Continuous Zoom",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Still climbing fast after launch day: Opus 5.6 coded one continuous zoom from a redwood forest all the way down to individual atoms, complete with a live scale bar tracking every level.",
+      "stats": {
+        "likes": 9814,
+        "views": 1481737,
+        "reposts": 432,
+        "views_delta_24h": 472906
+      },
+      "post_id": "2135097194029949001",
+      "post_url": "https://x.com/claudeai/status/2135097194029949001",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "26 Letters Physics Evolution Race",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude (built by @TylerNishida)"
+      },
+      "why": "Built by Tyler Nishida with Opus 5.6: all 26 letters of the alphabet teach themselves how to cross a room inside a physics simulation, then race each other to the finish.",
+      "stats": {
+        "likes": 8319,
+        "views": 726111,
+        "reposts": 404,
+        "views_delta_24h": 337086
+      },
+      "post_id": "2135145195868155910",
+      "post_url": "https://x.com/claudeai/status/2135145195868155910",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135138726548250624/img/c5WLf-UrLq1sbsWw.jpg",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Body-Controlled Snowboarding Game",
+      "creator": {
+        "handle": "maxleiter",
+        "name": "Max Leiter"
+      },
+      "why": "Built with Opus 5.6 using Claude Artifacts' new camera access so you steer your snowboarder by leaning your body in front of your webcam.",
+      "stats": {
+        "likes": 1882,
+        "views": 262046,
+        "reposts": 138,
+        "views_delta_24h": 180080
+      },
+      "post_id": "2135110195638628677",
+      "post_url": "https://x.com/maxleiter/status/2135110195638628677",
+      "post_date": "2026-12-21",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135110170250477568/img/Pa032ERwqFY-OrcM.jpg",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "artifact_url": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+      "artifact_label": "Play Artifact",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "Pop-Up Christmas Card (Claude 3D Builds)",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "A printable pop-up Christmas card designed and simulated right inside Claude 3D Builds, folding out into a tiny tree and house inside.",
+      "stats": {
+        "likes": 489,
+        "views": 55208,
+        "reposts": 14
+      },
+      "post_id": "2135497796354556313",
+      "post_url": "https://x.com/claudeai/status/2135497796354556313",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135495877028388864/img/BAciOfnxrRJu4ttQ.jpg",
+      "category": "3D",
+      "model": "Claude 3D Builds",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Turkish Rug Weaver Artifact",
+      "creator": {
+        "handle": "moguzbulbul",
+        "name": "Oguz B"
+      },
+      "why": "Inspired by his aunt's traditional Turkish rug weaving, Oguz built an interactive digital rug-weaving Claude Artifact anyone can play with for free.",
+      "stats": {
+        "likes": 154,
+        "views": 4053,
+        "reposts": 6
+      },
+      "post_id": "2135379406419812428",
+      "post_url": "https://x.com/moguzbulbul/status/2135379406419812428",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135379296688508928/img/7jgSWVd3YE1WqRFF.jpg",
+      "category": "Apps",
+      "model": "Claude",
+      "artifact_url": "https://claude.ai/artifact/WehniGGk8PTdsgSVUiNHN1",
+      "artifact_label": "Open Artifact",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Short Animated Film Made Entirely by Opus 5.6",
+      "creator": {
+        "handle": "legit_api",
+        "name": "Legit"
+      },
+      "why": "Opus 5.6 created the entire short animated film from scratch, handling the story, visuals, music, and sound effects on its own.",
+      "stats": {
+        "likes": 129,
+        "views": 6871,
+        "reposts": 8
+      },
+      "post_id": "2135428661297959018",
+      "post_url": "https://x.com/legit_api/status/2135428661297959018",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/media/HaKRC7rXsAAOCc9.jpg",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "Floating Japanese Hot Spring Village (Opus 5.6 vs Sonnet 5.6)",
+      "creator": {
+        "handle": "sakatayasha",
+        "name": "Sakata"
+      },
+      "why": "Same prompt fed to Opus 5.6 (38 min) and Sonnet 5.6 (42 min) to build a floating Japanese onsen village with 20 interactive spots, time-of-day sliders, weather, mist, waterfall bridge, and walk mode.",
+      "stats": {
+        "likes": 47,
+        "views": 5190,
+        "reposts": 2
+      },
+      "post_id": "2135249017575719301",
+      "post_url": "https://x.com/sakatayasha/status/2135249017575719301",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135248824096755712/img/DmeLCVdqd15YCKIk.jpg",
+      "category": "3D",
+      "model": "Claude Opus 5.6 / Sonnet 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "Honk Saigon: 3D Rush-Hour Motorbike Taxi Game",
+      "creator": {
+        "handle": "code_kartik",
+        "name": "Kartik"
+      },
+      "why": "A playable 3D Saigon motorbike taxi game in Three.js with procedural city meshes and headless Blender character models, built by running parallel Claude Code agents on separate git worktrees.",
+      "stats": {
+        "likes": 38,
+        "views": 1149,
+        "reposts": 3
+      },
+      "post_id": "2135345529324466661",
+      "post_url": "https://x.com/code_kartik/status/2135345529324466661",
+      "post_date": "2026-12-22",
+      "has_media": true,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135345431471435776/img/_PSjBLNd2hlh4CrJ.jpg",
+      "category": "Games",
+      "model": "Claude Code",
+      "artifact_url": "https://honksaigon.fun/",
+      "artifact_label": "Play Honk Saigon",
+      "repo_url": "https://github.com/KartikLabhshetwar/honk-saigon",
+      "from_hamza": null
+    }
+  ]
+}
