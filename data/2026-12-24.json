@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-24",
+  "title": "Raw WebGPU artifacts, Cats vs Dogs FPS, Fold Town, and Tokyo bridges in CAD",
+  "intro": "Christmas Eve drop: Claude 3D Builds crossed 2.5M views on the mechanical unicorn, while builders shipped a raw WebGPU game in one Claude Artifact, a browser Cats vs Dogs FPS, a papercraft PixiJS WebGPU town, a Joseon-era ink-shader action game, and real CAD bridge models from phone photos.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Claude 3D Builds: Winged Unicorn Mechanical Toy",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Still tearing through X with +1.88M new views in 24 hours. Describe a mechanical toy, test the gear motion in a live physics sim, then print or build it yourself. Push the unicorn along and the gears make its legs trot and wings flap.",
+      "stats": {
+        "likes": 20598,
+        "views": 2569427,
+        "reposts": 1315,
+        "views_delta_24h": 1876278
+      },
+      "post_id": "2135497794446372898",
+      "post_url": "https://x.com/claudeai/status/2135497794446372898",
+      "post_date": "2026-12-22T22:08:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude 3D Builds",
+      "from_hamza": "liked"
+    },
+    {
+      "rank": 2,
+      "title": "CATS vs DOGS: 3D Browser FPS",
+      "creator": {
+        "handle": "FaZeBloo",
+        "name": "Bloo"
+      },
+      "why": "Vibe-coded with @0xRishi in under a day using Opus 5.6. A full playable 3D first-person shooter where cats battle dogs (complete with sniping), running free right in your browser.",
+      "stats": {
+        "likes": 781,
+        "views": 215193,
+        "reposts": 39
+      },
+      "post_id": "2135498412682363140",
+      "post_url": "https://x.com/FaZeBloo/status/2135498412682363140",
+      "post_date": "2026-12-22T22:11:11.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135497986692038656/img/0iPXeWBqx2aVMkdw.jpg",
+      "has_media": true,
+      "category": "Games",
+      "artifact_url": "https://opengame.io/@bloo/cats-vs-dogs",
+      "artifact_label": "Play in browser",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Raw WebGPU Game in One Claude Artifact",
+      "creator": {
+        "handle": "RoundtableSpace",
+        "name": "0xMarioNawfal"
+      },
+      "why": "Zero game engine, pure raw WebGPU written by Opus 5.6, and playable straight inside a single Claude Artifact in your browser tab.",
+      "stats": {
+        "likes": 255,
+        "views": 120967,
+        "reposts": 19
+      },
+      "post_id": "2135695664323661975",
+      "post_url": "https://x.com/RoundtableSpace/status/2135695664323661975",
+      "post_date": "2026-12-23T11:15:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135636055705411584/img/QrrIR1MRQAskJWv6.jpg",
+      "has_media": true,
+      "category": "Games",
+      "artifact_url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+      "artifact_label": "Play Claude Artifact",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Pop-Up Christmas Card (Claude 3D Builds)",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Right on cue for Christmas Eve and up +111k views in the last day. A folding 3D pop-up Christmas card with a tiny tree and house inside, simulated and ready to cut and assemble.",
+      "stats": {
+        "likes": 993,
+        "views": 166492,
+        "reposts": 26,
+        "views_delta_24h": 111284
+      },
+      "post_id": "2135497796354556313",
+      "post_url": "https://x.com/claudeai/status/2135497796354556313",
+      "post_date": "2026-12-22T22:08:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135495877028388864/img/BAciOfnxrRJu4ttQ.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude 3D Builds",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Times Table: Video Game History Toy",
+      "creator": {
+        "handle": "emollick",
+        "name": "Ethan Mollick"
+      },
+      "why": "Ethan Mollick built an interactive video game history game/toy with Opus 5.6, noting the model did a surprisingly sharp job on both level design and playtesting.",
+      "stats": {
+        "likes": 205,
+        "views": 21916,
+        "reposts": 17
+      },
+      "post_id": "2135627936141115717",
+      "post_url": "https://x.com/emollick/status/2135627936141115717",
+      "post_date": "2026-12-23T06:45:52.000Z",
+      "has_media": false,
+      "category": "Games",
+      "artifact_url": "https://play-times-table.netlify.app/",
+      "artifact_label": "Play live",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "D.B. Cooper Paper Collage Explainer + Claude Skill",
+      "creator": {
+        "handle": "lucienapps",
+        "name": "Lucien"
+      },
+      "why": "One-shotted an animated paper-collage documentary explainer of D.B. Cooper with Opus 5.6, then packaged the whole style into a free reusable Claude skill so anyone can make one for any story.",
+      "stats": {
+        "likes": 91,
+        "views": 6902,
+        "reposts": 7
+      },
+      "post_id": "2135693730879594942",
+      "post_url": "https://x.com/lucienapps/status/2135693730879594942",
+      "post_date": "2026-12-23T11:07:19.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135692868572319744/img/x0HHVOlBRggBTQm9.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "artifact_url": "https://lucienapps.pages.dev/paper-collage-explainer",
+      "artifact_label": "Get free Claude skill",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Fold Town: One-Shot PixiJS 3D WebGPU Papercraft Town",
+      "creator": {
+        "handle": "PixiJS",
+        "name": "PixiJS"
+      },
+      "why": "The PixiJS team let Opus 5.6 run for about an hour in one shot on WebGPU with GSAP and navcat to build Fold Town, a playable Townscaper-style papercraft town builder.",
+      "stats": {
+        "likes": 46,
+        "views": 1574,
+        "reposts": 5
+      },
+      "post_id": "2135899952169763082",
+      "post_url": "https://x.com/PixiJS/status/2135899952169763082",
+      "post_date": "2026-12-24T00:46:46.000Z",
+      "image": "https://pbs.twimg.com/media/HaQ-bp3WAAAxHzx.jpg",
+      "has_media": true,
+      "category": "3D",
+      "artifact_url": "https://goodstuff.pixijs.io/fold-town/",
+      "artifact_label": "Play Fold Town",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Joseon-Era Batman Action Game with Ink Brush Shader",
+      "creator": {
+        "handle": "chongdashu",
+        "name": "Chong-U"
+      },
+      "why": "Third-person swordplay action game built with Opus 5.6 and Unreal Engine, pitched as Batman in Joseon-era Korea with a custom ink brush shader.",
+      "stats": {
+        "likes": 52,
+        "views": 2271,
+        "reposts": 2
+      },
+      "post_id": "2135728259220578581",
+      "post_url": "https://x.com/chongdashu/status/2135728259220578581",
+      "post_date": "2026-12-23T13:24:31.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135727442178519041/img/6dP4jDyIbi6kvemw.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "Real Tokyo Bridge to CAD (DXF + STEP) from 18 Photos",
+      "creator": {
+        "handle": "yuri_haga",
+        "name": "Yuri Haga"
+      },
+      "why": "Took 18 photos of a neighborhood bridge, handed Tokyo Digital Twin point cloud data to Claude Code plus quick tape-measure readings to Claude 3D Builds, and got DXF and STEP CAD models that lined up cleanly in InfraWorks.",
+      "stats": {
+        "likes": 45,
+        "views": 2559,
+        "reposts": 3
+      },
+      "post_id": "2135607643297513472",
+      "post_url": "https://x.com/yuri_haga/status/2135607643297513472",
+      "post_date": "2026-12-23T05:25:14.000Z",
+      "image": "https://pbs.twimg.com/media/HaMzxxHaYAEm8RK.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude 3D Builds + Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "Black Coast Burns: Pure-Code Volcanic Lava and Water Scene",
+      "creator": {
+        "handle": "EnvolDev",
+        "name": "Tony"
+      },
+      "why": "One-shot extra-high-effort 3D scene built with zero external assets and pure code. Realistic flowing lava meeting coastal water that beat out Sonnet 5.6 and GPT-6.3 Astra in a side-by-side bakeoff.",
+      "stats": {
+        "likes": 23,
+        "views": 6088,
+        "reposts": 3
+      },
+      "post_id": "2135774433042456928",
+      "post_url": "https://x.com/EnvolDev/status/2135774433042456928",
+      "post_date": "2026-12-23T16:28:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135615001792827392/img/EkqG5J9f6vfo3Rwo.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    }
+  ]
+}
