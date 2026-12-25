@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-25",
+  "title": "Tidetown, GTA in Dubai, 3D Singapore, and a 100-year oak tree in code",
+  "intro": "Christmas Day drop: Claude 3D Builds is closing in on 3M views and CATS vs DOGS more than doubled overnight, while builders dropped a procedural sea-city toy, a 10.8 MB single-file GTA in Dubai, a 3D map of central Singapore, a 100-year oak tree animation in pure code, and festive Christmas micro-interactions.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Claude 3D Builds: Winged Unicorn Mechanical Toy",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Still the biggest Claude build on X, adding +323K views overnight as it nears 3M. Describe a mechanical toy, test the gear motion in a live physics sim, then print or build it yourself.",
+      "stats": {
+        "likes": 22491,
+        "views": 2893301,
+        "reposts": 1448,
+        "views_delta_24h": 323874
+      },
+      "post_id": "2135497794446372898",
+      "post_url": "https://x.com/claudeai/status/2135497794446372898",
+      "post_date": "2026-12-22T22:08:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude 3D Builds",
+      "from_hamza": "liked"
+    },
+    {
+      "rank": 2,
+      "title": "CATS vs DOGS: 3D Browser FPS",
+      "creator": {
+        "handle": "FaZeBloo",
+        "name": "Bloo"
+      },
+      "why": "More than doubled its views overnight (+279K in 24h). Vibe-coded with @0xRishi in under a day using Opus 5.6: a full playable 3D first-person shooter where cats battle dogs right in your browser.",
+      "stats": {
+        "likes": 906,
+        "views": 494911,
+        "reposts": 47,
+        "views_delta_24h": 279718
+      },
+      "post_id": "2135498412682363140",
+      "post_url": "https://x.com/FaZeBloo/status/2135498412682363140",
+      "post_date": "2026-12-22T22:11:11.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135497986692038656/img/0iPXeWBqx2aVMkdw.jpg",
+      "has_media": true,
+      "category": "Games",
+      "artifact_url": "https://opengame.io/@bloo/cats-vs-dogs",
+      "artifact_label": "Play in browser",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Tidetown: Procedural Sea City Toy",
+      "creator": {
+        "handle": "chirovisuals",
+        "name": "Chiro Visuals"
+      },
+      "why": "Pick any capital on Earth and watch it build itself on the sea. Click to drop a house or hold to grow a tower across 21 architectural styles, all generated in real time with Three.js code and zero premade models.",
+      "stats": {
+        "likes": 324,
+        "views": 13861,
+        "reposts": 33
+      },
+      "post_id": "2136167495530840419",
+      "post_url": "https://x.com/chirovisuals/status/2136167495530840419",
+      "post_date": "2026-12-24T18:29:53.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136167058861658112/img/PKQecUveyfqQaj9-.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Multi-Agent Claude Code Workspace UI",
+      "creator": {
+        "handle": "NoahUXUI",
+        "name": "Noah Hadley"
+      },
+      "why": "A local React workspace built with Claude Code to run on top of Claude Code. Give each agent a role (designer, developer, writer), drag them into a grid, dispatch tasks, and watch a live prototype update as they work.",
+      "stats": {
+        "likes": 409,
+        "views": 31787,
+        "reposts": 17
+      },
+      "post_id": "2135837263661781406",
+      "post_url": "https://x.com/NoahUXUI/status/2135837263661781406",
+      "post_date": "2026-12-23T20:37:40.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135833323113168896/img/nCDVqawzyisxg7ew.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Single-Prompt 3D Animation Pipeline in Blender",
+      "creator": {
+        "handle": "higgsfield_ai",
+        "name": "Higgsfield AI"
+      },
+      "why": "Opus 5.6 running an entire 3D animation pipeline from natural language: generates assets via Higgsfield MCP, assembles environments in Blender, simulates physics, and directs camera moves and rendering.",
+      "stats": {
+        "likes": 230,
+        "views": 18921,
+        "reposts": 118
+      },
+      "post_id": "2135886720080187459",
+      "post_url": "https://x.com/higgsfield_ai/status/2135886720080187459",
+      "post_date": "2026-12-23T23:54:11.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135886488139091968/img/DNxirc11iTkHlmdg.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "GTA in Dubai (Single 10.8 MB HTML File)",
+      "creator": {
+        "handle": "interbankguy",
+        "name": "Mike"
+      },
+      "why": "Built in about 2 hours with Claude Code, Three.js, and Blender. Drive around Downtown Dubai with 367 pedestrians, 92 vehicles, driving physics, a working GPS, and real-time reflections in one HTML file.",
+      "stats": {
+        "likes": 88,
+        "views": 14667,
+        "reposts": 4
+      },
+      "post_id": "2135828353429185001",
+      "post_url": "https://x.com/interbankguy/status/2135828353429185001",
+      "post_date": "2026-12-23T20:02:15.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135823835165306880/img/4vs6ymRzO67iPSzX.jpg",
+      "has_media": true,
+      "category": "Games",
+      "artifact_url": "https://mike201ai.github.io/gta-dubai/",
+      "artifact_label": "Play in browser",
+      "repo_url": "https://github.com/mike201ai/gta-dubai",
+      "model": "Claude Code",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Central Singapore in 3D",
+      "creator": {
+        "handle": "chazrt",
+        "name": "Roy Tan"
+      },
+      "why": "Interactive 3D map of central Singapore built with Opus 5.6, Claude Code, Three.js, OpenStreetMap, and Blender. Ride through Chinatown, sit on the top deck of a bus, or fly over Marina Bay at night with notes on 34 landmarks.",
+      "stats": {
+        "likes": 119,
+        "views": 4998,
+        "reposts": 15
+      },
+      "post_id": "2136128702014709837",
+      "post_url": "https://x.com/chazrt/status/2136128702014709837",
+      "post_date": "2026-12-24T15:55:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136128528106352640/img/riXXfCrR_Sk5735i.jpg",
+      "has_media": true,
+      "category": "Maps",
+      "artifact_url": "https://sg3d.chazrt.com/",
+      "artifact_label": "Explore in 3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "100-Year Lifespan of an Oak Tree in Pure Code",
+      "creator": {
+        "handle": "Lionieio",
+        "name": "lionie"
+      },
+      "why": "One prompt in Opus 5.6 and Claude Code: watch a single acorn grow through a century of summers, storms, and snow in a 40-second animation, built entirely in code with no AI video generator.",
+      "stats": {
+        "likes": 129,
+        "views": 3919,
+        "reposts": 41
+      },
+      "post_id": "2136182434861559911",
+      "post_url": "https://x.com/Lionieio/status/2136182434861559911",
+      "post_date": "2026-12-24T19:29:15.000Z",
+      "image": "https://pbs.twimg.com/media/HaU-mFmXwAAGLSD.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "prompt": "show me a 100-year lifespan of an oak tree",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "Festive Christmas UI Micro-Interactions",
+      "creator": {
+        "handle": "moguzbulbul",
+        "name": "Oguz B"
+      },
+      "why": "Holiday micro-interactions you can drop into your product, shared as both an interactive Claude Artifact and an open GitHub repo.",
+      "stats": {
+        "likes": 75,
+        "views": 1820,
+        "reposts": 2
+      },
+      "post_id": "2136168677334741416",
+      "post_url": "https://x.com/moguzbulbul/status/2136168677334741416",
+      "post_date": "2026-12-24T18:34:35.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136168608694755328/img/RVLNEscMozRJtwEq.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "artifact_url": "https://copytaste.ai/festive/",
+      "artifact_label": "Try festive demos",
+      "model": "Claude Artifact",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "Maldives Seaplane Flight Sim Artifact",
+      "creator": {
+        "handle": "afxal",
+        "name": "apo"
+      },
+      "why": "A public Claude Artifact where you fly seaplanes across the Maldives. Started from one prompt, then Opus 5.6 kept building for ~16 hours to wire up satellite imagery, flight physics, and 154 test-flown routes.",
+      "stats": {
+        "likes": 59,
+        "views": 5146,
+        "reposts": 11
+      },
+      "post_id": "2136071182688637313",
+      "post_url": "https://x.com/afxal/status/2136071182688637313",
+      "post_date": "2026-12-24T12:07:10.000Z",
+      "has_media": false,
+      "category": "Games",
+      "artifact_url": "https://claude.ai/artifact/UaquSYTQNTPUAuxMw35o8W",
+      "artifact_label": "Play artifact",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    }
+  ]
+}
