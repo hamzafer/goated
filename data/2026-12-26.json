@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-26",
+  "title": "Downhill SF skateboarding, Namma Rails metro sim, a Ghost of Tsushima browser game, and a 3D resume city",
+  "intro": "Boxing Day drop: Opus 5.6 builders went wild with a playable Three.js and WebGPU skateboarding game (550K views), a Bengaluru metro train sim built with Claude 3D Builds, a one-shot audio-driven video, a Ghost of Tsushima style browser game, a spider lily 3D sword, and an interactive 3D resume city artifact, while Tidetown more than doubled overnight.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Claude 3D Builds: Winged Unicorn Mechanical Toy",
+      "creator": {
+        "handle": "claudeai",
+        "name": "Claude"
+      },
+      "why": "Still the biggest Claude build on X, adding +54K views overnight as it approaches 3M. Describe a mechanical toy, test the gear motion in a live physics sim, then print or build it yourself.",
+      "stats": {
+        "likes": 22645,
+        "views": 2947408,
+        "reposts": 1466,
+        "views_delta_24h": 54107
+      },
+      "post_id": "2135497794446372898",
+      "post_url": "https://x.com/claudeai/status/2135497794446372898",
+      "post_date": "2026-12-22T22:08:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude 3D Builds",
+      "from_hamza": "liked"
+    },
+    {
+      "rank": 2,
+      "title": "Downhill SF: Playable 3D Skateboarding Game",
+      "creator": {
+        "handle": "higgsfield_ai",
+        "name": "Higgsfield AI 🧩"
+      },
+      "why": "A playable 3D skateboarding game running right in the browser with Three.js and WebGPU. Claude Opus 5.6 wrote the game logic, movement physics, and trick system while Higgsfield MCP handled characters and world assets.",
+      "stats": {
+        "likes": 2830,
+        "views": 550035,
+        "reposts": 402
+      },
+      "post_id": "2136478641848463818",
+      "post_url": "https://x.com/higgsfield_ai/status/2136478641848463818",
+      "post_date": "2026-12-25T15:06:16.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136477077704454144/img/bZio6xpBwXuIEfhh.jpg",
+      "has_media": true,
+      "category": "Games",
+      "artifact_url": "https://downhill-sf.pages.dev",
+      "artifact_label": "Play Downhill SF",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Audio-Driven Video One-Shot",
+      "creator": {
+        "handle": "Entrepenulian",
+        "name": "Julian"
+      },
+      "why": "Handed Claude Opus 5.6 an audio track on high effort and asked it to generate a synced video in one shot. Took 15 minutes and blew past 57K views.",
+      "stats": {
+        "likes": 1187,
+        "views": 57953,
+        "reposts": 21
+      },
+      "post_id": "2136330281238011910",
+      "post_url": "https://x.com/Entrepenulian/status/2136330281238011910",
+      "post_date": "2026-12-25T05:16:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136329874445074432/img/SJJ7HO65piaGx0aJ.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Tidetown: Procedural Sea City Toy",
+      "creator": {
+        "handle": "chirovisuals",
+        "name": "Chiro Visuals"
+      },
+      "why": "More than doubled its likes overnight (+24K views) as people keep discovering this cozy procedural sea-city builder built with Claude.",
+      "stats": {
+        "likes": 841,
+        "views": 37900,
+        "reposts": 86,
+        "views_delta_24h": 24039
+      },
+      "post_id": "2136167495530840419",
+      "post_url": "https://x.com/chirovisuals/status/2136167495530840419",
+      "post_date": "2026-12-24T18:29:53.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136167058861658112/img/PKQecUveyfqQaj9-.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Namma Rails: Bengaluru Metro Train Simulator",
+      "creator": {
+        "handle": "rajhraval",
+        "name": "Raj Raval"
+      },
+      "why": "A 3D train simulator inspired by Bengaluru's Namma Metro, built by combining Claude Opus 5.6 with Claude 3D Builds.",
+      "stats": {
+        "likes": 305,
+        "views": 19225,
+        "reposts": 22
+      },
+      "post_id": "2136355209177903323",
+      "post_url": "https://x.com/rajhraval/status/2136355209177903323",
+      "post_date": "2026-12-25T06:55:48.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136351569486675969/img/JBotTLlxyUY1WFXe.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6 + Claude 3D Builds",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "Spider Lily Sword (One-Shot 3D Weapon)",
+      "creator": {
+        "handle": "Kyzegs",
+        "name": "Kyzegs"
+      },
+      "why": "One-shotted a detailed spider lily 3D sword using Claude Opus 5.6 and a custom skill from @dottermon, then followed up with anime-inspired blades in the thread.",
+      "stats": {
+        "likes": 227,
+        "views": 6303,
+        "reposts": 14
+      },
+      "post_id": "2136529407762378959",
+      "post_url": "https://x.com/Kyzegs/status/2136529407762378959",
+      "post_date": "2026-12-25T18:28:00.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136529067478286336/img/zrrZYPrU4OsPnrll.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Ghost of Tsushima Style Browser Game",
+      "creator": {
+        "handle": "shanayayacodes",
+        "name": "Shanaya Verma"
+      },
+      "why": "One prompt and ~205M tokens to build a Ghost of Tsushima style action game in pure browser code with Claude Opus 5.6, no Unity or Unreal involved.",
+      "stats": {
+        "likes": 172,
+        "views": 12928,
+        "reposts": 8
+      },
+      "post_id": "2136424222851563532",
+      "post_url": "https://x.com/shanayayacodes/status/2136424222851563532",
+      "post_date": "2026-12-25T11:30:02.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136185743294988288/img/9wCyNyEaUkCoVdog.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Folding Light Launch Video One-Shot",
+      "creator": {
+        "handle": "itsmeekaran",
+        "name": "Karan"
+      },
+      "why": "Tested how closely Claude Opus 5.6 could recreate a crisp motion-graphics product promo in a single shot using the Folding Light template.",
+      "stats": {
+        "likes": 156,
+        "views": 7191,
+        "reposts": 5
+      },
+      "post_id": "2136459803446931532",
+      "post_url": "https://x.com/itsmeekaran/status/2136459803446931532",
+      "post_date": "2026-12-25T13:51:25.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136459478031851520/img/z0iOnt6gREAQPDN3.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "Maldives Seaplane Game Trailer (Shot on Claude Artifact)",
+      "creator": {
+        "handle": "afxal",
+        "name": "apo"
+      },
+      "why": "Follow-up trailer for the Maldives seaplane flight sim, flying through Hulhumale and sideways down Majeedhee Magu, shot right inside the Claude artifact with a Konami code red plane easter egg.",
+      "stats": {
+        "likes": 87,
+        "views": 5845,
+        "reposts": 13
+      },
+      "post_id": "2136458233837474017",
+      "post_url": "https://x.com/afxal/status/2136458233837474017",
+      "post_date": "2026-12-25T13:45:11.000Z",
+      "image": "https://pbs.twimg.com/media/HaY5YhRXIAAGdUB.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Artifact",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "3D Resume City Artifact",
+      "creator": {
+        "handle": "ice_bearcute",
+        "name": "icey"
+      },
+      "why": "Asked Claude Opus 5.6 to turn a plain resume into an interactive 3D city where every word on the page becomes a building, complete with a night mode and a live artifact link.",
+      "stats": {
+        "likes": 15,
+        "views": 140,
+        "reposts": 1
+      },
+      "post_id": "2136689827756298242",
+      "post_url": "https://x.com/ice_bearcute/status/2136689827756298242",
+      "post_date": "2026-12-26T05:05:27.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136689703378366464/img/sI2oyFkvA0ekysdi.jpg",
+      "has_media": true,
+      "category": "3D",
+      "artifact_url": "https://claude.ai/artifact/NWHyuBt37wuqdhSuNS5bQs",
+      "artifact_label": "Explore 3D Resume City",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    }
+  ]
+}
