@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-27",
+  "title": "Downhill SF keeps climbing, a just-walk Unreal game, Goddess Port, and Baku built 1:1",
+  "intro": "Quieter Sunday drop: Downhill SF blew past 1.2M views, Opus 5.6 builders shipped a realistic walking game, a 7 minute Roblox build, a giant walkable city in Unreal, a Marvel portals remake, and a 1:1 Baku you can explore in your browser, plus a sweet Claude artifact that gets kids to make their bed.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Downhill SF: Playable 3D Skateboarding Game",
+      "creator": {
+        "handle": "higgsfield_ai",
+        "name": "Higgsfield AI 🧩"
+      },
+      "why": "Still the hottest Claude game on X. Opus 5.6 handled the game logic, physics and tricks, and it runs in the browser with Three.js and WebGPU. Views more than doubled overnight.",
+      "stats": {
+        "likes": 4287,
+        "views": 1236294,
+        "reposts": 510,
+        "views_delta_24h": 686259
+      },
+      "post_id": "2136478641848463818",
+      "post_url": "https://x.com/higgsfield_ai/status/2136478641848463818",
+      "post_date": "2026-12-25T15:06:16.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136477077704454144/img/bZio6xpBwXuIEfhh.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 2,
+      "title": "Just Walk: Realistic Unreal Walking Game",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "Asked Opus 5.6 for a realistic game where you just walk, and got a gorgeous Unreal build in about 15 hours. Looks straight out of a AAA trailer.",
+      "stats": {
+        "likes": 817,
+        "views": 46261,
+        "reposts": 41
+      },
+      "post_id": "2136837820169773061",
+      "post_url": "https://x.com/RezAIT00/status/2136837820169773061",
+      "post_date": "2026-12-26T14:53:31.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136837078033809408/img/P9GCHAUHP8vgwYaM.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "Roblox Build in 7 Minutes",
+      "creator": {
+        "handle": "minzutv",
+        "name": "Minzu"
+      },
+      "why": "Opus 5.6 put this Roblox build together in 7 minutes. Roblox devs in the replies are shook.",
+      "stats": {
+        "likes": 537,
+        "views": 40207,
+        "reposts": 18
+      },
+      "post_id": "2136850347817922803",
+      "post_url": "https://x.com/minzutv/status/2136850347817922803",
+      "post_date": "2026-12-26T15:43:18.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136849343688626176/img/n728fRbThKV5pR64.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 4,
+      "title": "Marvel Portals Scene Remade",
+      "creator": {
+        "handle": "zynQ6969",
+        "name": "zynQ"
+      },
+      "why": "Side by side with the original Endgame portals shot, the Opus 5.6 version goes hard on suit detail, the Wakanda army and portal light. Done in one evening.",
+      "stats": {
+        "likes": 434,
+        "views": 108398,
+        "reposts": 37
+      },
+      "post_id": "2136760283313963144",
+      "post_url": "https://x.com/zynQ6969/status/2136760283313963144",
+      "post_date": "2026-12-26T09:45:25.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136760235465322496/img/TnfBbM46w2oBqrdB.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 5,
+      "title": "One Minute Anime Animation",
+      "creator": {
+        "handle": "SHAIKCHOG",
+        "name": "shaik muneeb"
+      },
+      "why": "A slick stylized animation made in one minute with Opus 5.6, plus a free site of animation prompt ideas (ink wash samurai, cel anime, clay stop motion and more).",
+      "stats": {
+        "likes": 322,
+        "views": 38637,
+        "reposts": 17
+      },
+      "post_id": "2136748424003477911",
+      "post_url": "https://x.com/SHAIKCHOG/status/2136748424003477911",
+      "post_date": "2026-12-26T08:58:17.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136747189057839104/img/HY6N-IF_IxBD5umJ.jpg",
+      "has_media": true,
+      "artifact_url": "https://muneeb-animation-prompts-shaikchog.deed.page/",
+      "artifact_label": "Animation ideas site"
+    },
+    {
+      "rank": 6,
+      "title": "Goddess Port: Walkable Giant City",
+      "creator": {
+        "handle": "daimajinart",
+        "name": "Daimajin大魔神"
+      },
+      "why": "In-game footage of a huge walkable city built with Claude in Unreal, with a goddess 100 times taller than the player. The whole city is 35 km end to end.",
+      "stats": {
+        "likes": 318,
+        "views": 11897,
+        "reposts": 12
+      },
+      "post_id": "2136942892249649387",
+      "post_url": "https://x.com/daimajinart/status/2136942892249649387",
+      "post_date": "2026-12-26T21:51:02.000Z",
+      "category": "Games",
+      "model": "Claude",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136942015053012994/img/Wc0dZ7ZzHFvcV_KM.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 7,
+      "title": "Chidambaram Nataraja Temple in 3D",
+      "creator": {
+        "handle": "anenth",
+        "name": "Anenth Guru"
+      },
+      "why": "A personal, super detailed Blender recreation of the temple's West Tower, built with help from Claude Opus 5.6 and Claude Code. Part 1 of a series.",
+      "stats": {
+        "likes": 172,
+        "views": 5221,
+        "reposts": 23
+      },
+      "post_id": "2136847236449591681",
+      "post_url": "https://x.com/anenth/status/2136847236449591681",
+      "post_date": "2026-12-26T15:30:56.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HaebO21bMAET7jE.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 8,
+      "title": "Buck: A Bank Where Every Dot Is a Dollar",
+      "creator": {
+        "handle": "SatelliteDes",
+        "name": "Robert"
+      },
+      "why": "A bank app redesign where every dot is one dollar. Ask if you can afford Lisbon and 2,466 dots turn into a plane. Made with Opus 5.6.",
+      "stats": {
+        "likes": 146,
+        "views": 8649,
+        "reposts": 7
+      },
+      "post_id": "2136845014093467744",
+      "post_url": "https://x.com/SatelliteDes/status/2136845014093467744",
+      "post_date": "2026-12-26T15:22:06.000Z",
+      "category": "Apps",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136844821142650880/img/2te0ZeqKcor6mbyR.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 9,
+      "title": "Make Your Bed Pet Rewards Artifact",
+      "creator": {
+        "handle": "petergyang",
+        "name": "Peter Yang"
+      },
+      "why": "A Claude artifact that gets kids making their bed: pick a pet, finish tasks, earn points for real rewards, all configured behind a parent PIN. You can clone it.",
+      "stats": {
+        "likes": 80,
+        "views": 11044,
+        "reposts": 5
+      },
+      "post_id": "2136839739886154153",
+      "post_url": "https://x.com/petergyang/status/2136839739886154153",
+      "post_date": "2026-12-26T15:01:09.000Z",
+      "category": "Apps",
+      "model": "Claude",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136839705845186560/img/da6cZRCrNR0ZlBKd.jpg",
+      "has_media": true,
+      "artifact_url": "https://claude.ai/artifact/6wkPhGE6Wdxe6sEvGz7tYd",
+      "artifact_label": "Try the artifact"
+    },
+    {
+      "rank": 10,
+      "title": "Baku 1:1 in the Browser",
+      "creator": {
+        "handle": "sopersone",
+        "name": "sopersone"
+      },
+      "why": "393 Opus 5.6 agents built the real Baku at 1:1 in a browser over 3 days: 562,110 buildings and 14,841 km of roads. You can explore it live.",
+      "stats": {
+        "likes": 55,
+        "views": 3025,
+        "reposts": 1
+      },
+      "post_id": "2136851796266274957",
+      "post_url": "https://x.com/sopersone/status/2136851796266274957",
+      "post_date": "2026-12-26T15:49:03.000Z",
+      "category": "Maps",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136851741459234816/img/rqqnDi8-G7hfT8pU.jpg",
+      "has_media": true,
+      "artifact_url": "https://absheron.pages.dev/",
+      "artifact_label": "Explore the city"
+    }
+  ]
+}
