@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-28",
+  "title": "Opus rebuilds the Harry Potter wall, a browser flight sim, and Hamburg in 3D",
+  "intro": "Sunday night builds: Opus 5.6 remade the Diagon Alley wall brick by brick in Blender, shipped a flight sim you can fly in the browser, and turned Hamburg into a walkable 3D city. Downhill SF keeps climbing past 1.3M views, plus Rome built twice and an AR paddling game.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Harry Potter Wall, Rebuilt by Opus",
+      "creator": {
+        "handle": "Cranefomo",
+        "name": "Crane"
+      },
+      "why": "Opus 5.6 rebuilt the Diagon Alley brick wall opening in Blender as one shot with no cuts, 707 moving bricks from about 970 lines of Python, and even the sound is code. Side by side with the 2001 film and the new series.",
+      "stats": {
+        "likes": 368,
+        "views": 201826,
+        "reposts": 22
+      },
+      "post_id": "2137263944741822690",
+      "post_url": "https://x.com/Cranefomo/status/2137263944741822690",
+      "post_date": "2026-12-27T19:06:47.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137262683011342336/img/R4SgybFuqoDKw0mW.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "from_hamza": null,
+      "model": "Claude Opus 5.6",
+      "note": "Creator says it fit in his Max plan (about $25 at API prices), used no stock models or textures, and rendered 396 frames in around 100 minutes on an RTX 5060 Ti."
+    },
+    {
+      "rank": 2,
+      "title": "Browser Flight Simulator",
+      "creator": {
+        "handle": "themarkvasilyev",
+        "name": "Mark Vasilyev"
+      },
+      "why": "A full flight sim in the browser with custom physics and real aircraft systems and controls, built by Opus 5.6. And you can fly it right now.",
+      "stats": {
+        "likes": 361,
+        "views": 29288,
+        "reposts": 37
+      },
+      "post_id": "2137245136199299261",
+      "post_url": "https://x.com/themarkvasilyev/status/2137245136199299261",
+      "post_date": "2026-12-27T17:52:03.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137244995568447491/img/wVZQu7pV4d3MPyzO.jpg",
+      "has_media": true,
+      "category": "Games",
+      "from_hamza": null,
+      "model": "Claude Opus 5.6",
+      "artifact_url": "https://flight-simulator-game.antonmos25.workers.dev/",
+      "artifact_label": "Fly it"
+    },
+    {
+      "rank": 3,
+      "title": "Downhill SF: Playable 3D Skateboarding Game",
+      "creator": {
+        "handle": "higgsfield_ai",
+        "name": "Higgsfield AI 🧩"
+      },
+      "why": "Still the biggest Claude game on the timeline. The playable skate game keeps stacking views, now past 1.3M.",
+      "stats": {
+        "likes": 4512,
+        "views": 1340075,
+        "reposts": 525,
+        "views_delta_24h": 103781
+      },
+      "post_id": "2136478641848463818",
+      "post_url": "https://x.com/higgsfield_ai/status/2136478641848463818",
+      "post_date": "2026-12-25T15:06:16.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136477077704454144/img/bZio6xpBwXuIEfhh.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 4,
+      "title": "Hamburg in 3D, Walkable",
+      "creator": {
+        "handle": "vko930",
+        "name": "kirill"
+      },
+      "why": "A thousand plus photos and videos of Hamburg turned into a realistic 3D city you can walk, drive and fly through, picking the place, hour and weather. Built with Claude Opus 5.6 and runs live on Mac and iPad.",
+      "stats": {
+        "likes": 110,
+        "views": 8255,
+        "reposts": 6
+      },
+      "post_id": "2137168819160334432",
+      "post_url": "https://x.com/vko930/status/2137168819160334432",
+      "post_date": "2026-12-27T12:48:47.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137165219013009408/img/u8HutHA9g86QYpk0.jpg",
+      "has_media": true,
+      "category": "Maps",
+      "from_hamza": null,
+      "model": "Claude Opus 5.6"
+    },
+    {
+      "rank": 5,
+      "title": "38-0-0: Soccer Draft Phone Game",
+      "creator": {
+        "handle": "makefunai",
+        "name": "makedotfun"
+      },
+      "why": "Deniz Sancar says he can't code, yet Claude Code built his phone game where you draft a soccer team to go unbeaten. He says his apps have made over $100,000 since June.",
+      "stats": {
+        "likes": 360,
+        "views": 38710,
+        "reposts": 13
+      },
+      "post_id": "2137005203589406988",
+      "post_url": "https://x.com/makefunai/status/2137005203589406988",
+      "post_date": "2026-12-27T01:58:38.000Z",
+      "image": "https://pbs.twimg.com/media/Hagqpz4aQAAfDsG.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "Claude One Shot Game in 3 Hours",
+      "creator": {
+        "handle": "hiheiyun",
+        "name": "heiyun"
+      },
+      "why": "A game Claude one shot in about 3 hours, and the creator is betting it hits 67k concurrent players.",
+      "stats": {
+        "likes": 116,
+        "views": 16412,
+        "reposts": 0
+      },
+      "post_id": "2137059331929715001",
+      "post_url": "https://x.com/hiheiyun/status/2137059331929715001",
+      "post_date": "2026-12-27T05:33:44.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137059059706511360/img/oNvDpMmthFe2w14N.jpg",
+      "has_media": true,
+      "category": "Games",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "Just Walk: Realistic Unreal Walking Game",
+      "creator": {
+        "handle": "RezAIT00",
+        "name": "Rez"
+      },
+      "why": "The realistic Unreal walking game built with Opus 5.6 keeps climbing, now over 1.2K likes.",
+      "stats": {
+        "likes": 1255,
+        "views": 82379,
+        "reposts": 70,
+        "views_delta_24h": 36118
+      },
+      "post_id": "2136837820169773061",
+      "post_url": "https://x.com/RezAIT00/status/2136837820169773061",
+      "post_date": "2026-12-26T14:53:31.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136837078033809408/img/P9GCHAUHP8vgwYaM.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 8,
+      "title": "Ancient Rome, Fable vs Opus",
+      "creator": {
+        "handle": "RoundtableSpace",
+        "name": "0xMarioNawfal"
+      },
+      "why": "Fable 5.2 and Opus 5.6 each built ancient Rome from the same brief, and you can walk both in the browser from the Colosseum to the Pantheon. One cost $2,623, the other $310.",
+      "stats": {
+        "likes": 87,
+        "views": 10775,
+        "reposts": 3
+      },
+      "post_id": "2137155359118647751",
+      "post_url": "https://x.com/RoundtableSpace/status/2137155359118647751",
+      "post_date": "2026-12-27T11:55:18.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135868620278214656/img/Z3Hppan50f6PO7rS.jpg",
+      "has_media": true,
+      "category": "Maps",
+      "from_hamza": null
+    },
+    {
+      "rank": 9,
+      "title": "David Fowler's Claude Artifact",
+      "creator": {
+        "handle": "davidfowl",
+        "name": "David Fowler"
+      },
+      "why": "David Fowler shared a Claude artifact you can open and play with straight from the post.",
+      "stats": {
+        "likes": 94,
+        "views": 7748,
+        "reposts": 6
+      },
+      "post_id": "2137321591671492749",
+      "post_url": "https://x.com/davidfowl/status/2137321591671492749",
+      "post_date": "2026-12-27T22:55:51.000Z",
+      "has_media": false,
+      "category": "Apps",
+      "from_hamza": null,
+      "artifact_url": "https://claude.ai/artifact/R5BgEcL9h8urJY9645WEm3",
+      "artifact_label": "Open artifact"
+    },
+    {
+      "rank": 10,
+      "title": "AR Paddling Down the Nile",
+      "creator": {
+        "handle": "menrva33",
+        "name": "Marco"
+      },
+      "why": "A free AR sports game built with Opus 5.6 where your body is the controller: paddle 5,000 km of the Nile or 450 km of the Grand Canyon on real maps, up to 120 fps.",
+      "stats": {
+        "likes": 26,
+        "views": 1745,
+        "reposts": 4
+      },
+      "post_id": "2137215528506667173",
+      "post_url": "https://x.com/menrva33/status/2137215528506667173",
+      "post_date": "2026-12-27T15:54:24.000Z",
+      "image": "https://pbs.twimg.com/media/Hajp9cvXAAAa0eX.jpg",
+      "has_media": true,
+      "category": "Games",
+      "from_hamza": null,
+      "model": "Claude Opus 5.6"
+    }
+  ]
+}
