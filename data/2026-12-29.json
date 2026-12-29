@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-29",
+  "title": "Opus plays soccer, flies jets, and rebuilds Rome on a map",
+  "intro": "Monday builds: Opus 5.6 made a hyperrealistic soccer game that runs in the browser and blew past 900K views, plus a fighter jet game, a helicopter rotor explainer, a Roman Empire density map and a Claude Code game that is actually selling on Steam. The Harry Potter wall is still exploding.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Hyperrealistic Browser Soccer Game",
+      "creator": {
+        "handle": "Leo_Elory",
+        "name": "Leo"
+      },
+      "why": "Opus 5.6 built a broadcast-looking soccer match with a packed stadium that runs fully in the browser, in about 6 hours. Over 900K views and climbing fast.",
+      "stats": {
+        "likes": 2238,
+        "views": 902485,
+        "reposts": 118
+      },
+      "post_id": "2137296789736935736",
+      "post_url": "https://x.com/Leo_Elory/status/2137296789736935736",
+      "post_date": "2026-12-27T21:17:18.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137296467916107776/img/6nmBBcCe8IWt8M5N.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 2,
+      "title": "Harry Potter Wall, Rebuilt by Opus",
+      "creator": {
+        "handle": "Cranefomo",
+        "name": "Crane"
+      },
+      "why": "Opus coded the Diagon Alley brick wall in Blender with 707 moving bricks and code-made sound, all for under $1. Views nearly quadrupled overnight.",
+      "stats": {
+        "likes": 988,
+        "views": 796066,
+        "reposts": 59,
+        "views_delta_24h": 594240
+      },
+      "post_id": "2137263944741822690",
+      "post_url": "https://x.com/Cranefomo/status/2137263944741822690",
+      "post_date": "2026-12-27T19:06:47.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137262683011342336/img/R4SgybFuqoDKw0mW.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "Browser Flight Simulator",
+      "creator": {
+        "handle": "themarkvasilyev",
+        "name": "Mark Vasilyev"
+      },
+      "why": "Custom physics and real aircraft systems, built by Opus and playable right in your browser. Still pulling bookmarks a day later.",
+      "stats": {
+        "likes": 645,
+        "views": 53229,
+        "reposts": 62,
+        "views_delta_24h": 23941
+      },
+      "post_id": "2137245136199299261",
+      "post_url": "https://x.com/themarkvasilyev/status/2137245136199299261",
+      "post_date": "2026-12-27T17:52:03.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137244995568447491/img/wVZQu7pV4d3MPyzO.jpg",
+      "has_media": true,
+      "artifact_url": "https://flight-simulator-game.antonmos25.workers.dev/",
+      "artifact_label": "Play it"
+    },
+    {
+      "rank": 4,
+      "title": "AAA Fighter Jet Game",
+      "creator": {
+        "handle": "Lionieio",
+        "name": "lionie爱"
+      },
+      "why": "Opus 5.6 plus three.js and Blender turned into a slick jet combat game, and the creator shared the whole workflow.",
+      "stats": {
+        "likes": 436,
+        "views": 48919,
+        "reposts": 128
+      },
+      "post_id": "2137410215993582000",
+      "post_url": "https://x.com/Lionieio/status/2137410215993582000",
+      "post_date": "2026-12-28T04:48:01.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HambQZZWYAAjMuj.jpg",
+      "has_media": true,
+      "artifact_url": "https://stormfront-prompt.onrender.com/",
+      "artifact_label": "Workflow"
+    },
+    {
+      "rank": 5,
+      "title": "Snow Pouring Over a Mountain",
+      "creator": {
+        "handle": "dfeinition",
+        "name": "Dan Fein"
+      },
+      "why": "Part 31 of Dan's little world sims: a real time avalanche of snow spilling over huge peaks, made with Opus 5.6.",
+      "stats": {
+        "likes": 546,
+        "views": 17301,
+        "reposts": 22
+      },
+      "post_id": "2136922627210100866",
+      "post_url": "https://x.com/dfeinition/status/2136922627210100866",
+      "post_date": "2026-12-26T20:30:31.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136922485610196992/img/Q7Ux1MptbuDvK4qT.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 6,
+      "title": "Interactive Helicopter Rotor Explainer",
+      "creator": {
+        "handle": "exploraX_",
+        "name": "m0h"
+      },
+      "why": "A 3D explainer of how rotor blades work, from a single prompt plus an agentic skill. This is how textbooks should look.",
+      "stats": {
+        "likes": 167,
+        "views": 6340,
+        "reposts": 15
+      },
+      "post_id": "2137590730264637442",
+      "post_url": "https://x.com/exploraX_/status/2137590730264637442",
+      "post_date": "2026-12-28T16:45:19.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137589541099773952/img/DTPY9qklW3QwQghT.jpg",
+      "has_media": true,
+      "note": "The creator says the skill is open-sourced in the replies."
+    },
+    {
+      "rank": 7,
+      "title": "Roman Empire Density Map",
+      "creator": {
+        "handle": "Euthenos_",
+        "name": "Euthenos ♉︎"
+      },
+      "why": "Population density, cities, colonies, roads and sea routes of Rome from 100 BCE to 500 CE, made entirely with Opus 5.6.",
+      "stats": {
+        "likes": 169,
+        "views": 6797,
+        "reposts": 18
+      },
+      "post_id": "2137686501341163930",
+      "post_url": "https://x.com/Euthenos_/status/2137686501341163930",
+      "post_date": "2026-12-28T23:05:52.000Z",
+      "category": "Maps",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HaqWhylXoAA2KW1.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 8,
+      "title": "Judge SIM on Steam",
+      "creator": {
+        "handle": "makefunai",
+        "name": "makedotfun"
+      },
+      "why": "Sunsix Studios shipped a courtroom game on Steam with Claude Code writing all of its roughly 42,000 lines. It made $7,252 gross by Nov 26.",
+      "stats": {
+        "likes": 182,
+        "views": 5806,
+        "reposts": 8
+      },
+      "post_id": "2137645462320742699",
+      "post_url": "https://x.com/makefunai/status/2137645462320742699",
+      "post_date": "2026-12-28T20:22:48.000Z",
+      "category": "Games",
+      "model": "Claude Code",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HapxB1_XgAA8flW.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 9,
+      "title": "Hamburg in 3D, Walkable",
+      "creator": {
+        "handle": "vko930",
+        "name": "kirill"
+      },
+      "why": "Over a thousand photos turned into the whole city in 3D. Pick the place, hour and weather, then walk, drive or fly.",
+      "stats": {
+        "likes": 161,
+        "views": 15661,
+        "reposts": 8,
+        "views_delta_24h": 7406
+      },
+      "post_id": "2137168819160334432",
+      "post_url": "https://x.com/vko930/status/2137168819160334432",
+      "post_date": "2026-12-27T12:48:47.000Z",
+      "category": "Maps",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137165219013009408/img/u8HutHA9g86QYpk0.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 10,
+      "title": "Space Fleet Battles in the Browser",
+      "creator": {
+        "handle": "RoySherfan",
+        "name": "Roy Sherfan"
+      },
+      "why": "A Supreme Commander style space fleet game made with Opus 5.6 that runs in the browser, and you can take over ships by hand.",
+      "stats": {
+        "likes": 70,
+        "views": 3992,
+        "reposts": 7
+      },
+      "post_id": "2137437735984234976",
+      "post_url": "https://x.com/RoySherfan/status/2137437735984234976",
+      "post_date": "2026-12-28T06:37:22.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137437102132613120/img/mzb9fgzBYPN6gdJf.jpg",
+      "has_media": true
+    }
+  ]
+}
