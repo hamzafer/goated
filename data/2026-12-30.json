@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-30",
+  "title": "Opus falls into a black hole",
+  "intro": "Tuesday builds: Opus 5.6 simulated falling into a black hole with 150 billion light rays and hit 2.4M views, plus a one-shot War Thunder in a browser tab, a coastal racer, and a driving game through Ahmedabad. The soccer game and Harry Potter wall are both closing in on a million views.",
+  "picks": [
+    {
+      "title": "Falling Into a Black Hole, Simulated",
+      "creator": {
+        "handle": "ElitzaVasileva"
+      },
+      "why": "Opus 5.6 wrote about 1,300 lines of code that trace 150 billion light rays so you can watch yourself fall past the event horizon. No AI video, just physics on a laptop. 2.4M views.",
+      "stats": {
+        "likes": 3330,
+        "views": 2446596,
+        "reposts": 290
+      },
+      "post_id": "2137211268159213770",
+      "post_url": "https://x.com/ElitzaVasileva/status/2137211268159213770",
+      "post_date": "2026-12-27T15:37:28.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137211053515612160/img/uNI8JZn1lmjB4f4m.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "note": "Took 5.5 hours of work. Turn the sound on, you get 28.7 seconds once you cross the horizon.",
+      "rank": 1
+    },
+    {
+      "rank": 2,
+      "title": "Hyperrealistic Browser Soccer Game",
+      "creator": {
+        "handle": "Leo_Elory",
+        "name": "Leo"
+      },
+      "why": "Opus 5.6 built a broadcast-looking soccer match with a packed stadium that runs fully in the browser, in about 6 hours. Closing in on 1M views.",
+      "stats": {
+        "likes": 2271,
+        "views": 980267,
+        "reposts": 118,
+        "views_delta_24h": 77782
+      },
+      "post_id": "2137296789736935736",
+      "post_url": "https://x.com/Leo_Elory/status/2137296789736935736",
+      "post_date": "2026-12-27T21:17:18.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137296467916107776/img/6nmBBcCe8IWt8M5N.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "Harry Potter Wall, Rebuilt by Opus",
+      "creator": {
+        "handle": "Cranefomo",
+        "name": "Crane"
+      },
+      "why": "Opus rebuilt the Harry Potter brick wall opening in Blender with 707 moving bricks and about 970 lines of Python, for under a dollar of electricity. Now pushing 960K views.",
+      "stats": {
+        "likes": 1150,
+        "views": 957412,
+        "reposts": 69,
+        "views_delta_24h": 161346
+      },
+      "post_id": "2137263944741822690",
+      "post_url": "https://x.com/Cranefomo/status/2137263944741822690",
+      "post_date": "2026-12-27T19:06:47.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137262683011342336/img/R4SgybFuqoDKw0mW.jpg",
+      "has_media": true
+    },
+    {
+      "title": "War Thunder, One-Shotted in a Browser Tab",
+      "creator": {
+        "handle": "MuratOzc",
+        "name": "Murat Özcan"
+      },
+      "why": "Fed up with War Thunder, he had Opus 5.6 one-shot his own tank game. Runs in a browser tab on PC or mobile, controller optional.",
+      "stats": {
+        "likes": 471,
+        "views": 60377,
+        "reposts": 38
+      },
+      "post_id": "2137660290263343510",
+      "post_url": "https://x.com/MuratOzc/status/2137660290263343510",
+      "post_date": "2026-12-28T21:21:43.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137660207115177984/img/AVk1DP4FiQcJCILK.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "artifact_url": "https://dpoint.muratozcan.me",
+      "artifact_label": "Play",
+      "rank": 4
+    },
+    {
+      "rank": 5,
+      "title": "Roman Empire Density Map",
+      "creator": {
+        "handle": "Euthenos_",
+        "name": "Euthenos ♉︎"
+      },
+      "why": "A gorgeous map of Rome's population density, cities, colonies, roads and sea routes from 100 BCE to 500 CE, made entirely with Opus 5.6. Views jumped about 5x since yesterday.",
+      "stats": {
+        "likes": 591,
+        "views": 33634,
+        "reposts": 54,
+        "views_delta_24h": 26837
+      },
+      "post_id": "2137686501341163930",
+      "post_url": "https://x.com/Euthenos_/status/2137686501341163930",
+      "post_date": "2026-12-28T23:05:52.000Z",
+      "category": "Maps",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HaqWhylXoAA2KW1.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 6,
+      "title": "Browser Flight Simulator",
+      "creator": {
+        "handle": "themarkvasilyev",
+        "name": "Mark Vasilyev"
+      },
+      "why": "Custom physics and real aircraft systems, built by Opus and playable right in your browser. Still pulling bookmarks a day later.",
+      "stats": {
+        "likes": 647,
+        "views": 54121,
+        "reposts": 62,
+        "views_delta_24h": 892
+      },
+      "post_id": "2137245136199299261",
+      "post_url": "https://x.com/themarkvasilyev/status/2137245136199299261",
+      "post_date": "2026-12-27T17:52:03.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137244995568447491/img/wVZQu7pV4d3MPyzO.jpg",
+      "has_media": true,
+      "artifact_url": "https://flight-simulator-game.antonmos25.workers.dev/",
+      "artifact_label": "Play it"
+    },
+    {
+      "rank": 7,
+      "title": "AAA Fighter Jet Game",
+      "creator": {
+        "handle": "Lionieio",
+        "name": "lionie爱"
+      },
+      "why": "Opus 5.6 plus three.js and Blender turned into a slick jet combat game, and the creator shared the whole workflow.",
+      "stats": {
+        "likes": 451,
+        "views": 50751,
+        "reposts": 129,
+        "views_delta_24h": 1832
+      },
+      "post_id": "2137410215993582000",
+      "post_url": "https://x.com/Lionieio/status/2137410215993582000",
+      "post_date": "2026-12-28T04:48:01.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/HambQZZWYAAjMuj.jpg",
+      "has_media": true,
+      "artifact_url": "https://stormfront-prompt.onrender.com/",
+      "artifact_label": "Workflow"
+    },
+    {
+      "title": "Apex Riviera Browser Racer",
+      "creator": {
+        "handle": "ektelligence",
+        "name": "Ekta"
+      },
+      "why": "Eleven hours with Opus 5.6 turned into a slick coastal racing game that is fully playable in the browser. Mobile racing games should be nervous.",
+      "stats": {
+        "likes": 232,
+        "views": 14255,
+        "reposts": 30
+      },
+      "post_id": "2137859660027990289",
+      "post_url": "https://x.com/ektelligence/status/2137859660027990289",
+      "post_date": "2026-12-29T10:33:57.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137859319442104320/img/PkMC_6i96ZR7CRSf.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "artifact_url": "https://apex-riviera.vercel.app/",
+      "artifact_label": "Play",
+      "rank": 8
+    },
+    {
+      "rank": 9,
+      "title": "Interactive Helicopter Rotor Explainer",
+      "creator": {
+        "handle": "exploraX_",
+        "name": "m0h"
+      },
+      "why": "A 3D explainer of how rotor blades work, from a single prompt plus an agentic skill. This is how textbooks should look.",
+      "stats": {
+        "likes": 369,
+        "views": 15337,
+        "reposts": 55,
+        "views_delta_24h": 8997
+      },
+      "post_id": "2137590730264637442",
+      "post_url": "https://x.com/exploraX_/status/2137590730264637442",
+      "post_date": "2026-12-28T16:45:19.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137589541099773952/img/DTPY9qklW3QwQghT.jpg",
+      "has_media": true,
+      "note": "The creator says the skill is open-sourced in the replies."
+    },
+    {
+      "title": "Ahmedabad Driving Game",
+      "creator": {
+        "handle": "SmitDudhat5",
+        "name": "Smit Dudhat"
+      },
+      "why": "Drive down SG Highway in a browser game built from real OpenStreetMap data, with traffic, autos, signals and monsoon rain. Built with Opus 5.6 and three.js.",
+      "stats": {
+        "likes": 102,
+        "views": 5498,
+        "reposts": 11
+      },
+      "post_id": "2137629424497684923",
+      "post_url": "https://x.com/SmitDudhat5/status/2137629424497684923",
+      "post_date": "2026-12-28T19:19:04.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137629311859675136/img/1lKRgrMGcgdObnwJ.jpg",
+      "has_media": true,
+      "category": "Maps",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "artifact_url": "https://ahmedabad-drive.vercel.app",
+      "artifact_label": "Play",
+      "rank": 10
+    }
+  ]
+}
