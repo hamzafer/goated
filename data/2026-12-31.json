@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-31",
+  "title": "Lost in space, on New Year's Eve",
+  "intro": "Last drop of 2026: Opus 5.6 coded what it looks like to lose your grip on the space station, the black hole sim blew past 6.8M views, and people kept shipping browser games, code-only films and a shrine island sculptor in raw WebGL 2.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Lost Grip on the Space Station",
+      "creator": {
+        "handle": "aryanlabde",
+        "name": "Aryan"
+      },
+      "why": "Opus 5.6 coded a sim of what happens when you let go of the ISS and just drift off. Pure nightmare fuel, and 130K people watched it.",
+      "stats": {
+        "likes": 318,
+        "views": 130455,
+        "reposts": 18
+      },
+      "post_id": "2138166289428607049",
+      "post_url": "https://x.com/aryanlabde/status/2138166289428607049",
+      "post_date": "2026-12-30T06:52:23.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137955699858550784/img/oYRCskyKSaTyg6aA.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 2,
+      "title": "Falling Into a Black Hole, Simulated",
+      "creator": {
+        "handle": "ElitzaVasileva",
+        "name": "Elitza Vasileva"
+      },
+      "why": "Still the hottest Claude build on X. Opus 5.6 traced 150 billion light rays in 1,300 lines of code, and it jumped past 6.8M views.",
+      "stats": {
+        "likes": 3658,
+        "views": 6817840,
+        "reposts": 320,
+        "views_delta_24h": 4371244
+      },
+      "post_id": "2137211268159213770",
+      "post_url": "https://x.com/ElitzaVasileva/status/2137211268159213770",
+      "post_date": "2026-12-27T15:37:28.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137211053515612160/img/uNI8JZn1lmjB4f4m.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "Shrine Island Sculptor in Raw WebGL 2",
+      "creator": {
+        "handle": "teddyaisi",
+        "name": "Teddy"
+      },
+      "why": "You sculpt little shrine islands right in the browser, with sound. Opus 5.6 wrote it on raw WebGL 2, not even Three.js.",
+      "stats": {
+        "likes": 322,
+        "views": 14563,
+        "reposts": 22
+      },
+      "post_id": "2138131155509776683",
+      "post_url": "https://x.com/teddyaisi/status/2138131155509776683",
+      "post_date": "2026-12-30T04:32:46.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138129667999821824/img/sKzF8UW7QFtN3r9V.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 4,
+      "title": "One-Shot Temple Run in the Browser",
+      "creator": {
+        "handle": "lucienapps",
+        "name": "Lucien"
+      },
+      "why": "A hyper realistic Temple Run style runner that Opus 5.6 one-shotted in about an hour. Runs fully in the browser.",
+      "stats": {
+        "likes": 74,
+        "views": 10983,
+        "reposts": 4
+      },
+      "post_id": "2138123135891218766",
+      "post_url": "https://x.com/lucienapps/status/2138123135891218766",
+      "post_date": "2026-12-30T04:00:54.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138122699268329472/img/XeBnprzAt4cgKwI8.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 5,
+      "title": "Life Before and After the Singularity",
+      "creator": {
+        "handle": "Haleeeemahh",
+        "name": "Haleemah"
+      },
+      "why": "A 62 second, one unbroken shot film that Opus 5.6 built entirely in code. 1,488 frames, no AI video, no downloaded models.",
+      "stats": {
+        "likes": 90,
+        "views": 4791,
+        "reposts": 9
+      },
+      "post_id": "2138254335570018522",
+      "post_url": "https://x.com/Haleeeemahh/status/2138254335570018522",
+      "post_date": "2026-12-30T12:42:15.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138254059844886528/img/Pm38n8TBSRgSl8hh.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 6,
+      "title": "A City Inside Someone's Eyes",
+      "creator": {
+        "handle": "blexy_cryptt",
+        "name": "blexy"
+      },
+      "why": "A trippy 3D piece where a whole city lives inside an eye, built with Three.js using only Claude Code and Opus 5.6.",
+      "stats": {
+        "likes": 63,
+        "views": 1247,
+        "reposts": 13
+      },
+      "post_id": "2138288583840592009",
+      "post_url": "https://x.com/blexy_cryptt/status/2138288583840592009",
+      "post_date": "2026-12-30T14:58:20.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138288432577130496/img/hiUTf68sYB4wLHxP.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 7,
+      "title": "Two Worlds Collide, a Blender Short",
+      "creator": {
+        "handle": "rewind02",
+        "name": "rewind"
+      },
+      "why": "A short film where Opus 5.6 wrote the shot list and built every Blender scene over MCP. The thread lays out the whole workflow.",
+      "stats": {
+        "likes": 49,
+        "views": 1805,
+        "reposts": 3
+      },
+      "post_id": "2138316215042851205",
+      "post_url": "https://x.com/rewind02/status/2138316215042851205",
+      "post_date": "2026-12-30T16:48:08.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6 + Blender",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138316163155144704/img/kTZrIyuGvlAih5sV.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 8,
+      "title": "Grasshoppers vs Frogs",
+      "creator": {
+        "handle": "JustCubixx",
+        "name": "Cubixx"
+      },
+      "why": "A goofy mobile game built with Claude Opus 5.6 where frogs wear silly hats and wield weapons of war. Pure fun.",
+      "stats": {
+        "likes": 32,
+        "views": 10014,
+        "reposts": 0
+      },
+      "post_id": "2138040787170722244",
+      "post_url": "https://x.com/JustCubixx/status/2138040787170722244",
+      "post_date": "2026-12-29T22:33:41.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138040713690697728/img/KRJJa9nbEA77e-8c.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 9,
+      "title": "Hyperrealistic Zombie Shooter",
+      "creator": {
+        "handle": "vorpal_0",
+        "name": "vorpal"
+      },
+      "why": "A zombie shooter that runs in the browser with no download or install, built with Claude Opus 5.6 in 7 hours.",
+      "stats": {
+        "likes": 21,
+        "views": 822,
+        "reposts": 0
+      },
+      "post_id": "2138423269271228880",
+      "post_url": "https://x.com/vorpal_0/status/2138423269271228880",
+      "post_date": "2026-12-30T23:53:32.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138355479453540352/img/kijkXhU8dGGeHuhn.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 10,
+      "title": "3D Boxing Sim, Four Days In",
+      "creator": {
+        "handle": "LeafyGH",
+        "name": "Leafy"
+      },
+      "why": "Inspired by the wave of Claude boxing games, this dev is building a deep 3D boxing sim with Opus 5.6. Only four days in and it already looks legit.",
+      "stats": {
+        "likes": 14,
+        "views": 947,
+        "reposts": 0
+      },
+      "post_id": "2138428981997359495",
+      "post_url": "https://x.com/LeafyGH/status/2138428981997359495",
+      "post_date": "2026-12-31T00:16:14.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138427954292285440/img/lFFjqHUCse6FleQH.jpg",
+      "has_media": true
+    }
+  ]
+}
