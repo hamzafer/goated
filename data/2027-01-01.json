@@ -1,0 +1,230 @@
+{
+  "date": "2027-01-01",
+  "title": "Kickoff 2027 with a one-shot football game",
+  "intro": "First drop of 2027: Opus 5.6 one-shotted an FC style football game, the black hole sim crossed 7.4M views, and people built F-35 teardowns, walk-in apartments and a Moses sea parting game right in the browser.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "One-Shot FC 27 Style Football Game",
+      "creator": {
+        "handle": "atlastwts",
+        "name": "Atlas"
+      },
+      "why": "A full FC style football game from a single Opus 5.6 prompt. Proper players, pitch and camera, and it pulled 137K views in a day.",
+      "stats": {
+        "likes": 766,
+        "views": 137112,
+        "reposts": 57
+      },
+      "post_id": "2138570929764516035",
+      "post_url": "https://x.com/atlastwts/status/2138570929764516035",
+      "post_date": "2026-12-31T09:40:17.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138564411883184128/img/dcTEydPaZ7gnV-IJ.jpg",
+      "has_media": true,
+      "artifact_url": "https://atlasscales.app/",
+      "artifact_label": "Play it (creator's site)"
+    },
+    {
+      "rank": 2,
+      "title": "Falling Into a Black Hole, Simulated",
+      "creator": {
+        "handle": "ElitzaVasileva",
+        "name": "Elitza Vasileva"
+      },
+      "why": "Still the monster of the shelf. Opus 5.6 traced 150 billion light rays in 1,300 lines of code, and it just crossed 7.4M views.",
+      "stats": {
+        "likes": 3863,
+        "views": 7443541,
+        "reposts": 346,
+        "views_delta_24h": 625701
+      },
+      "post_id": "2137211268159213770",
+      "post_url": "https://x.com/ElitzaVasileva/status/2137211268159213770",
+      "post_date": "2026-12-27T15:37:28.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137211053515612160/img/uNI8JZn1lmjB4f4m.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 3,
+      "title": "Scroll to Dismantle an F-35",
+      "creator": {
+        "handle": "overhaulscales",
+        "name": "overhaul"
+      },
+      "why": "A 3D website where you take an F-35 apart piece by piece just by scrolling. Opus 5.6 one-shotted it.",
+      "stats": {
+        "likes": 578,
+        "views": 66766,
+        "reposts": 38
+      },
+      "post_id": "2138573904944013493",
+      "post_url": "https://x.com/overhaulscales/status/2138573904944013493",
+      "post_date": "2026-12-31T09:52:06.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138573840309739520/img/VXatFb8-9XQX4g0u.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 4,
+      "title": "Lost Grip on the Space Station",
+      "creator": {
+        "handle": "aryanlabde",
+        "name": "Aryan"
+      },
+      "why": "The let go of the ISS and drift off nightmare sim is still climbing, now past 175K views.",
+      "stats": {
+        "likes": 438,
+        "views": 175737,
+        "reposts": 23,
+        "views_delta_24h": 45282
+      },
+      "post_id": "2138166289428607049",
+      "post_url": "https://x.com/aryanlabde/status/2138166289428607049",
+      "post_date": "2026-12-30T06:52:23.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137955699858550784/img/oYRCskyKSaTyg6aA.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 5,
+      "title": "Walk Into an Apartment Before It's Built",
+      "creator": {
+        "handle": "maindrovex",
+        "name": "Drovex"
+      },
+      "why": "An interactive building model in the browser. Click any apartment and the camera flies inside and shows the whole floor plan.",
+      "stats": {
+        "likes": 562,
+        "views": 29760,
+        "reposts": 24
+      },
+      "post_id": "2138690191686570350",
+      "post_url": "https://x.com/maindrovex/status/2138690191686570350",
+      "post_date": "2026-12-31T17:34:11.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138690161647009792/img/xonEjDGnudMedM9K.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 6,
+      "title": "Same Wingsuit Jump, Three Engines",
+      "creator": {
+        "handle": "GenneriX",
+        "name": "Genneri"
+      },
+      "why": "Opus 5.6 flew the same wingsuit jump in Unreal, raw C++ and a Three.js browser tab from one prompt, with the cost and time for each.",
+      "stats": {
+        "likes": 64,
+        "views": 20055,
+        "reposts": 4
+      },
+      "post_id": "2138668764988117205",
+      "post_url": "https://x.com/GenneriX/status/2138668764988117205",
+      "post_date": "2026-12-31T16:09:02.000Z",
+      "category": "Motion",
+      "model": "Claude Opus 5.6 + Fable 5.2",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138668724752142340/img/WjwEVgkloNrYwc_g.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 7,
+      "title": "Game Weapon LODs by Opus",
+      "creator": {
+        "handle": "cvoyol",
+        "name": "cyo"
+      },
+      "why": "Opus 5.6 built five levels of detail for a game weapon, down to a sub 500 triangle version for long range. Real game dev chores, handled.",
+      "stats": {
+        "likes": 104,
+        "views": 5285,
+        "reposts": 6
+      },
+      "post_id": "2138412632688508977",
+      "post_url": "https://x.com/cvoyol/status/2138412632688508977",
+      "post_date": "2026-12-30T23:11:16.000Z",
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/media/Ha0q4iaW0AAV4NF.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 8,
+      "title": "One Sword Swing Grows a World",
+      "creator": {
+        "handle": "Oxfanrex",
+        "name": "Fanrex"
+      },
+      "why": "A 3D game where one sword swing makes a whole world grow around the hero. Built in a day with Opus 5.6 and Blender for $10.54.",
+      "stats": {
+        "likes": 34,
+        "views": 3788,
+        "reposts": 1
+      },
+      "post_id": "2138712521770930521",
+      "post_url": "https://x.com/Oxfanrex/status/2138712521770930521",
+      "post_date": "2026-12-31T19:02:55.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138696144918065152/img/gG1fSI0CHh4ySttU.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 9,
+      "title": "Claude Edits a Video Deleting Itself",
+      "creator": {
+        "handle": "ky__zo",
+        "name": "kyzo"
+      },
+      "why": "The prompt was make it a fun funky video where I delete Claude, and Claude one-shotted the edit. Pure comedy.",
+      "stats": {
+        "likes": 22,
+        "views": 2770,
+        "reposts": 0
+      },
+      "post_id": "2138633472172552426",
+      "post_url": "https://x.com/ky__zo/status/2138633472172552426",
+      "post_date": "2026-12-31T13:48:48.000Z",
+      "category": "Motion",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138632919262396416/img/-OaYl3v12Sgn0Nm-.jpg",
+      "has_media": true
+    },
+    {
+      "rank": 10,
+      "title": "Part the Red Sea as Moses",
+      "creator": {
+        "handle": "tuncerdeniz",
+        "name": "Tuncer Deniz"
+      },
+      "why": "You play Moses, split the Red Sea and walk the seabed while Pharaoh's chariots chase you. All code running in the browser.",
+      "stats": {
+        "likes": 11,
+        "views": 730,
+        "reposts": 0
+      },
+      "post_id": "2138440483428843766",
+      "post_url": "https://x.com/tuncerdeniz/status/2138440483428843766",
+      "post_date": "2026-12-31T01:01:56.000Z",
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138440319628881920/img/lV98wKAe_f6gIHAf.jpg",
+      "has_media": true
+    }
+  ]
+}
