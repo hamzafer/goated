@@ -1,0 +1,232 @@
+{
+  "date": "2027-01-02",
+  "title": "Dam breaks and Hogwarts",
+  "intro": "Opus 5.6 flooded a whole valley in a browser tab and pulled 1.7M views, plus a 29K agent one-shot shooter, Hogwarts in Minecraft, a flying 262 part drone and a new ski mountain every night.",
+  "picks": [
+    {
+      "rank": 1,
+      "title": "Hyperrealistic Dam Break Sim in the Browser",
+      "creator": {
+        "handle": "Leo_Elory",
+        "name": "Leo"
+      },
+      "why": "A dam bursts and the water floods the whole valley in real time, all running in a browser tab. Nine hours with Opus 5.6 and it hit 1.7M views overnight.",
+      "stats": {
+        "likes": 12746,
+        "views": 1723998,
+        "reposts": 574
+      },
+      "post_id": "2139070947709833523",
+      "post_url": "https://x.com/Leo_Elory/status/2139070947709833523",
+      "post_date": "2027-01-01T18:47:10.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139070157011943425/img/fohkoR3LB6wVYLYH.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 2,
+      "title": "One-Shot Futuristic Survival Shooter",
+      "creator": {
+        "handle": "BeNice2MeProd",
+        "name": "Alex Schultz"
+      },
+      "why": "One Opus 5.6 session spun up over 29K agents on its own and built a survival shooter the creator had been planning for years. Rough edges, but wild for one prompt.",
+      "stats": {
+        "likes": 936,
+        "views": 155007,
+        "reposts": 44
+      },
+      "post_id": "2139075971927957613",
+      "post_url": "https://x.com/BeNice2MeProd/status/2139075971927957613",
+      "post_date": "2027-01-01T19:07:08.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139075658806341632/img/jcKOPv9TYdtzI4Fk.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 3,
+      "title": "Walk Into an Apartment Before It's Built",
+      "creator": {
+        "handle": "maindrovex",
+        "name": "Drovex"
+      },
+      "why": "Still climbing: click any apartment in the building and the camera flies inside to show the floor plan. Went from about 30K to over 100K views in a day.",
+      "stats": {
+        "likes": 1212,
+        "views": 105411,
+        "reposts": 71,
+        "views_delta_24h": 75651
+      },
+      "post_id": "2138690191686570350",
+      "post_url": "https://x.com/maindrovex/status/2138690191686570350",
+      "post_date": "2026-12-31T17:34:11.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138690161647009792/img/xonEjDGnudMedM9K.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 4,
+      "title": "Clash Royale Meets Warcraft Rumble",
+      "creator": {
+        "handle": "luccacerf",
+        "name": "Lucca Cerf"
+      },
+      "why": "A frantic mobile PvE/PvP web game built in 3 days. Opus 5.6 handled the UI, VFX, shaders and PBR, with other AI tools filling in models and music.",
+      "stats": {
+        "likes": 430,
+        "views": 29793,
+        "reposts": 28
+      },
+      "post_id": "2139065841870422291",
+      "post_url": "https://x.com/luccacerf/status/2139065841870422291",
+      "post_date": "2027-01-01T18:26:53.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139063137932353536/img/q2J95hekHklvYkkC.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 5,
+      "title": "Claude Built Hogwarts in Minecraft",
+      "creator": {
+        "handle": "Rinaorc",
+        "name": "Rinaorc Studios"
+      },
+      "why": "A full Hogwarts castle built block by block inside Minecraft, from one prompt according to the creator.",
+      "stats": {
+        "likes": 330,
+        "views": 83853,
+        "reposts": 7
+      },
+      "post_id": "2138796774537965655",
+      "post_url": "https://x.com/Rinaorc/status/2138796774537965655",
+      "post_date": "2027-01-01T00:37:42.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138796539480809472/img/kwH5XQztyuJLfRCy.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude",
+      "from_hamza": null
+    },
+    {
+      "rank": 6,
+      "title": "A Warehouse Dashboard That Looks Good",
+      "creator": {
+        "handle": "pankajstwt",
+        "name": "Pankaj"
+      },
+      "why": "Proof that ops dashboards don't have to be boring. Slick animated warehouse UI built with Opus 5.6.",
+      "stats": {
+        "likes": 371,
+        "views": 20392,
+        "reposts": 20
+      },
+      "post_id": "2139008134840787383",
+      "post_url": "https://x.com/pankajstwt/status/2139008134840787383",
+      "post_date": "2027-01-01T14:37:34.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139005826652352513/img/Leg1mrrasYrhnPLN.jpg",
+      "has_media": true,
+      "category": "Apps",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 7,
+      "title": "262 Part Drone That Actually Flies",
+      "creator": {
+        "handle": "0xVeyyro",
+        "name": "Veyro"
+      },
+      "why": "Claude modeled a drone out of 262 parts from one prompt, then made it take off and fly.",
+      "stats": {
+        "likes": 203,
+        "views": 8412,
+        "reposts": 33
+      },
+      "post_id": "2139059335862882389",
+      "post_url": "https://x.com/0xVeyyro/status/2139059335862882389",
+      "post_date": "2027-01-01T18:01:02.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139059257572012032/img/Ku_L78o9ja5CgDGl.jpg",
+      "has_media": true,
+      "category": "3D",
+      "model": "Claude",
+      "from_hamza": null
+    },
+    {
+      "rank": 8,
+      "title": "Downrush: A New Ski Mountain Every Night",
+      "creator": {
+        "handle": "Ami_27_Epstein",
+        "name": "Ami Epstein"
+      },
+      "why": "A daily ski race where everyone gets the same fresh mountain and routes stay hidden until the day ends. Three.js plus Opus 5.6, even the music is code.",
+      "stats": {
+        "likes": 37,
+        "views": 2242,
+        "reposts": 7
+      },
+      "post_id": "2138865406332764177",
+      "post_url": "https://x.com/Ami_27_Epstein/status/2138865406332764177",
+      "post_date": "2027-01-01T05:10:25.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138851701851398146/img/jNOPPiHA_bdXpkP9.jpg",
+      "has_media": true,
+      "category": "Games",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "artifact_url": "https://downrush.net",
+      "artifact_label": "Play it (free in browser)"
+    },
+    {
+      "rank": 9,
+      "title": "Same Shipwreck Dive, Three Engines",
+      "creator": {
+        "handle": "GenneriX",
+        "name": "Genneri"
+      },
+      "why": "Opus 5.6 rendered the same underwater shipwreck dive in Python, ray traced C++ and Three.js. Water is brutal to render and all three look legit.",
+      "stats": {
+        "likes": 53,
+        "views": 9939,
+        "reposts": 2
+      },
+      "post_id": "2139037127383847365",
+      "post_url": "https://x.com/GenneriX/status/2139037127383847365",
+      "post_date": "2027-01-01T16:32:47.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139035216509358080/img/moxe9y4fseUeLc-H.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null
+    },
+    {
+      "rank": 10,
+      "title": "Opus 5.6 Made a Porsche Commercial in Blender",
+      "creator": {
+        "handle": "atlastwts",
+        "name": "Atlas"
+      },
+      "why": "Claude hooked into Blender and produced a glossy 3D Porsche ad, the kind brands pay big money for. The creator shares the Blender project and prompts.",
+      "stats": {
+        "likes": 63,
+        "views": 4207,
+        "reposts": 12
+      },
+      "post_id": "2138940923799118233",
+      "post_url": "https://x.com/atlastwts/status/2138940923799118233",
+      "post_date": "2027-01-01T10:10:30.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138940491131400192/img/SgzzTorajEgvWtya.jpg",
+      "has_media": true,
+      "category": "Motion",
+      "model": "Claude Opus 5.6",
+      "from_hamza": null,
+      "artifact_url": "https://atlasscales.app",
+      "artifact_label": "Blender project and prompts (creator's site)"
+    }
+  ]
+}
